@@ -1,0 +1,84 @@
+.smr-stage {
+  position: relative;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  outline: none;
+  --smr-fire: 0.68;
+  --smr-glow: #f08a2c;
+  --smr-cat: #4a4740;
+  --smr-cat-bed: #2c2a26;
+  --smr-flame-0: #fff3d2;
+  --smr-flame-1: #ffbe45;
+  --smr-flame-2: #f5821f;
+  --smr-flame-3: #f5821f00;
+  --smr-bar: #26262a;
+  --smr-bar-window: #f4f4f1;
+  --smr-lamp: #30a46c;
+}
+.iso[data-theme="dark"] .smr-stage {
+  --smr-cat: #b9b3a6;
+  --smr-cat-bed: #0c0b0a;
+  --smr-bar: #e6e6e6;
+  --smr-bar-window: #0f0f0f;
+  --smr-lamp: #6be0a0;
+}
+.smr-stage:focus-visible { box-shadow: 0 0 0 2px var(--anatomy-mid); border-radius: 8px; }
+.smr-stage > svg,
+.smr-stage > canvas { display: block; width: 100%; height: auto; }
+.smr-stage > .smr-layer { position: absolute; inset: 0; height: 100% !important; pointer-events: none; }
+.iso:not([data-theme="light"]) .smr-gl { mix-blend-mode: screen; }
+
+/* Inside the firebox: refractory, darker and warmer than the steel around it, and warmed by the flames. */
+.smr-stage .cav {
+  --anatomy-paper: color-mix(in srgb, #8d8378, var(--smr-glow) calc(var(--smr-fire) * 16%));
+  --anatomy-face: color-mix(in srgb, #9a9086, var(--smr-glow) calc(var(--smr-fire) * 16%));
+  --anatomy-top: color-mix(in srgb, #a69b8f, var(--smr-glow) calc(var(--smr-fire) * 18%));
+  --anatomy-shade-0: color-mix(in srgb, #6f665d, var(--smr-glow) calc(var(--smr-fire) * 14%));
+  --anatomy-shade-1: color-mix(in srgb, #7a7066, var(--smr-glow) calc(var(--smr-fire) * 15%));
+  --anatomy-shade-2: color-mix(in srgb, #857a70, var(--smr-glow) calc(var(--smr-fire) * 16%));
+  --anatomy-shade-3: color-mix(in srgb, #908579, var(--smr-glow) calc(var(--smr-fire) * 17%));
+  --anatomy-hi: #3b352f;
+  --anatomy-mid: #5a5149;
+  --anatomy-lo: #675d54;
+  --anatomy-faint: #766b61;
+}
+.iso[data-theme="dark"] .smr-stage .cav {
+  --anatomy-paper: color-mix(in srgb, #171310, #ff7a2a calc(var(--smr-fire) * 8%));
+  --anatomy-face: color-mix(in srgb, #1d1814, #ff7a2a calc(var(--smr-fire) * 8%));
+  --anatomy-top: color-mix(in srgb, #221c17, #ff7a2a calc(var(--smr-fire) * 9%));
+  --anatomy-shade-0: #120f0c; --anatomy-shade-1: #15110e; --anatomy-shade-2: #181411; --anatomy-shade-3: #1b1713;
+  --anatomy-hi: #c8bfb3; --anatomy-mid: #6e655c; --anatomy-lo: #4a423b; --anatomy-faint: #2e2823;
+}
+/* Tubes in the firebox run at about 900 °C: a faint warm tint that follows the firing. */
+.smr-stage .hot {
+  --anatomy-shade-0: color-mix(in srgb, #dcdcd9, var(--smr-glow) calc(var(--smr-fire) * 22%));
+  --anatomy-shade-1: color-mix(in srgb, #e5e5e2, var(--smr-glow) calc(var(--smr-fire) * 18%));
+  --anatomy-shade-2: color-mix(in srgb, #ededea, var(--smr-glow) calc(var(--smr-fire) * 14%));
+  --anatomy-shade-3: color-mix(in srgb, #f4f4f1, var(--smr-glow) calc(var(--smr-fire) * 10%));
+  --anatomy-paper: color-mix(in srgb, #fbfbfa, var(--smr-glow) calc(var(--smr-fire) * 8%));
+}
+.iso[data-theme="dark"] .smr-stage .hot {
+  --anatomy-shade-0: inherit; --anatomy-shade-1: inherit; --anatomy-shade-2: inherit; --anatomy-shade-3: inherit; --anatomy-paper: inherit;
+}
+
+/* The catalyst bed seen through the cut tube. */
+.smr-stage .cat-bed { fill: var(--smr-cat-bed); stroke: none; }
+.smr-stage .cat { fill: color-mix(in srgb, var(--smr-cat), #fff 18%); stroke: var(--smr-cat); stroke-width: 0.4; vector-effect: non-scaling-stroke; }
+.smr-stage .cat-hole { fill: var(--smr-cat-bed); stroke: none; }
+.iso[data-theme="dark"] .smr-stage .cat { fill: #57524a; stroke: #8c857a; }
+
+/* Analyzer bars. */
+.smr-stage .bar-window { fill: var(--smr-bar-window); stroke: var(--anatomy-lo); stroke-width: 0.6; vector-effect: non-scaling-stroke; }
+.smr-stage .bar-fill { fill: var(--smr-bar); }
+.smr-stage .smr-lamp { fill: var(--smr-lamp); stroke: var(--anatomy-lo); stroke-width: 0.4; }
+
+/* Fallback flames, used when there is no WebGL. */
+.smr-stage .fl { fill: url(#smr-flame); opacity: 0.9; transform-box: view-box; }
+.iso[data-theme="dark"] .smr-stage .fl { mix-blend-mode: screen; }
+.smr-stage[data-gl] .fl-row { display: none; }
+
+@media (max-width: 520px) {
+  .iso-plate:has(.smr-stage) { overflow: hidden; }
+  .smr-stage { width: 116%; margin-left: -8%; }
+}
