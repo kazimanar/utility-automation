@@ -54,6 +54,18 @@ S['K41']=[80-47*ti+v for ti,v in zip(t,ar(N,0.3))]                       # tank 
 S['K42']=[2.1+v for v in ar(N,0.12)]
 S['K43']=[0.32+v for v in ar(N,0.008)]
 S['K44']=[360+v for v in ar(N,1.5,0.6)]
+# --- v3 (03.12.2026): yeni seriler mevcut ar() çağrılarından SONRA üretilir → eski seriler bayt bayt aynı kalır ---
+run2=[1 if h.day%9==0 and 8<=h.hour<14 else 0 for h in hours]           # ara sıra iki C-1350 birlikte çalışıyor
+S['K55']=[97+v-1.5*r for v,r in zip(ar(N,0.8),run2)]                     # OEM eğrisine göre %
+S['K56']=[493+v for v in ar(N,3.0)]                                      # WHB baca tarafı ΔT
+S['K57']=[246+v for v in ar(N,1.5)]                                      # E-1374 NG ısınması
+S['K58']=[130+v for v in ar(N,1.5)]                                      # E-1372 proses ΔT
+S['K59']=[53+v for v in ar(N,0.8)]                                       # E-1373 BFW ısınması
+S['K60']=[6.5+4.0*ti+v for ti,v in zip(t,ar(N,0.3))]                     # son soğutucu yaklaşımı yavaş artıyor (kirlenme demosu)
+S['K61']=[68+v for v in ar(N,2.0)]                                       # C-1350 en yakın sinyal / OEM H (%)
+S['K52']=[2.4+v for v in ar(N,0.05)]                                     # SCADA bağlanınca gelecek (SİMÜLASYON)
+S['K53']=[1.6+v for v in ar(N,0.04)]                                     # SCADA bağlanınca gelecek (SİMÜLASYON)
+S['K54']=[18+v for v in ar(N,0.5)]                                       # FT-76002 (SİMÜLASYON)
 dq={k:[98]*N for k in S}
 # Ürün vent olayı (demo)
 ev_vent=[i for i,h in enumerate(hours) if dt.datetime(2026,11,20,10)<=h<dt.datetime(2026,11,20,13)]
@@ -63,7 +75,7 @@ for i in range(N-6,N): S['K12'][i]=S['K12'][N-7]; dq['K12'][i]=40
 with open(os.path.join(OUT,'sim_kpi.csv'),'w',newline='') as f:
     w=csv.writer(f,lineterminator='\n'); w.writerow(['zaman','kpi_id','deger','dq'])
     for k in S:
-        d=3 if k in('K12','K23','K28','K43') else 2
+        d=3 if k in('K12','K23','K28','K43','K52','K53') else 2
         for i,h in enumerate(hours):
             w.writerow([h.strftime('%Y-%m-%dT%H:%M'),k,round(S[k][i],d),dq[k][i]])
 with open(os.path.join(OUT,'sim_olay.csv'),'w',newline='') as f:

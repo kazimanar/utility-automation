@@ -1,0 +1,114 @@
+                                               New PTA Complex Project
+
+
+          CONTRACTOR PROJECT No.                   10330              UNIT
+
+
+PURCHASE ORDER No.            1033005041                              EQUIPMENT: COMMON
+
+
+REVIEW RESPONSE BY CONTRACTOR:
+
+CONTRACTOR review and comments do not indicate either responsibility or liability for accuracy and completeness of this document or
+alter any contractual terms and conditions:
+
+
+
+
+         REJECTED                                  REVIEWED WITH MINOR COMMENTS                        REVIEW WITHOUT COMMENTS
+
+
+
+         FOR INFORMATION                           REVIEWED WITH MAJOR COMMENTS
+
+
+         VOID                                      REVIEWED AS BUILT
+
+
+                                                                                             DATE:   30/03/2022
+VENDOR IDENTIFICATION:          SUNDYNE INTERNATIONAL S.A.
+
+
+DOCUMENT TITLE: PERFORMANCE CURVES - C-1350A/B
+
+
+VENDOR DOCUMENT No: 048                                                      REV:     0    VDDR CODE: CUR-0003
+
+
+TR DOCUMENT No.:        V-1033005041-C-1350A-0023                            REV: A
+
+
+
+
+                                              This document is property of Técnicas Reunidas.
+
+                               Its reproduction without previous permission in writing is strictly forbidden.
+                                                                                 DIAPHRAGM COMPRESSOR                         DATE                   11/11/2021
+
+                                                                                       DATASHEET
+100 CUSTOMER                        SASA - Techicas Reunidas                                                                                  MODEL NUMBER
+101 USER & SITE                     ADANA (TURKEY)                         PJT. NO.      10330
+102 INQUIRY NO.                     103300504                              ITEM NO.      C-1350 A/B                                          9H-338-235
+103 QUOTE NO.    C21110 [PPI-21116]                                          REV.        1c
+104 NO. REQUIRED    WORKING                                    1           STAND-BY              1         TOTAL          2                  PREPARED BY :        JDP
+105                                                                                 PERFORMANCE CURVE
+106 DISCHARGE PRESSURE                                  97.0      BARA
+107 GAS HANDLED                                         Hydrogen (H2) + traces
+108 COMPRESSOR SPEED                                    307       RPM
+109
+110
+111
+112
+113                          950.000
+114
+115
+116
+117                                                                                                                                                                906.7
+                             900.000
+118
+119
+120
+121                                                                                                                                  858.2
+122                          850.000
+        FLOW RATE (NM3/HR)
+
+
+
+
+123
+124
+125
+126                          800.000
+127
+128
+129
+                                                               761.3
+130                          750.000
+131
+132
+133
+134
+                             700.000
+135                                 7.80         8.00              8.20          8.40         8.60         8.80         9.00            9.20            9.40       9.60
+136
+137                                                                                           SUCTION PRESSURE (BARA)
+138
+139
+140
+141
+142
+143 NOTE:                     NORMAL CONDITION FLOW POINT IS THE CERTIFIED POINT TO WHICH PPI GUARANTEES THE COMPRESSOR
+144                           PERFORMANCE. MINIMUM AND MAXIMUM FLOW POINTS ARE FOR REFERENCE ONLY.
+145
+146                           THIS INFORMATION IS STRICTLY CONFIDENTIAL AND MAY CONTAIN INFORMATION THAT IS PRIVILEGED, COPYRIGHTED,
+147                           OR OTHERWISE PROTECTED FROM DISCLOSURE. IT IS SOLELY INTENDED FOR THE RECIPIENT. ANY USE, COPYING,
+148                           DISCLOSURE, OR DISTRIBUTION, IN WHOLE OR IN PART OF THIS INFORMATION, TO ANY THIRD PARTY IS STRICTLY
+149                           PROHIBITED.
+150
+
+
+
+
+                                                                                        SUNDYNE LLC                           PPI DIAPHRAGM COMPRESSORS
+                               02/14/2022, Sundyne Doc #: 048             CONFIDENTIAL & PROPRIETARY UNDER INVISTA LICENSE                        Page: 1 of 1
+

@@ -85,7 +85,8 @@ for r in rows:
         r[16]='OKUNAMIYOR — hesap servisinde yeniden hesaplanır'; r[21]='doğrulanmış (kullanıcı, 02.12.2026)'
     elif any(t.startswith('20-'+p) for p in ('FIC','PIC','TIC','LIC','PDIC','FFIC')):
         r[16]='OPC PV okunur; SP/OP okunabilirliği çıkarım'
-exec(open(os.path.join(HERE,'hpu_v1.py')).read())  # HPU P&ID'leri (BL 07651, F-1351 07602, C-1350 01303)
+exec(open(os.path.join(HERE,'hpu_v1.py')).read())  # HPU P&ID'leri (BL 07651, F-1351 07602, C-1350 01303) + C-1350 OEM IO listesi
+exec(open(os.path.join(HERE,'elec_v1.py')).read())  # DCS JI/II motorlar, SCADA yer tutucuları, FT-76002
 rows+=[['H2.LAB.F-1371.H2_PROD.'+p,'LIMS: Hydrogen/'+n,'','LIMS H2 ürün '+n,'LAB_'+p,'F-1371','H2_PROD',u,'','','','',h,'','','','LIMS','günlük 09:00; as-of max 24 sa','birim tutarlılığı; Q8',q,'LIMS numune 153832 (26.11.2026)','doğrulanmış','Birim sütunu % görünüyor; spesifikasyon bandı ppm’e uyuyor → teyit' if p in('O2','CO','CO2') else ''] for p,n,u,h,q in [('PURITY','Purity','%','99.8 (L)','AT-90178'),('O2','Oxygen','% (?)','400 (spec üst)',''),('N2','Nitrogen','%','0.1',''),('CO','Carbon monoxide','% (?)','10',''),('CO2','Carbon dioxide','% (?)','10','')]]
 for pt,nm,st in [('HTS_IN','HTS Giriş','D-1372.INLET'),('SEP_OUT','Separatör Çıkış','F-1374.SYNGAS'),('PSA_IN','PSA Giriş','F-1371.FEED')]:
     for c in ['CH4','O2','CO','CO2','H2','BALANS']:
@@ -111,6 +112,7 @@ for l in ['H2 Ünitesi (X-1370) — Utility Takip Panosu, Tag / KPI / Ölçüm b
 'PSA Operation Manual V-3320802010-0033 Rev D; E-1375 DS Rev B; E-1374 DS Rev B; Burner API DS Rev B; Burner Performance Curves Rev B; Catalyst DS/SDS Rev A (metin çıkmadı)',
 'HPU P&ID: 10330-20-120-PI-07651 Rev04 (Battery Limit), 10330-20-120-PI-07602 Rev02 (F-1351 H2 Buffer Tank), 10330-20-120-PI-01303 Rev04 (C-1350A/B kompresör paketi, 10- önek). Eşleştirme sayfa görüntüsünden; Alarm List Rev02’de yok → limitler BULUNAMADI.',
 'KPI formüllerinde FT-xxxxx, ilgili FIC/FI döngüsünün ham transmitter OPC item’ıdır. Kompanzasyon (P/T/MW) hesap servisinde yapılır ve formülde k ile gösterilir (ör. FT-90180k).',
+'C-1350 OEM: IO listesi V-1033005041-C-1350A-0008 Rev E (A 133xx, B 135xx; DCS/ESD/MMS); performans eğrisi V-1033005041-C-1350A-0023 Rev A (9H-338-235, 97.0 bara, 307 rpm). Elektrik: SCADA yer tutucuları (H2.ELEC.*) — kaynak eşlemesi sonra.',
 'Alarm listesinde iki değer görünen hücrelerde rev bulutu: ilk değer üstü çizili, ikinci değer geçerli (sayfa görüntüsüyle teyit edildi).']: ws.append([l])
 sheet(wb.create_sheet('Tag_Sozlugu'),H,rows)
 sheet(wb.create_sheet('KPI_Yetenek'),KH,K)

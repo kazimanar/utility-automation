@@ -35,7 +35,7 @@ HPU=[
 # --- Battery limit (unit 20 utility girişleri) ---
 _r('H2.UTIL.BL.NG_IMP.PRESS','20-PI-76568','20-PT-76568','NG ithal hattı basıncı (B.L.)','PRESS','BL','NG_IMP',_OPC20,'Q1,Q2,Q3,Q4,Q5','',_BL,'doğrulanmış',''),
 _r('H2.UTIL.BL.NG_IMP.FLOW','20-FI-76569','20-FT-76569','NG ithal debisi (B.L., ham)','FLOW','BL','NG_IMP',_OPC20,'Q1,Q2,Q3,Q4,Q5,Q6','FT-90027 + FT-90028B (+ ölçülmeyen pilot) — K51',_BL,'doğrulanmış',
-   'Ünitenin toplam NG ithalatı. Q7 eşi çıkarım: B.L. ile FT-90027/FT-90028B arasında başka tüketici olup olmadığı P&ID A3-33208-PRO-022 üzerinde teyit edilmeli'),
+   'Ünitenin toplam NG ithalatı. B.L. ile FT-90027/FT-90028B arasında başka NG tüketicisi yok (kullanıcı teyidi 03.12.2026, D13) → K51 Q7 eşi doğrulanmış'),
 _r('H2.UTIL.BL.NG_IMP.FLOW_COMP','20-FY-76569','—','NG ithal debisi P/T kompanzasyonu (PI-76568, TI-76570 girdili)','FLOW_CALC','BL','NG_IMP',
    'OKUNAMIYOR (çıkarım: FY bloğu kuralı) — hesap servisinde FT-76569 + PT-76568 + TT-76570 ile yeniden hesaplanır','girdilerinin en kötüsü','',_BL,'çıkarım',
    'Kullanıcı teyidi yalnız X-1370 FY bloklarını kapsıyor; bu bloğun durumu sorulmalı'),
@@ -66,13 +66,74 @@ _r('H2.HPU.C-1350.N2_PURGE.FLOW_SW_2','10-FIS-13316','10-FIS-13316','Kompresör 
 _r('H2.HPU.F-1352.N2_IN.FLOW','10-FIA-13331','10-FT-13331','F-1352 drenaj potuna LP azot debisi','FLOW','F-1352','N2_IN',_OPC10,'Q1,Q2,Q3,Q4','',_CP,'doğrulanmış','',alm=_A_L),
 _r('H2.HPU.F-1352.LIQ.LEVEL','10-LIA-13332','10-LT-13332','F-1352 H2 kompresör drenaj potu seviyesi','LEVEL','F-1352','LIQ',_OPC10,'Q1,Q2,Q3,Q4','',_CP,'doğrulanmış','',alm=_A_L),
 ]
-for _s in 'AB':
+# --- C-1350A/B OEM IO listesi (V-1033005041-C-1350A-0008 Rev E, Sundyne) ---
+# A kompresörü 133xx, B kompresörü 135xx (IO listesi). Alarm/trip değerleri OEM’dir (Alarm List Rev02’de yok;
+# limit önceliğinde OEM geçerli). SYSTEM = DCS → okunur (çıkarım); ESD/MMS → DCS yansıması teyitsiz.
+# Çelişki C9: P&ID 01303 B kompresörünü "13301 B / 13302 B / 13303 B" ve YA-13303’ü "BOTH MOTORS STOPPED" gösterir;
+# IO listesinde B = 13501/13502/13503 ve YA = "Compressor Running". IO listesi esas alındı; DCS ekibi teyit etmeli.
+_IO='OEM IO listesi V-1033005041-C-1350A-0008 Rev E (Sundyne)'
+_OPC_DCS='OPC: evet (çıkarım — IO listesinde SYSTEM=DCS; vendor paketi sinyalinin aynı OPC’de olduğu teyitsiz)'
+_OPC_ESD='BİLİNMİYOR — IO listesinde SYSTEM=ESD; DCS/OPC yansıması teyitsiz'
+_OPC_MMS='BİLİNMİYOR — IO listesinde SYSTEM=MMS (makine izleme); DCS/OPC yansıması teyitsiz'
+_C9='Çelişki C9: P&ID 01303 bu sinyali "{p}" diye gösteriyor; IO listesindeki ad esas alındı, DCS ekibi teyit etmeli'
+def _io(cid,tag,elem,desc,rol,eq,st,birim,rng,alm,sysk,dq='Q1,Q2,Q3,Q4,Q5',note='',q7=''):
+    opc={'DCS':_OPC_DCS,'ESD':_OPC_ESD,'MMS':_OPC_MMS}[sysk]
+    r=_r(cid,tag,elem,desc,rol,eq,st,opc,dq,q7,_IO,'doğrulanmış',note,alm=alm)
+    r[7]=birim; r[8]=rng
+    return r
+def _a(H='',L='',HH='',LL='',TLL='',THH=''):
+    return (TLL,LL,L,H,HH,THH)
+for _s,_n in (('A',3),('B',5)):
+    e=f'C-1350{_s}'; c=f'H2.HPU.{e}'
+    def T(pfx,num): return f'10-{pfx}-13{_n}{num}'
     HPU+=[
-_r(f'H2.HPU.C-1350{_s}.PKG.ALARM',f'10-XA-13301{_s}','vendor paketi',f'C-1350{_s} ortak alarm','STATUS_ALM',f'C-1350{_s}','PKG',_OPC10,'olay','',_CP,'doğrulanmış',''),
-_r(f'H2.HPU.C-1350{_s}.PKG.TRIP',f'10-XSA-13302{_s}','vendor paketi',f'C-1350{_s} ortak trip','STATUS_TRIP',f'C-1350{_s}','PKG',_OPC10,'olay','',_CP,'doğrulanmış','Trip olay listesine girer; kararlı rejim filtresi yalnız X-1370 trip’lerini kullanır'),
-_r(f'H2.HPU.C-1350{_s}.MOTORS.STOPPED',f'10-YA-13303{_s}','vendor paketi',f'C-1350{_s} her iki motor durdu','STATUS_RUN',f'C-1350{_s}','MOTORS',_OPC10,'olay','',_CP,'doğrulanmış',''),
+_io(f'{c}.SUCT_KO.PRESS',T('PT','50'),T('PT','50'),f'{e} emiş KO potu basıncı','PRESS',e,'SUCT_KO','barg','0–30',_a(H='10',L='7.5'),'DCS',q7='PIC-13330 PV (aynı emiş başlığı, çıkarım)',
+    note='K55 eğri performansının emiş basıncı girdisi (barg + 1.013 → bara)'),
+_io(f'{c}.SUCT_KO.PRESS_SIS',T('PZT','51')+'A/B/C',T('PZT','51')+'A/B/C',f'{e} emiş KO potu basıncı (ESD, 2oo3)','PRESS_SIS',e,'SUCT_KO','barg','0–30',_a(THH='11',TLL='7.0'),'ESD'),
+_io(f'{c}.SUCT_FILTER.DP',T('PDT','52'),T('PDT','52'),f'{e} emiş filtresi ΔP','DP',e,'SUCT_FILTER','barg (IO listesi birimi)','0–6',_a(H='0.2'),'DCS'),
+_io(f'{c}.SUCT_KO.TEMP',T('TT','53'),T('TT','53'),f'{e} emiş KO potu sıcaklığı','TEMP',e,'SUCT_KO','ºC','0–100',_a(H='65'),'DCS'),
+_io(f'{c}.SUCT_KO.LEVEL',T('LT','54'),T('LT','54'),f'{e} emiş KO potu seviyesi','LEVEL',e,'SUCT_KO','inH2O','0–24',_a(H='18'),'DCS'),
+_io(f'{c}.INTERSTAGE.PRESS',T('PT','55'),T('PT','55'),f'{e} ara kademe damperi basıncı','PRESS',e,'INTERSTAGE','barg','0–55',_a(H='35'),'DCS'),
+_io(f'{c}.INTERSTAGE.PRESS_SIS',T('PZT','56')+'A/B/C',T('PZT','56')+'A/B/C',f'{e} ara kademe basıncı (ESD, 2oo3)','PRESS_SIS',e,'INTERSTAGE','barg','0–55',_a(THH='37'),'ESD'),
+_io(f'{c}.INTERSTAGE.TEMP_SIS',T('TZT','57')+'A/B/C',T('TZT','57')+'A/B/C',f'{e} ara kademe sıcaklığı (ESD, 2oo3)','TEMP_SIS',e,'INTERSTAGE','ºC','0–200',_a(THH='180'),'ESD'),
+_io(f'{c}.INTERSTAGE.TEMP',T('TT','58'),T('TT','58'),f'{e} ara kademe damperi sıcaklığı','TEMP',e,'INTERSTAGE','ºC','0–200',_a(H='170'),'DCS'),
+_io(f'{c}.STAGE1_HEAD.PRESS_SIS',T('PZT','59')+'A/B/C',T('PZT','59')+'A/B/C',f'{e} 1. kademe kafa (head) basıncı (ESD, 2oo3)','PRESS_SIS',e,'STAGE1_HEAD','barg','0–2',_a(THH='1'),'ESD'),
+_io(f'{c}.STAGE1_HEAD.PRESS',T('PT','60'),T('PT','60'),f'{e} 1. kademe kafa (head) basıncı','PRESS',e,'STAGE1_HEAD','barg','0–2',_a(H='0.6'),'DCS',note='Diyafram kafası sızıntı izleme basıncı (çıkarım: OEM açıklaması yalnız "Stage 1 Head Pressure")'),
+_io(f'{c}.CRANKCASE.OIL_PRESS',T('PT','61'),T('PT','61'),f'{e} karter yağ basıncı','PRESS',e,'CRANKCASE','barg','0–5',_a(H='0.9'),'DCS',
+    note='IO listesinde alarm "H:0.9" yazılı; yağ basıncında düşük alarm beklenirdi → yön OEM’den teyit edilmeli'),
+_io(f'{c}.CRANKCASE.OIL_PRESS_SIS',T('PZT','62')+'A/B/C',T('PZT','62')+'A/B/C',f'{e} karter yağ basıncı (ESD, 2oo3)','PRESS_SIS',e,'CRANKCASE','barg','0–5',_a(THH='0.7 (IO: "H", yön teyitsiz)'),'ESD',
+    note='IO listesinde "H:0.7 … Trip"; düşük yağ basıncı trip’i olması daha olası (çıkarım) → OEM teyidi'),
+_io(f'{c}.CRANKCASE.VIB',T('VT','63'),T('VT','63'),f'{e} karter titreşim hızı (velocity)','VIB',e,'CRANKCASE','g (IO listesi birimi)','0–5',_a(THH='2.0'),'MMS'),
+_io(f'{c}.STAGE2_HEAD.PRESS_SIS',T('PZT','64')+'A/B/C',T('PZT','64')+'A/B/C',f'{e} 2. kademe kafa basıncı (ESD, 2oo3)','PRESS_SIS',e,'STAGE2_HEAD','barg','0–2',_a(THH='1'),'ESD'),
+_io(f'{c}.STAGE2_HEAD.PRESS',T('PT','65'),T('PT','65'),f'{e} 2. kademe kafa basıncı','PRESS',e,'STAGE2_HEAD','barg','0–2',_a(H='0.6'),'DCS'),
+_io(f'{c}.CRANKCASE.OIL_TEMP',T('TT','66'),T('TT','66'),f'{e} karter yağ sıcaklığı','TEMP',e,'CRANKCASE','ºC','0–100',_a(H='80'),'DCS'),
+_io(f'{c}.LUBE_COOLER_IN.TEMP',T('TT','67'),T('TT','67'),f'{e} yağ soğutucu girişi sıcaklığı','TEMP',e,'LUBE_COOLER_IN','ºC','0–100',_a(H='60'),'DCS',
+    note='Giriş H 60 < çıkış H 80 (IO listesi olduğu gibi); giriş/çıkış etiketleri OEM’den teyit edilmeli'),
+_io(f'{c}.LUBE_COOLER_OUT.TEMP',T('TT','68'),T('TT','68'),f'{e} yağ soğutucu çıkışı sıcaklığı','TEMP',e,'LUBE_COOLER_OUT','ºC','0–100',_a(H='80'),'DCS'),
+_io(f'{c}.INTERCOOLER.TEMP',T('TT','71'),T('TT','71'),f'{e} E-1363{_s} ara soğutucu (gaz çıkışı) sıcaklığı','TEMP',e,'INTERCOOLER','ºC','0–120',_a(H='55'),'DCS',
+    note='IO listesinde B kompresörü için de "E-1363A" yazılı (çıkarım: E-1363B)' if _s=='B' else ''),
+_io(f'{c}.INTERCOOLER.TEMP_SIS',T('TZT','72')+'A/B/C',T('TZT','72')+'A/B/C',f'{e} ara soğutucu sıcaklığı (ESD, 2oo3)','TEMP_SIS',e,'INTERCOOLER','ºC','0–120',_a(THH='60'),'ESD'),
+_io(f'{c}.LUBE_FILTER.DP',T('PDT','73'),T('PDT','73'),f'{e} yağ filtresi ΔP','DP',e,'LUBE_FILTER','barg (IO listesi birimi)','0–2',_a(H='0.7',L='0.5'),'DCS'),
+_io(f'{c}.DIS.PRESS',T('PT','74'),T('PT','74'),f'{e} basma damperi basıncı','PRESS',e,'DIS','barg','0–120',_a(H='103'),'DCS',
+    note='Eğri basma basıncı 97.0 bara (≈ 96 barg); K55 geçerlilik koşulu'),
+_io(f'{c}.DIS.PRESS_SIS',T('PZT','75')+'A/B/C',T('PZT','75')+'A/B/C',f'{e} basma basıncı (ESD, 2oo3)','PRESS_SIS',e,'DIS','barg','0–120',_a(THH='107'),'ESD',
+    note='IO listesinde C kanalı "10-PZT-135675C" yazılmış (yazım hatası)' if _s=='B' else ''),
+_io(f'{c}.DIS.TEMP',T('TT','76'),T('TT','76'),f'{e} basma damperi sıcaklığı','TEMP',e,'DIS','ºC','0–210',_a(H='175'),'DCS',
+    note='IO listesinde "10-TT-13576B" yazılmış (yazım hatası)' if _s=='B' else ''),
+_io(f'{c}.DIS.TEMP_SIS',T('TZT','77')+'A/B/C',T('TZT','77')+'A/B/C',f'{e} basma sıcaklığı (ESD, 2oo3)','TEMP_SIS',e,'DIS','ºC','0–210',_a(THH='185'),'ESD'),
+_io(f'{c}.CW.FLOW_SW',T('FS','23'),T('FS','23'),f'{e} soğutma suyu akış anahtarı (19 L/min)','FLOW_SW',e,'CW','L/min','—',('',)*6,'DCS',dq='olay'),
+_io(f'{c}.MOTOR_DE.TEMP',T('TE','96')+'A/B',T('TE','96')+'A/B',f'{e} motor tahrik tarafı yatak sıcaklığı (RTD)','TEMP',e,'MOTOR_DE','ºC','0–150',_a(H='93',HH='104'),'MMS'),
+_io(f'{c}.MOTOR_NDE.TEMP',T('TE','98')+'A/B',T('TE','98')+'A/B',f'{e} motor serbest taraf yatak sıcaklığı (RTD)','TEMP',e,'MOTOR_NDE','ºC','0–150',_a(H='93',HH='104'),'MMS'),
+_io(f'{c}.MOTOR_NDE.VIB',T('VE','95'),T('VE','95'),f'{e} motor NDE titreşimi (Y probu)','VIB',e,'MOTOR_NDE','mils','0–50',_a(H='1.9',HH='2.5'),'MMS'),
+_io(f'{c}.MOTOR_DE.VIB',T('VE','97'),T('VE','97'),f'{e} motor DE titreşimi (Y probu)','VIB',e,'MOTOR_DE','mils','0–50',_a(H='1.9',HH='2.5'),'MMS'),
+_io(f'{c}.PKG.ALARM',T('XA','01'),'LCP 10-'+e.replace('-','')+'-LPC-001',f'{e} kompresör alarmda','STATUS_ALM',e,'PKG','—','Off/On',('',)*6,'DCS',dq='olay',
+    note=_C9.format(p='13301B') if _s=='B' else ''),
+_io(f'{c}.PKG.TRIP',T('XSA','02'),'LCP 10-'+e.replace('-','')+'-LPC-001',f'{e} kompresör trip oldu','STATUS_TRIP',e,'PKG','—','Off/On',('',)*6,'DCS',dq='olay',
+    note=('Trip olay listesine girer; kararlı rejim filtresi yalnız X-1370 trip’lerini kullanır. '+(_C9.format(p='13302B') if _s=='B' else '')).strip()),
+_io(f'{c}.PKG.RUNNING',T('YA','03'),'LCP 10-'+e.replace('-','')+'-LPC-001',f'{e} kompresör çalışıyor','STATUS_RUN',e,'PKG','—','Off/On',('',)*6,'DCS',dq='olay',
+    note=_C9.format(p=('13303B' if _s=='B' else '13303')+' — BOTH MOTORS STOPPED')+'. K55’te çalışan kompresör sayısı bu sinyalden'),
+_io(f'{c}.LCP.ESTOP',T('XSA','99'),'LCP',f'{e} acil durdurma','STATUS_TRIP',e,'LCP','—','Off/On',('',)*6,'DCS',dq='olay'),
     ]
-
 # Sözlüğe alınmayan saha göstergeleri (kutusuz balon).
 HPU_LOCAL={
  'Battery limit (07651)':'PG-76567 (NG), PG-76571 + TG-76574 (DMW), TG-76576 + PG-76577 (CWR), PG-76578 + TG-76581 (CWS), PG-76583 + TG-76584 (H2 → network), TG-76585 + PG-76586 (H2 recycle)',

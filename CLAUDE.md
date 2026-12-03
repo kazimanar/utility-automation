@@ -16,7 +16,7 @@ Bu dosya, claude.ai sohbetinde (Hydrogen Plant projesi, 02–04.12.2026) yapıla
 
 SASA PTA tesisindeki H2 ünitesi X-1370 (tek hatlı SMR + HTS + PSA; PSA, sentez gazı ile PTA hidrojenasyon purge'ünü birlikte işler) için:
 
-- belgeye dayalı bir sistem modeli, tag sözlüğü ve 51 KPI'lık yetenek matrisi,
+- belgeye dayalı bir sistem modeli, tag sözlüğü ve 61 KPI'lık yetenek matrisi,
 - DCS/OPC + historian + LIMS + saha portatif ölçümleriyle beslenen 4 katmanlı takip panosu (L0 veri sağlığı, L1 operatör, L2 mühendis, L3 yönetim),
 - panonun çıktısını yorumlayan kurum içi LLM promptu.
 
@@ -250,12 +250,35 @@ Birim, aralık ve alarm değerleri **BULUNAMADI** (Alarm List Rev02'de yoklar). 
 | 10-FIS-13315 / 13316 | H2.HPU.C-1350.N2_PURGE.FLOW_SW_1 / _2 | BİLİNMİYOR (vendor paketi) |
 | 10-FIA-13331 | H2.HPU.F-1352.N2_IN.FLOW | BİLİNMİYOR (vendor paketi) |
 | 10-LIA-13332 | H2.HPU.F-1352.LIQ.LEVEL | BİLİNMİYOR (vendor paketi) |
-| 10-XA-13301A/B, 10-XSA-13302A/B, 10-YA-13303A/B | H2.HPU.C-1350{A,B}.PKG.ALARM / PKG.TRIP / MOTORS.STOPPED | BİLİNMİYOR (vendor paketi) |
+| 10-XA-13301 / 13501, 10-XSA-13302 / 13502, 10-YA-13303 / 13503 | H2.HPU.C-1350{A,B}.PKG.ALARM / PKG.TRIP / PKG.RUNNING | evet (çıkarım; IO listesinde SYSTEM=DCS) — **C9** |
+
+**C-1350 OEM IO listesi** (V-1033005041-C-1350A-0008 Rev E, Sundyne; 03.12.2026'da eklendi). A kompresörü 133xx, B kompresörü 135xx. Her kompresör için ~37 satır sözlükte (`hpu_v1.py`). Birim, aralık ve H/L/HH/LL değerleri OEM'den; Alarm Rev02'de olmadıkları için limit önceliğinde **OEM** geçerli. IO listesinin SYSTEM sütunu: DCS → "evet (çıkarım)"; ESD (PZT/TZT 2oo3 trip) ve MMS (VT, VE, TE motor RTD) → BİLİNMİYOR.
+
+| Sinyal (A / B) | OEM alarm / trip |
+|---|---|
+| PT-13350 / 13550 emiş KO potu | H 10, L 7.5 barg; PZT-x351 HH 11, LL 7.0 trip |
+| PDT-x352 emiş filtresi ΔP | H 0.2 |
+| TT-x353 KO potu · LT-x354 seviye | H 65 °C · H 18 inH2O |
+| PT-x355 / TT-x358 ara kademe | H 35 barg (PZT HH 37) · H 170 °C (TZT HH 180) |
+| PT-x360 / x365 1. ve 2. kafa | H 0.6 (PZT HH 1) |
+| PT-x361 karter yağ P | H 0.9; PZT-x362 "H 0.7 trip" (yön teyitsiz) |
+| TT-x366/67/68 yağ T | H 80 / 60 / 80 °C |
+| TT-x371 E-1363 ara soğutucu | H 55 °C (TZT HH 60) |
+| PDT-x373 yağ filtresi ΔP | H 0.7, L 0.5 |
+| PT-x374 / TT-x376 basma | H 103 barg (PZT HH 107) · H 175 °C (TZT HH 185) |
+| VT-x363 karter titreşimi (MMS) | HH 2.0 g trip |
+| TE-x396/x398 motor yatak RTD · VE-x395/x397 motor titreşimi (MMS) | H 93 / HH 104 °C · H 1.9 / HH 2.5 mils |
+
+IO listesinde motor gücü/akımı **yok** → C-1350 elektriği yalnız SCADA'dan (§3.3).
+
+**Performans eğrisi** (V-1033005041-C-1350A-0023 Rev A; 9H-338-235, 1 çalışan + 1 yedek, basma 97.0 bara, 307 rpm, H2): emiş 8.00 / 9.00 / 9.50 bara → 761.3 / **858.2** (garanti noktası) / 906.7 Nm³/h. `data/c1350_egri.csv`. K55 bunu kullanır.
+
+**Çelişki C9:** P&ID 01303 B kompresörünün sinyallerini "13301 B / 13302 B / 13303 B" gösteriyor ve YA-13303'ü "BOTH MOTORS STOPPED" diye adlandırıyor. IO listesinde B = 13501/13502/13503, YA = "Compressor Running". Sözlükte IO listesi esas alındı; DCS ekibi teyit etmeli.
 
 Neden önemli:
 - **PIC-76003 OP**, PTA'nın H2 talebidir. Kontrol narratifine göre FY-90239 bunu 20.9–75.2 kg/h'e çevirip FIC-90180'in SP'si yapar. OP okunabilirse K25 talep takibinin doğrudan girdisi olur.
 - **FT-13313 Coriolis kütlesel debimetredir.** FE-90180 hesap sayfası bulunamadığı için FT-90180k'nın bağımsız Q7 referansı olabilir (K22, K27, K31–K33). Yalnız kararlı rejimde karşılaştırılmalı; F-1351 envanter değişimi aradaki farkı bozar.
-- **FT-76569**, ünitenin toplam NG ithalatını ölçer; FT-90027 + FT-90028B ile Q7 eşi olabilir. Arada başka tüketici olmadığı P&ID'den teyit edilmeli (çıkarım).
+- **FT-76569**, ünitenin toplam NG ithalatını ölçer; FT-90027 + FT-90028B ile Q7 eşidir. Arada başka NG tüketicisi yok (kullanıcı teyidi 03.12.2026, D13).
 - CWR hattında DCS göstergesi yok; yalnız lokal TG/PG var. Bu yüzden soğutma suyu ısı yükü DCS'ten hesaplanamaz.
 
 ### 3.2 OPC dışı kaynaklar (LIMS, SAHA)
@@ -292,11 +315,33 @@ Neden önemli:
 | SAHA kayıt ekranı | H2.FIELD.LOG.İşletme Yükü |  | FIELD_LOG |
 | SAHA kayıt ekranı | H2.FIELD.LOG.S/C oranı |  | FIELD_LOG |
 
-## 4. KPI seti (51 KPI: 30 ✅ / 14 🟡 / 7 ❌)
+### 3.3 SCADA (ekipman elektrik tüketimi) ve FT-76002
+
+Kurum sunucusuna ekipman başına enerji tüketimi SCADA'dan geliyor (kullanıcı, 03.12.2026, D14). Sunucu, protokol, tag adları, çözünürlük **BİLİNMİYOR**; besleme yolu sonra tanımlanacak. Sözlükte yer tutucu: `H2.ELEC.{EKİPMAN}.MOTOR.POWER` (kW) ve `.ENERGY` (kWh), `dcs_tag` = `SCADA: BİLİNMİYOR` (`extraction/elec_v1.py`). Ekipmanlar: C-1371A/B, C-1372A/B, G-1371A/B, G-1372A/B, G-1373A/B, G-1374A/B, G-1380B, G-1390B, E-1394, E-1380, E-1390, ısıtıcılar F-1378 / E-1382 / E-1392, C-1350A/B.
+
+DCS'te de motor gücü var (JI, birim BULUNAMADI; P&ID A3-33208-PRO-022 sayfa görüntüsünden): C-1371A/B JI/II-90117/90122 (sh.10), C-1372A/B JI/II-90127/90132 (sh.4), G-1371A/B JI/II-90137/90142 (sh.5), G-1372A/B JI/II-90147/90152 (sh.6), G-1373A/B JI-90148/90149 ve G-1374A/B JI-90153/90154 (sh.13), G-1380B JI-90116, G-1390B JI-90119, E-1394 JI-90115, E-1380 JI-90124, E-1390 JI-90125 (sh.10). Isıtıcılarda yalnız çalışıyor sinyali (YI) var. JI'lar SCADA'nın Q7 eşidir.
+
+**FT-76002** tesise giren demin suyu sayar (kullanıcı beyanı, D16). İşlenen dokümanlarda geçmiyor; önek, birim, kaynak sistemi BİLİNMİYOR. Sözlükte `H2.UTIL.BL.DMW.FLOW`.
+
+## 4. KPI seti (61 KPI: 37 ✅ / 17 🟡 / 7 ❌)
 
 Tam tanım (formül, girdiler, varsayım, eşik, eşik kaynağı): `data/kpi_yetenek.csv`. Pano eşikleri: `dashboard/data/kpi_esik.csv`.
 
-L1 operatör blokları (proses akış sırası): Besleme (K13, K42) → Reformer (K01, K02, K03, K10, K18 metan kaçağı) → Fırın (K07, K08) → Shift (K16, K44, K49 CO kaçağı) → PSA (K23, K24, K25, K26) → Buhar (K36, K39, K41).
+L1 operatör blokları (proses akış sırası): Besleme (K13, K42, K57) → Reformer (K01, K02, K03, K10, K18 metan kaçağı) → Fırın (K07, K08, K11, K56) → Shift (K15, K16, K44, K49 CO kaçağı, K58) → PSA (K23, K24, K25, K26, K60) → Buhar (K36, K37, K39, K41, K59) → HPU (K55, K61).
+L3: Yönetim (K31–K34) + Enerji (K52 tesis özgül elektrik, K53 C-1350 özgül elektrik, K54 özgül demin).
+
+Eşanjör/fırın ΔT KPI'ları (D15; her tag çiftinin eşanjör giriş/çıkışı olduğu P&ID sayfa görüntüsünden doğrulandı; referans O&M Tablo 3-5/3-6):
+
+| KPI | Formül | Ref (tasarım / normal) | Düşüş/artış anlamı |
+|---|---|---|---|
+| K11 E-1375 baca ΔT | TE-90089 − TE-90068 | 149 (E-1375 DS); O&M 173 / 166 | düşüş = E-1375 ısı alımı azaldı |
+| K56 WHB baca tarafı ΔT | TE-90068 − TE-90069 | 598 / 493 | düşüş = WHB kirlenmesi |
+| K57 E-1374 NG ısınması | TIC-90029 − TT-90026 | 238 / — | düşüş = E-1374 kirlenmesi |
+| K58 E-1372 proses ΔT | TT-90047 − TT-90049 | 132 / 130 | düşüş = WHB proses tarafı |
+| K59 E-1373 BFW ısınması | TIC-90008 − TT-90030 | 50 / — | düşüş = E-1373 kirlenmesi |
+| K60 son soğutucu yaklaşımı | TZE-90073 − TT-76582 | CW tasarım T BULUNAMADI → yalnız EWMA | artış = kirlenme / sıcak CW |
+
+K55 C-1350 eğri performansı = FT-13313 ÷ 0.0899 ÷ [Q_eğri(PT-13350|13550 + 1.013) × n_çalışan(YA-13303/13503)] × 100 (Nm³ tanımı ve yoğunluk çıkarım). K61 = OEM H sınırına en yakın DCS sinyalinin oranı (%). Yeni KPI'larda mutlak eşik yoksa yalnız EWMA kullanılır; Theil–Sen eşiği uydurulmadı.
 Ölçülemeyen (❌): K14, K17, K40, K45, K46, K47, K48 → `data/olcum_boslugu.csv`.
 
 K18/K49 kuralı (panoda): son geçerli SAHA kaydı tasarım vakası değerini aşarsa veya normal vakanın 1.5 katını aşarsa sarı; DQ 80; not "SAHA portatif ölçüm; span gazı doğrulaması bekliyor (tahmini)". Referanslar `dashboard/data/tasarim.csv` (`hts_giris_ch4`, `hts_cikis_co`).
@@ -317,6 +362,10 @@ K18/K49 kuralı (panoda): son geçerli SAHA kaydı tasarım vakası değerini a�
 | D10 | İşletme baseline'ı kurulmaz; referans H&MB vakası + alarm limitleri + istatistiksel eğim | Spesifikasyon |
 | D11 | Çelişki kararları C1–C8 (O2 düşük sınırı %1.7 kuru; H2 ürün basıncı PT-90054 SP 9/10.5; SP'ler Rev02; tag adı farkları P&ID+alarm listesi esas; LIMS birimi teyide kadar `tahmini`) | Spesifikasyon §Çelişki kaydı |
 | D12 | HPU Q7 eşleri L0 KPI'sı olarak eklendi: K50 H2 ürün debisi (FT-90180k ↔ FT-13313), K51 NG ithal dengesi (FT-76569k ↔ FT-90027 + FT-90028B). Mutlak eşik yok, EWMA | Kullanıcı, 03.12.2026 |
+| D13 | B.L. ile FT-90027/FT-90028B arasında başka NG tüketicisi yok → K51 Q7 eşi doğrulanmış | Kullanıcı, 03.12.2026 |
+| D14 | Ekipman elektrik tüketimi SCADA'dan (kurum sunucusu) gelecek; tag'ler ve pano kurgusu şimdi eklenir, besleme yolu açık uçlu | Kullanıcı, 03.12.2026 |
+| D15 | Eşanjör ve fırın ΔT performans KPI'ları L1'de mevcut bloklara dağıtılır (K11, K15, K37 L2'den taşındı; K56–K60 yeni); HPU bloğu eklendi (K55, K61) | Kullanıcı, 03.12.2026 |
+| D16 | L3'e Enerji grubu: K52 tesis özgül elektrik, K53 C-1350 özgül elektrik, K54 FT-76002 özgül demin (FT-76002 = tesise giren demin, kullanıcı beyanı) | Kullanıcı, 03.12.2026 |
 
 ## 6. Açık işler
 
@@ -329,10 +378,20 @@ K18/K49 kuralı (panoda): son geçerli SAHA kaydı tasarım vakası değerini a�
 **Doküman:**
 - [ ] Akış elemanı hesap sayfaları: FE-90171, 90180, 90064, 90019, 90027, 90020
 - [x] HPU P&ID'leri işlendi (03.12.2026): 29 tag `extraction/hpu_v1.py` → sözlük (§3.1.1). Eşleştirme sayfa görüntüsünden yapıldı; pdftotext harf ve numaraları ayırıyor
-- [ ] HPU tag'lerinin birim/aralık/alarm değerleri (Alarm List Rev02'de yok): HPU alarm listesi veya enstrüman indeksi gerekiyor
+- [x] C-1350 OEM IO listesi ve performans eğrisi işlendi (03.12.2026): A/B ~74 satır, OEM alarm/trip değerleriyle (§3.1.1)
+- [ ] HPU BL ve F-1351 tag'lerinin (76xxx) ve C-1350 paket P&ID tag'lerinin (13304, 13313, 13314, 13330 …) birim/aralık/alarm değerleri: IO listesinde yoklar; HPU alarm listesi veya enstrüman indeksi gerekiyor
+- [ ] **C9**: C-1350B sinyal numaraları (P&ID 13301B… ↔ IO 13501…) ve YA-13303 anlamı (P&ID "both motors stopped" ↔ IO "running") DCS'te teyit
+- [ ] C-1350 OEM belirsizlikleri: PZT-x362 karter yağ trip yönü ("H 0.7"), PT-x361 alarm yönü, TT-x367/x368 giriş/çıkış etiketleri, K55 için Nm³ tanımı ve basma basıncı geçerlilik bandı
+- [ ] PI-90065 sözlükte "F-1378 H2 purge" ekipmanına bağlı; P&ID sh.10'da F-1378 C-1371 yağ tankı ısıtıcısı → ekipman adı teyit edilmeli
+- [ ] Soğutma suyu besleme tasarım sıcaklığı (K60 referansı için) ve son soğutucunun CW kaynağı
 - [ ] C-1350 vendor paketi sinyallerinin (10- önek) DCS/OPC'ye gelip gelmediği; PIC-76003 OP okunabilirliği
-- [ ] B.L. ile FT-90027/FT-90028B arasında başka NG tüketicisi var mı (FT-76569 Q7 eşi için)
+- [x] B.L. ile FT-90027/FT-90028B arasında başka NG tüketicisi yok (kullanıcı, 03.12.2026, D13)
 - [ ] Catalyst DS/SDS PDF'lerinden metin çıkmadı (taranmış) — OCR gerekiyor
+
+**Elektrik / utility (SCADA ekibi):**
+- [ ] SCADA erişim yolu (sunucu, protokol, veritabanı görünümü / API), ekipman tag eşlemesi ve kayıt çözünürlüğü (K52, K53)
+- [ ] FT-76002: önek, birim, P&ID yeri, hangi sistemden okunduğu (K54)
+- [ ] DCS JI birimleri (kW?) — K09, K43 ve SCADA Q7 eşi için
 
 **Laboratuvar / saha:**
 - [ ] LIMS O2/CO/CO2 birimi (% görünüyor, spesifikasyon bandı ppm'e uyuyor; 26.11 numunesinde O2 0.044)
@@ -352,7 +411,8 @@ K18/K49 kuralı (panoda): son geçerli SAHA kaydı tasarım vakası değerini a�
 - Grafik kütüphanesi: d3 v7.
 - Veri setleri (`dashboard/data/`): `saha`, `lims`, `tasarim`, `kpi`, `kpi_esik`, `sim_kpi`, `sim_olay`. CSV'ler **LF** satır sonlu olmalı (CRLF, alan adlarını ve `dq` sayısını bozuyor — yaşandı).
 - K50 ve K51 `kpi.csv` / `kpi_esik.csv`'de tanımlı ama simülasyonda serileri yok; `sim_durum` yalnız serisi olan KPI'ları işlediği için panoda görünmezler. Hesap servisi yazılınca dolarlar.
-- Simülasyon senaryosu (`simulation/gen.py`, seed 20261202, 30 gün saatlik, bitiş 2026-12-02 14:00): K04 yavaş artış; K10 542 °C (SP 550); K41 tank seviyesi 33'e iniyor; K12 son 6 saat flatline (DQ 40 → gri); 20.11 H2 ürün vent olayı; 31.10'dan beri E-1375A körleme modu.
+- v3 (03.12.2026): L1 sırasına `HPU`, L3'e `Enerji` grubu eklendi. `sim_durum`, `kpi.csv` → `veri_kaynagi` SCADA ise not "Kaynak: SCADA (bağlanacak); gösterilen değer simülasyon", "teyitsiz" içeriyorsa kaynağı not olarak gösterir.
+- Simülasyon senaryosu (`simulation/gen.py`, seed 20261202, 30 gün saatlik, bitiş 2026-12-02 14:00): K04 yavaş artış; K10 542 °C (SP 550); K41 tank seviyesi 33'e iniyor; K12 son 6 saat flatline (DQ 40 → gri); 20.11 H2 ürün vent olayı; 31.10'dan beri E-1375A körleme modu. v3 serileri (K52–K61) eski `ar()` çağrılarından sonra üretilir, eski satırlar bayt bayt aynı kalır; K60 30 günde ~4 °C artar (son soğutucu kirlenmesi demosu), K55 ara sıra iki kompresör çalışırken düşer.
 
 ## 8. Kullanılan kütüphaneler ve araçlar
 
@@ -374,16 +434,18 @@ Hesap servisi ve OPC istemcisi için kütüphane **seçilmedi**. Öneri (karar d
 CLAUDE.md                     bu dosya
 docs/
   manifest.md                 işlenen dokümanlar, kullanıcı kararları, bekleyen girdiler
-  H2_takip_panosu_v1.xlsx     Tag_Sozlugu (196), KPI_Yetenek (51), Olcum_Boslugu (12)
-  H2_LLM_prompt_v1.txt        SYSTEM/USER şablonu, 11 teşhis kuralı, plant_config YAML, 3 görev
+  H2_takip_panosu_v1.xlsx     Tag_Sozlugu (326), KPI_Yetenek (61), Olcum_Boslugu (12)
+  H2_LLM_prompt_v1.txt        SYSTEM/USER şablonu, 13 teşhis kuralı, plant_config YAML, 3 görev
 data/
   tags.csv, kpi_yetenek.csv, olcum_boslugu.csv   xlsx sayfalarının CSV kopyası
+  c1350_egri.csv                                 C-1350 OEM performans eğrisi (3 nokta)
 extraction/                   PDF metninden sözlük üreten scriptler
   parse_alarm.py → output/alarms.json   (alarm listesi, sütun konumu ile ayrıştırma)
   hmb.py         → output/hmb.json      (H&MB 4 vaka)
   tags.py        → output/alltags.json  (P&ID + diğer dokümanlardaki tag'ler)
   kpi_v1.py                             (KPI listesi K ve ölçüm boşluğu G; build_v1 içinden exec edilir)
-  hpu_v1.py                             (HPU P&ID tag satırları, görüntüden doğrulanmış; build_v1 içinden exec edilir)
+  hpu_v1.py                             (HPU P&ID tag satırları + C-1350 OEM IO listesi; build_v1 içinden exec edilir)
+  elec_v1.py                            (DCS motor JI/II, SCADA yer tutucuları H2.ELEC.*, FT-76002; build_v1 içinden exec edilir)
   build_v1.py    → ../docs/H2_takip_panosu_v1.xlsx
   export_csv.py  → ../data/*.csv        (xlsx sayfalarından, LF)
 source_pdf/                   claude.ai "Hydrogen Plant" projesindeki 18 orijinal PDF (03.12.2026 itibarıyla)

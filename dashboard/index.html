@@ -300,6 +300,9 @@ dash.calc('sim_durum', {
       if (e.kpi_id === 'K10' && e1375 && st !== 'ok') { st = 'warn'; not = 'E-1375A körleme: geçici konfigürasyon'; }
       if (son.dq < 70) { st = 'grey'; why.unshift('DQ ' + son.dq); }
       const k = kpi.find((x) => x.kpi_id === e.kpi_id) || {};
+      const kaynak = String(k.veri_kaynagi || '');
+      if (/SCADA/.test(kaynak)) not = 'Kaynak: SCADA (bağlanacak); gösterilen değer simülasyon';
+      else if (/teyitsiz/.test(kaynak)) not = 'Kaynak: ' + kaynak;
       let mesafe = '';
       if (H !== null && L !== null) mesafe = 'H’ye ' + (H - v).toFixed(1) + ' · L’ye ' + (v - L).toFixed(1);
       else if (H !== null) mesafe = 'H ' + H + '’ye ' + (H - v).toFixed(2);
@@ -457,7 +460,7 @@ dash.draw('son-saha', (el) => { const q = dash.data('saha_kpi'); el.textContent 
     el.replaceChildren();
     if (q.status !== 'ok') { el.appendChild(mk('p', 'h2-muted', q.status === 'error' ? 'DCS verisi yüklenemedi.' : '—')); return; }
     const latest = q.data.map((r) => r.zaman).sort().pop();
-    const order = katman === 'L1' ? ['Besleme', 'Reformer', 'Fırın', 'Shift', 'PSA', 'Buhar'] : ['Yönetim'];
+    const order = katman === 'L1' ? ['Besleme', 'Reformer', 'Fırın', 'Shift', 'PSA', 'Buhar', 'HPU'] : ['Yönetim', 'Enerji'];
     const later = [];
     order.forEach((panel) => {
       const ks = q.data.filter((r) => r.katman === katman && r.panel === panel);

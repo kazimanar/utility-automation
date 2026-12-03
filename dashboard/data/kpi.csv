@@ -9,11 +9,11 @@ K07,Radyant çıkış O2,hesaplanabilir,L1,Fırın,AT-90072,%vol kuru,L 1.7,Alar
 K08,Çekiş ve ID fan damper marjı,hesaplanabilir,L1,Fırın,PIC-90071 PV − SP; PIC-90071 OP,"mmH2O, %","L −35, H −8.5; trip LL −40",Alarm Rev02,OPC
 K09,ID fan özgül gücü,hesaplanabilir,L2,Fırın,JI-90127|90132 / Q_yakma,kW/(Gcal/h),Eğim/EWMA,—,OPC
 K10,Besleme kızdırıcı yeterliliği (E-1375),hesaplanabilir,L1,Reformer,TIC-90034 PV − SP; FT-90074 / yük,"°C, kg/h","SP 550, H 570; FT-90074 ref tasarım 15.4 / normal 0.91 kg/h",Alarm Rev02; O&M Tablo 3-1,OPC
-K11,E-1375 baca gazı ΔT,hesaplanabilir,L2,Reformer,TE-90089 − TE-90068,°C,TE-90068 ref tasarım 850 / normal 734,O&M Tablo 3-6; E-1375 DS,OPC
+K11,E-1375 baca gazı ΔT (besleme kızdırıcı),hesaplanabilir,L1,Fırın,TE-90089 − TE-90068,°C,Ref 149 (E-1375 DS 999→850); O&M Tablo 3-5/3-6: 173 / 166,E-1375 DS Rev B; O&M Tablo 3-5/3-6,OPC
 K12,Reformer–quench–E-1374 hattı normalize ΔP,hesaplanabilir,L2,Reformer,(PT-90035 − PT-90048) × (ṁ_tas/ṁ)²; ṁ = NG + buhar,bar,"Tasarım 1.0, normal 0.5",O&M Tablo 3-4,OPC
 K13,Desülfürizer sıcaklık bandı,hesaplanabilir,L1,Besleme,"TT-90031, TT-90029",°C,Bant 350–400; alarm L 340 / H 380; SP 360,O&M §3.1.1; Alarm Rev02,OPC
 K14,Desülfürizer çıkış H2S,ölçülemiyor,L0,L0,—,ppm,<0.1 ppm,O&M Tablo 9-1,—
-K15,HTS sıcaklık artışı,hesaplanabilir,L2,Shift,TT-90047 − TT-90043,°C,"Tasarım 70.8, normal 44.9",H&MB,OPC
+K15,HTS sıcaklık artışı,hesaplanabilir,L1,Shift,TT-90047 − TT-90043,°C,"Tasarım 70.8, normal 44.9",H&MB,OPC
 K16,HTS giriş çiy noktası marjı,koşullu,L1,Shift,"TT-90043 − Tdew(PT-90048, y_H2O)",°C,≥30,O&M §3.1.3,OPC
 K17,HTS yatak ΔP,ölçülemiyor,L0,L0,—,bar,~0.06,O&M §3.1.3,—
 K18,"Metan kaçağı (methane slip, HTS giriş kuru CH4)",hesaplanabilir,L1,Reformer,SAHA HTS giriş CH4 (quench yalnız su ekler),% kuru,"Normal 0.61, tasarım 2.61",H&MB,SAHA
@@ -35,13 +35,13 @@ K33,İhraç buharı / H2,hesaplanabilir,L3,Yönetim,FT-90020k / FT-90180k; Q7: K
 K34,Kullanılabilirlik ve trip sayısı,koşullu,L3,Yönetim,Z-9000…9006 tetik olayları; yük < %30 süreleri,"adet, %",—,Safeguarding Narrative,OPC
 K35,Buhar–BFW dengesi (Q6),koşullu,L0,L0,FT-90092 − (FT-90019 + FT-90020 + FT-90021),kg/h,Sapma eğimi,H&MB normal,OPC
 K36,WHB blöf iletkenliği,hesaplanabilir,L1,Buhar,AT-90009,µS/cm,"SP 100, H 250",Alarm Rev02,OPC
-K37,WHB baca gazı yaklaşımı,hesaplanabilir,L2,Buhar,TE-90069 − Tsat(PT-90022),°C,TE-90069 ref 252 / 241; H 285,O&M; Alarm Rev02,OPC
+K37,WHB baca gazı yaklaşımı,hesaplanabilir,L1,Buhar,TE-90069 − Tsat(PT-90022),°C,TE-90069 ref 252 / 241; H 285,O&M; Alarm Rev02,OPC
 K38,WHB proses gazı çıkışı,hesaplanabilir,L2,Buhar,TT-90049,°C,"Ref 272 / 248; L 220, H 290",O&M; Alarm Rev02,OPC
 K39,Deaeratör çalışması,hesaplanabilir,L1,Buhar,"TT-90030, PT-90023, LT-90002","°C, barg, %",PIC SP 0.44; LIC SP 65,Alarm Rev02,OPC
 K40,BFW / buhar kimyası,ölçülemiyor,L0,L0,—,—,TBD-OEM,O&M Tablo 9-2,—
 K41,Kimyasal tüketim hızı,hesaplanabilir,L1,Buhar,"d(LT-90340)/dt, d(LT-90346)/dt",%/gün,L 30 %,Alarm Rev02,OPC
 K42,NG kompresör durum izleme (A/B),hesaplanabilir,L1,Besleme,"Titreşim, yatak T, yağ P/T/ΔP, filtre ΔP, deşarj T",çeşitli,Alarm Rev02 limitleri,Alarm Rev02,OPC
-K43,NG kompresör özgül gücü,koşullu,L2,Besleme,JI(C-1371) / FT-90027,kWh/kg,—,P&ID sh.10,OPC
+K43,NG kompresör özgül gücü,hesaplanabilir,L2,Besleme,(JI-90117 + JI-90122) / FT-90027,kWh/kg,Eğim/EWMA; JI birimi BULUNAMADI (kW kabul),P&ID sh.10,OPC
 K44,Quench sistemi,hesaplanabilir,L1,Shift,"TZE-90036, PDT-90085, PDIC-90082 OP","°C, bar","TZ-90036 SP 360 (<%60 yük) / 370 (>%60); trip LL 200, HH 430","Alarm Rev02 Not 5, 8",OPC
 K45,Quench su debisi,ölçülemiyor,L0,L0,—,kg/h,Normal 218.65 kg/h (akım 080),H&MB,—
 K46,Reformer tüp cidar sıcaklığı,ölçülemiyor,L0,L0,—,°C,—,O&M §10.5 (yıllık termografi),—
@@ -50,3 +50,13 @@ K48,"Baca emisyonları (NOx, CO)",ölçülemiyor,L0,L0,—,mg/Nm³,—,O&M Tablo
 K49,"CO kaçağı (CO slip, separatör çıkış kuru CO)",hesaplanabilir,L1,Shift,SAHA separatör çıkışı CO (kuru),% kuru,"Normal 1.01, tasarım 2.11","H&MB Rev C (akım 040, kuru)",SAHA
 K50,H2 ürün debisi çapraz kontrolü (Q7),koşullu,L0,L0,|FT-90180k − FT-13313| ÷ FT-13313 × 100,%,Mutlak eşik BİLİNMİYOR (FT-90180 ve FT-13313 doğruluk sınıfı yok); yalnız EWMA 2σ → sarı,"P&ID 07602, 01303; kontrol narratifi FY-90239",OPC
 K51,NG ithal dengesi (Q7),koşullu,L0,L0,|FT-76569k − (FT-90027 + FT-90028B)| ÷ FT-76569k × 100,%,Mutlak eşik BİLİNMİYOR; yalnız EWMA 2σ → sarı,P&ID 07651; P&ID A3-33208-PRO-022 TP-1,OPC
+K52,Tesis özgül elektrik tüketimi,koşullu,L3,Enerji,Σ SCADA ekipman enerjisi (X-1370 + HPU) ÷ Σ FT-90180k,kWh/kg,Tasarım ref. yok; yalnız EWMA,—,SCADA (bağlanacak)
+K53,H2 sıkıştırma özgül elektriği (C-1350),koşullu,L3,Enerji,SCADA C-1350A+B enerjisi ÷ FT-13313,kWh/kg,Yalnız EWMA,OEM IO listesi C-1350A-0008,SCADA (bağlanacak)
+K54,Özgül demin su tüketimi,koşullu,L3,Enerji,FT-76002 (günlük) ÷ FT-90180k (günlük),m³/t,Yalnız EWMA; FT-76002 birimi teyitsiz,Kullanıcı beyanı 03.12.2026,FT-76002 (kaynak teyitsiz)
+K55,C-1350 eğri performansı,koşullu,L1,HPU,FT-13313/0.0899 ÷ [Q_eğri(P_emiş) × n_çalışan] × 100,%,Ref 100 (OEM eğrisi); yalnız EWMA,OEM eğrisi C-1350A-0023 Rev A,"OPC (vendor, teyitsiz)"
+K56,WHB baca tarafı ΔT (E-1372),hesaplanabilir,L1,Fırın,TE-90068 − TE-90069,°C,"Tasarım 598, normal 493",O&M Tablo 3-5/3-6,OPC
+K57,E-1374 NG ön ısıtıcı ısınması,hesaplanabilir,L1,Besleme,TIC-90029 − TT-90026,°C,Tasarım 238,O&M Tablo 3-5; E-1374 DS,OPC
+K58,E-1372 proses tarafı ΔT,hesaplanabilir,L1,Shift,TT-90047 − TT-90049,°C,"Tasarım 132, normal 130",O&M Tablo 3-5/3-6,OPC
+K59,E-1373 BFW ısınması,hesaplanabilir,L1,Buhar,TIC-90008 − TT-90030,°C,Tasarım 50,O&M Tablo 3-5/3-6,OPC
+K60,Son soğutucu yaklaşımı,hesaplanabilir,L1,PSA,TZE-90073 − TT-76582 (CWS),°C,CW tasarım sıcaklığı yok; yalnız EWMA,O&M; P&ID 07651,OPC
+K61,C-1350 durum izleme (A/B),hesaplanabilir,L1,HPU,"OEM alarm sınırına en yakın DCS sinyali (H’ye kalan pay, %)",%,OEM IO listesi alarm/trip değerleri,OEM IO listesi C-1350A-0008 Rev E,"OPC (vendor, teyitsiz)"

@@ -47,4 +47,12 @@ ok(by.K18 && by.K49, 'K18 metan kaçağı ve K49 CO kaçağı satırları var');
 ok(by.K41 && by.K41.durum !== 'ok', 'K41 tank seviyesi düşüyor → uyarı');
 ok(Array.isArray(D.sim_teshis) && D.sim_teshis.length > 0, 'sim_teshis kuralları çalıştı');
 ok(D.saha_kpi.every((r) => r.q9 !== undefined), 'saha_kpi Q9 kontrolü her kayıtta');
+// v3 (03.12.2026): ΔT performansı, HPU, enerji
+ok(['K55', 'K56', 'K57', 'K58', 'K59', 'K60', 'K61'].every((k) => by[k] && by[k].katman === 'L1'), 'K55–K61 L1’de');
+ok(['K11', 'K15', 'K37'].every((k) => by[k] && by[k].katman === 'L1'), 'K11, K15, K37 L1’e taşındı');
+ok(by.K11.panel === 'Fırın' && by.K56.panel === 'Fırın' && by.K57.panel === 'Besleme' && by.K58.panel === 'Shift' && by.K59.panel === 'Buhar' && by.K60.panel === 'PSA', 'ΔT KPI’ları mevcut bloklara dağıtıldı');
+ok(by.K55.panel === 'HPU' && by.K61.panel === 'HPU' && /'HPU'\]/.test(html), 'HPU bloğu tanımlı ve sırada');
+ok(by.K60.durum !== 'ok', 'K60 son soğutucu yaklaşımı artıyor → uyarı');
+ok(['K52', 'K53', 'K54'].every((k) => by[k] && by[k].katman === 'L3' && by[k].panel === 'Enerji') && /'Enerji'\]/.test(html), 'K52–K54 L3 Enerji grubunda');
+ok(/SCADA/.test(by.K52.not) && /SCADA/.test(by.K53.not) && /FT-76002/.test(by.K54.not), 'SCADA / FT-76002 kaynak notu gösteriliyor');
 process.exit(fail ? 1 : 0);

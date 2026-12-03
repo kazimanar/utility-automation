@@ -30,7 +30,17 @@ K38,°C,248,O&M normal vaka,220,290,,,,0,,,Alarm Rev02 TI-90049,
 K39,%,65,SP LIC-90002,33,67,,,,0,,,Alarm Rev02 LIC-90002,Deaeratör seviyesi LIC-90002
 K41,%,60,,30,,,,,0,,,Alarm Rev02 LI-90340,O2 tutucu tank seviyesi LI-90340
 K42,mm/s,2.1,,,4.6,,5.1,,1,5,10,Alarm Rev02 VZA-90324 (Not 1),C-1371 kompresör titreşimi (maks.)
-K43,kWh/kg,0.32,,,,,,,1,2,4,—,
+K43,kWh/kg,,,,,,,,1,2,4,—,
 K44,°C,360,SP (<%60 yük),330,430,200,430,5,0,,,Alarm Rev02 TZI-90036 Not 5,Quench pot çıkışı TZI-90036
 K50,%,,,,,,,,1,,,"Q7; mutlak eşik BİLİNMİYOR, yalnız EWMA",H2 ürün debisi Q7 (FT-90180k ↔ FT-13313)
 K51,%,,,,,,,,1,,,"Q7; mutlak eşik BİLİNMİYOR, yalnız EWMA",NG ithal dengesi Q7 (FT-76569k ↔ FT-90027 + FT-90028B)
+K52,kWh/kg,,,,,,,,1,,,"SCADA bağlanınca; mutlak eşik yok, yalnız EWMA",
+K53,kWh/kg,,,,,,,,1,,,"SCADA bağlanınca; mutlak eşik yok, yalnız EWMA",
+K54,m³/t,,,,,,,,1,,,FT-76002 birimi teyitsiz; yalnız EWMA,
+K55,%,100,"OEM eğrisi (97.0 bara basma, 307 rpm)",,,,,,-1,,,OEM performans eğrisi V-1033005041-C-1350A-0023 Rev A,
+K56,°C,493,O&M normal vaka (734→241),,,,,,-1,,,O&M Tablo 3-6,
+K57,°C,238,O&M tasarım (117→355; normal vaka değeri yok),,,,,,-1,,,O&M Tablo 3-5,
+K58,°C,130,O&M normal vaka (378→248),,,,,,-1,,,O&M Tablo 3-6,
+K59,°C,50,O&M tasarım (107→157; normal vaka değeri yok),,,,,,-1,,,O&M Tablo 3-5,
+K60,°C,,,,,,,,1,,,CW tasarım sıcaklığı BULUNAMADI; yalnız EWMA,
+K61,%,,,,100,,,,1,,,OEM IO listesi (en yakın sinyalin H sınırına oranı; 100 = sınırda),C-1350 en yakın sinyal / OEM H (%)
