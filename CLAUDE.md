@@ -406,7 +406,7 @@ K18/K49 kuralı (panoda): son geçerli SAHA kaydı tasarım vakası değerini a�
 
 ## 7. Pano hakkında bilinmesi gerekenler
 
-- Yayındaki pano: Claude Data artifact, https://claude.ai/artifact/2bz3maGYGU5WwTLPh4EHKS — `files/index.html` v2 (kullanıcı 02.12.2026 17:28'de kaydetti; "premium katman" arayüzü dahil). **Şu an simülasyon verisi gösteriyor** (`sim_kpi`, `sim_olay`).
+- Yayındaki pano: Claude Data artifact, https://claude.ai/artifact/2bz3maGYGU5WwTLPh4EHKS — v3 (03.12.2026: HPU bloğu, L3 Enerji, ΔT KPI'ları; `kpi`, `kpi_esik`, `sim_kpi` veri setleri yeniden yüklendi). Veri setleri ve sayfa artifact veritabanında; pano herkese açıkken araçlarla yazılamıyor. **Şu an simülasyon verisi gösteriyor** (`sim_kpi`, `sim_olay`).
 - `dashboard/index.html` bu sürümün kopyasıdır. **Bağımsız çalışmaz**: Claude Data runtime'ına bağlı — `dash.calc(id,{inputs,fn})`, `dash.draw(id, el=>…)`, `dash.data(id)`, `data-source` / `data-field` / `data-where` öznitelikleri ve `--cds-*`, `--color-*` CSS token'ları runtime'dan gelir. Kurum içi sürüm için ya bu API'yi taklit eden küçük bir shim yazılmalı ya da hesaplar servise, çizim ayrı bir ön yüze taşınmalı.
 - Grafik kütüphanesi: d3 v7.
 - Veri setleri (`dashboard/data/`): `saha`, `lims`, `tasarim`, `kpi`, `kpi_esik`, `sim_kpi`, `sim_olay`. CSV'ler **LF** satır sonlu olmalı (CRLF, alan adlarını ve `dq` sayısını bozuyor — yaşandı).
