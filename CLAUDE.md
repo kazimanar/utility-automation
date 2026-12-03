@@ -223,6 +223,41 @@ Bağlantı kodu yazılmadan önce DCS ekibinden alınması gerekenler: endpoint,
 | 20-FY-90232A | H2.REF.E-1371.S_C.RATIO | mol/mol | evet (kullanıcı teyidi) |
 | 20-FT-90028B | H2.FUR.BURNER.NG_FUEL.FLOW | kg/h | evet |
 
+#### 3.1.1 HPU tag'leri (P&ID 07651 / 07602 / 01303, 03.12.2026'da eklendi)
+
+Birim, aralık ve alarm değerleri **BULUNAMADI** (Alarm List Rev02'de yoklar). Kompresör paketi P&ID'si `10-` önekini şart koşuyor. Paket vendor'a ait; aynı DCS/OPC'den okunup okunmadığı **BİLİNMİYOR**.
+
+| DCS tag | canonical_id | OPC okunur mu |
+|---|---|---|
+| 20-PI-76568 | H2.UTIL.BL.NG_IMP.PRESS | evet |
+| 20-FI-76569 | H2.UTIL.BL.NG_IMP.FLOW | evet |
+| 20-FY-76569 | H2.UTIL.BL.NG_IMP.FLOW_COMP | HAYIR (çıkarım, FY kuralı) → hesap servisi |
+| 20-FQ-76569 | H2.UTIL.BL.NG_IMP.TOTAL | BİLİNMİYOR |
+| 20-TI-76570 | H2.UTIL.BL.NG_IMP.TEMP | evet (çıkarım) |
+| 20-PI-76572 | H2.UTIL.BL.DMW.PRESS | evet |
+| 20-TI-76575 | H2.UTIL.BL.DMW.TEMP | evet (çıkarım) |
+| 20-PI-76579 | H2.UTIL.BL.CWS.PRESS | evet |
+| 20-FI-76580 | H2.UTIL.BL.CWS.FLOW | evet |
+| 20-TI-76582 | H2.UTIL.BL.CWS.TEMP | evet (çıkarım) |
+| 20-PI-76587 | H2.UTIL.BL.LN2.PRESS | evet |
+| 20-FI-76589 | H2.UTIL.BL.LN2.FLOW | evet |
+| 20-PIC-76003 | H2.HPU.F-1351.H2_BUF.PRESS_CTRL | PV evet; SP/OP teyitsiz |
+| 10-PICA-13330 | H2.HPU.C-1350.SUCT.PRESS_CTRL | BİLİNMİYOR (vendor paketi) |
+| 10-FQI-13313 | H2.HPU.C-1350.SUCT.FLOW | BİLİNMİYOR (vendor paketi) |
+| 10-TI-13314 | H2.HPU.C-1350.SUCT.TEMP | BİLİNMİYOR (vendor paketi) |
+| 10-PIA-13304 | H2.HPU.C-1350.DIS.PRESS | BİLİNMİYOR (vendor paketi) |
+| 10-GI-13344 / 10-HS-13344 | H2.HPU.C-1350.DIS.XV_POS / XV_CMD | BİLİNMİYOR (vendor paketi) |
+| 10-FIS-13315 / 13316 | H2.HPU.C-1350.N2_PURGE.FLOW_SW_1 / _2 | BİLİNMİYOR (vendor paketi) |
+| 10-FIA-13331 | H2.HPU.F-1352.N2_IN.FLOW | BİLİNMİYOR (vendor paketi) |
+| 10-LIA-13332 | H2.HPU.F-1352.LIQ.LEVEL | BİLİNMİYOR (vendor paketi) |
+| 10-XA-13301A/B, 10-XSA-13302A/B, 10-YA-13303A/B | H2.HPU.C-1350{A,B}.PKG.ALARM / PKG.TRIP / MOTORS.STOPPED | BİLİNMİYOR (vendor paketi) |
+
+Neden önemli:
+- **PIC-76003 OP**, PTA'nın H2 talebidir. Kontrol narratifine göre FY-90239 bunu 20.9–75.2 kg/h'e çevirip FIC-90180'in SP'si yapar. OP okunabilirse K25 talep takibinin doğrudan girdisi olur.
+- **FT-13313 Coriolis kütlesel debimetredir.** FE-90180 hesap sayfası bulunamadığı için FT-90180k'nın bağımsız Q7 referansı olabilir (K22, K27, K31–K33). Yalnız kararlı rejimde karşılaştırılmalı; F-1351 envanter değişimi aradaki farkı bozar.
+- **FT-76569**, ünitenin toplam NG ithalatını ölçer; FT-90027 + FT-90028B ile Q7 eşi olabilir. Arada başka tüketici olmadığı P&ID'den teyit edilmeli (çıkarım).
+- CWR hattında DCS göstergesi yok; yalnız lokal TG/PG var. Bu yüzden soğutma suyu ısı yükü DCS'ten hesaplanamaz.
+
 ### 3.2 OPC dışı kaynaklar (LIMS, SAHA)
 
 | kaynak | canonical_id | birim | rol |
@@ -292,7 +327,10 @@ K18/K49 kuralı (panoda): son geçerli SAHA kaydı tasarım vakası değerini a�
 
 **Doküman:**
 - [ ] Akış elemanı hesap sayfaları: FE-90171, 90180, 90064, 90019, 90027, 90020
-- [ ] HPU P&ID'leri (HPU Buffer Tank, Battery limit HPU, HPU Compressor Package) **işlenmedi** — PDF'ler `source_pdf/`, metinleri `source_txt/` içinde; tag sözlüğüne girmedi
+- [x] HPU P&ID'leri işlendi (03.12.2026): 29 tag `extraction/hpu_v1.py` → sözlük (§3.1.1). Eşleştirme sayfa görüntüsünden yapıldı; pdftotext harf ve numaraları ayırıyor
+- [ ] HPU tag'lerinin birim/aralık/alarm değerleri (Alarm List Rev02'de yok): HPU alarm listesi veya enstrüman indeksi gerekiyor
+- [ ] C-1350 vendor paketi sinyallerinin (10- önek) DCS/OPC'ye gelip gelmediği; PIC-76003 OP okunabilirliği
+- [ ] B.L. ile FT-90027/FT-90028B arasında başka NG tüketicisi var mı (FT-76569 Q7 eşi için)
 - [ ] Catalyst DS/SDS PDF'lerinden metin çıkmadı (taranmış) — OCR gerekiyor
 
 **Laboratuvar / saha:**
@@ -334,7 +372,7 @@ Hesap servisi ve OPC istemcisi için kütüphane **seçilmedi**. Öneri (karar d
 CLAUDE.md                     bu dosya
 docs/
   manifest.md                 işlenen dokümanlar, kullanıcı kararları, bekleyen girdiler
-  H2_takip_panosu_v1.xlsx     Tag_Sozlugu (167), KPI_Yetenek (49), Olcum_Boslugu (12)
+  H2_takip_panosu_v1.xlsx     Tag_Sozlugu (196), KPI_Yetenek (49), Olcum_Boslugu (12)
   H2_LLM_prompt_v1.txt        SYSTEM/USER şablonu, 10 teşhis kuralı, plant_config YAML, 3 görev
 data/
   tags.csv, kpi_yetenek.csv, olcum_boslugu.csv   xlsx sayfalarının CSV kopyası
@@ -343,7 +381,9 @@ extraction/                   PDF metninden sözlük üreten scriptler
   hmb.py         → output/hmb.json      (H&MB 4 vaka)
   tags.py        → output/alltags.json  (P&ID + diğer dokümanlardaki tag'ler)
   kpi_v1.py                             (KPI listesi K ve ölçüm boşluğu G; build_v1 içinden exec edilir)
+  hpu_v1.py                             (HPU P&ID tag satırları, görüntüden doğrulanmış; build_v1 içinden exec edilir)
   build_v1.py    → ../docs/H2_takip_panosu_v1.xlsx
+  export_csv.py  → ../data/*.csv        (xlsx sayfalarından, LF)
 source_pdf/                   claude.ai "Hydrogen Plant" projesindeki 18 orijinal PDF (03.12.2026 itibarıyla)
 source_txt/                   proje PDF'lerinin pdftotext çıktıları
 dashboard/
@@ -357,7 +397,7 @@ tests/calc_test.js            index.html'deki dash.calc bloklarını CSV'lerle �
 
 ```bash
 # Sözlüğü yeniden üret (sıra önemli)
-python3 extraction/parse_alarm.py && python3 extraction/hmb.py && python3 extraction/tags.py && python3 extraction/build_v1.py
+python3 extraction/parse_alarm.py && python3 extraction/hmb.py && python3 extraction/tags.py && python3 extraction/build_v1.py && python3 extraction/export_csv.py
 #   başka bir metin klasörü için: H2_TXT_DIR=/yol python3 extraction/...
 
 # Simülasyon verisini yeniden üret (bayt bayt aynı çıkar)

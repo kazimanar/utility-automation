@@ -20,7 +20,15 @@ Son üretim: 2026-12-02 · Sürüm v1.1
 | BURNERS API DATASHEET.pdf / PERFORMANCE CURVES.pdf | PRO-017 Rev B / Rev B | 2022 / 2021 |
 | CATALYST DATASHEETS / SAFETY DATASHEETS | Rev A | metin çıkmadı |
 | Kullanıcı ekran görüntüleri | LIMS Hydrogen numune 153832 (26.11.2026); saha portatif ölçüm kaydı 02–12.11.2026 | — |
-| HPU Buffer Tank PID / Battery limit HPU PID / HPU Compressor Package PID | — | **henüz işlenmedi** |
+| Battery limit HPU PID | 10330-20-120-PI-07651 Rev04 | 14.02.2025 |
+| HPU Buffer Tank PID (F-1351) | 10330-20-120-PI-07602 Rev02 | 14.02.2025 |
+| HPU Compressor Package PID (C-1350A/B, F-1352; 10- önek) | 10330-20-120-PI-01303 Rev04 | — |
+
+### HPU P&ID işleme notu (03.12.2026)
+- 29 DCS tag'i sözlüğe eklendi (`extraction/hpu_v1.py`). pdftotext enstrüman harfini ve numarasını ayrı satırlara düşürdüğü için eşleştirme 300–500 dpi sayfa görüntüsünden yapıldı.
+- Sözlüğe alınmayan saha göstergeleri: BL'de PG-76567, 76571, 76577, 76578, 76583, 76586 ve TG-76574, 76576, 76581, 76584, 76585; buffer tankta PI-76003A ve PSV-76004A/B (set 12 barg); kompresör paketinde FO-13312, PI-13305, 13308, 13333 ve PSE/PSV-13306 (set 12 barg).
+- F-1351 tasarım: ID×T/T 3.9 × 7.7 m; dizayn 12 barg / 80 °C; işletme 8.8 barg / 40 °C.
+- Bu tag'lerin hiçbiri Alarm List Rev02'de yok; birim, aralık ve alarm değerleri BULUNAMADI.
 
 ## Kullanıcı kararları (02.12.2026)
 - OPC: FT/PT/FI ham sinyaller okunuyor. FY hesap bloklarından yalnızca FY-90232A (S/C) okunuyor; K02 doğrudan bu tag'den. Diğer FY blokları, HC elle giriş blokları ve PSA adım durumu okunmuyor.
