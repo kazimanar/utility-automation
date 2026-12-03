@@ -1,0 +1,661 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.h2p{font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.h2p h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0 0 var(--cds-gap-xs)}
+.h2p h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-lg) 0 var(--cds-gap-sm)}
+.h2p h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.h2-lead{font-size:var(--cds-font-size-body);margin:0 0 var(--cds-gap-sm);max-width:75ch}
+.h2-muted{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.h2-sim{border:1px dashed var(--color-warn);color:var(--color-warn);border-radius:var(--cds-radius);padding:var(--cds-pad-sm) var(--cds-pad-md);font-size:var(--cds-font-size-caption);margin:0 0 var(--cds-gap-md)}
+.h2-sim b{font-weight:var(--cds-font-weight-medium)}
+.h2-src{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);margin:var(--cds-gap-sm) 0 var(--cds-gap-md)}
+.h2-chip{border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-xs) var(--cds-pad-sm);font-size:var(--cds-font-size-caption);background:var(--color-panel)}
+.h2-chip b{font-weight:var(--cds-font-weight-medium)}
+.h2-tabs{display:flex;gap:var(--cds-gap-xs);border-bottom:1px solid var(--color-border-line);margin-bottom:var(--cds-gap-md);overflow-x:auto}
+.h2-tab{background:none;border:0;border-bottom:2px solid transparent;padding:var(--cds-pad-sm) var(--cds-pad-md);font:inherit;color:var(--color-fg-muted);cursor:pointer;white-space:nowrap}
+.h2-tab[aria-selected="true"]{color:var(--color-fg);border-bottom-color:var(--color-fg)}
+.h2-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.h2-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:var(--cds-gap-md)}
+.h2-blocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:var(--cds-gap-md)}
+.h2-block{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md);border-top:4px solid var(--color-border-line)}
+.h2-block.st-bad{border-top-color:var(--color-bad)}
+.h2-block.st-warn{border-top-color:var(--color-warn)}
+.h2-block.st-grey{border-top-color:var(--cds-chart-muted)}
+.h2-bhead{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:var(--cds-gap-sm)}
+.h2-tile{border-top:1px solid var(--color-border-line);padding:var(--cds-pad-sm) 0}
+.h2-tile:first-of-type{border-top:0}
+.h2-trow{display:flex;justify-content:space-between;gap:var(--cds-gap-sm);align-items:baseline}
+.h2-tname{font-size:var(--cds-font-size-caption)}
+.h2-tval{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-heading);font-variant-numeric:tabular-nums;white-space:nowrap}
+.h2-tval.grey{color:var(--color-fg-muted)}
+.h2-tval.bad{color:var(--color-bad)}
+.h2-tval.warn{color:var(--color-warn)}
+.h2-vrow{display:flex;justify-content:space-between;align-items:center;gap:var(--cds-gap-sm)}
+.h2-spark{flex:0 1 120px;min-width:70px;height:28px}
+.h2-spark svg{display:block;width:100%;height:28px}
+.h2-badge{display:inline-block;font-size:var(--cds-font-size-caption);padding:0 var(--cds-pad-xs);border-radius:var(--cds-radius);border:1px solid var(--color-border-line);color:var(--color-fg-muted);white-space:nowrap}
+.h2-badge.bad{color:var(--color-bad);border-color:var(--color-bad)}
+.h2-badge.warn{color:var(--color-warn);border-color:var(--color-warn)}
+.h2-chart{position:relative;min-height:240px}
+.h2-chart svg{display:block;width:100%}
+.h2-chart .axis text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.h2-chart .axis path,.h2-chart .axis line{stroke:var(--cds-chart-axis)}
+.h2-chart .grid line{stroke:var(--cds-chart-grid)}
+.h2-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:var(--cds-pad-xs) var(--cds-pad-sm);font-size:var(--cds-font-size-caption);white-space:nowrap}
+.h2-legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:var(--cds-gap-xs)}
+.h2-legend i{display:inline-block;width:14px;height:0;border-top:2px solid;vertical-align:middle;margin-right:4px}
+.h2-legend i.ref{border-top-style:dashed}
+.h2-tablewrap{overflow-x:auto}
+.h2p table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.h2p th,.h2p td{text-align:left;padding:var(--cds-pad-xs) var(--cds-pad-sm);border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.h2p th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.h2p td.n,.h2p th.n{text-align:right}
+.h2-bad{color:var(--color-bad)}
+.h2-warn{color:var(--color-warn)}
+.h2-ul{margin:0;padding-left:1.2em;font-size:var(--cds-font-size-caption)}
+.h2-ul li{margin-bottom:var(--cds-gap-xs)}
+.h2-ctl{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center;margin-bottom:var(--cds-gap-sm)}
+/* premium katman */
+.h2p{--h2-warn:color-mix(in oklab,var(--color-warn) 45%,#e39b0b);--h2-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.h2-warn{color:var(--h2-warn)}
+.h2-strip{position:sticky;top:0;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:var(--cds-gap-xs) var(--cds-gap-sm);padding:var(--cds-pad-sm) 0;margin:0 0 var(--cds-gap-sm);background:var(--color-bg);border-bottom:1px solid var(--color-border-line)}
+.h2-pill{display:inline-flex;align-items:baseline;gap:4px;font-size:var(--cds-font-size-caption);padding:2px var(--cds-pad-sm);border-radius:999px;border:1px solid var(--color-border-line);color:var(--color-fg-muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.h2-pill b{font-weight:var(--cds-font-weight-medium);color:var(--color-fg)}
+.h2-pill.p-bad:not(.zero){border-color:var(--color-bad);color:var(--color-bad);background:color-mix(in oklab,var(--color-bad) 10%,transparent)}
+.h2-pill.p-warn:not(.zero){border-color:var(--h2-warn);color:var(--h2-warn);background:color-mix(in oklab,var(--h2-warn) 12%,transparent)}
+.h2-pill.p-bad:not(.zero) b,.h2-pill.p-warn:not(.zero) b{color:inherit}
+.h2-pill.zero{opacity:.5}
+.h2-strip-time{margin-left:auto;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.h2-help{margin:0 0 var(--cds-gap-sm);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.h2-help summary{cursor:pointer;width:max-content}
+.h2-help p{margin:var(--cds-gap-xs) 0 0;max-width:75ch}
+.h2-block{border-top-width:3px}
+.h2-block.st-warn{border-top-color:var(--h2-warn)}
+.h2-tile{display:grid;gap:3px;padding:var(--cds-pad-sm) 0}
+.h2-tile.is-warn,.h2-tile.is-bad,.h2-tile.is-grey{padding-left:var(--cds-pad-sm);box-shadow:inset 3px 0 0 var(--h2-warn)}
+.h2-tile.is-bad{box-shadow:inset 3px 0 0 var(--color-bad)}
+.h2-tile.is-grey{box-shadow:inset 3px 0 0 var(--cds-chart-muted)}
+.h2-tn{min-width:0}
+.h2-tname{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium)}
+.h2-tag{font-family:var(--h2-mono);font-size:11px;color:var(--color-fg-muted);margin-left:6px;letter-spacing:.02em;white-space:nowrap}
+.h2-vrow{display:grid;grid-template-columns:auto minmax(60px,1fr);align-items:center;gap:var(--cds-gap-md)}
+.h2-tval{line-height:1.15}
+.h2-tval.warn{color:var(--h2-warn)}
+.h2-unit{font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-left:3px}
+.h2-unit.pre{margin:0 1px 0 0}
+.h2-spark{height:30px;min-width:0;flex:none}
+.h2-spark svg{display:block;height:30px;width:100%}
+.h2-barrow{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:var(--cds-gap-xs);font-size:11px;color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.h2-lbl{white-space:nowrap;min-width:0}
+.h2-track{position:relative;height:6px;border-radius:3px;background:var(--color-border-line)}
+.h2-zone{position:absolute;top:0;bottom:0;background:color-mix(in oklab,var(--color-bad) 35%,transparent)}
+.h2-zone.warn{background:color-mix(in oklab,var(--h2-warn) 40%,transparent)}
+.h2-reftick{position:absolute;top:-2px;bottom:-2px;width:1px;background:var(--color-fg-muted)}
+.h2-mark{position:absolute;top:-4px;width:3px;height:14px;margin-left:-1.5px;border-radius:2px;background:var(--color-fg)}
+.h2-meta{font-size:11px;color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.h2-why{font-size:var(--cds-font-size-caption);color:var(--h2-warn)}
+.h2-tile.is-bad .h2-why{color:var(--color-bad)}
+.h2-tile.is-grey .h2-why{color:var(--color-fg-muted)}
+.h2-note{display:inline-flex;align-items:center;gap:6px;justify-self:start;font-size:11px;padding:2px var(--cds-pad-sm);border-radius:999px;background:color-mix(in oklab,var(--h2-warn) 12%,transparent);color:var(--color-fg)}
+.h2-note::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--h2-warn);flex:none}
+.h2-badge.warn{color:var(--h2-warn);border-color:var(--h2-warn)}
+</style>
+
+<div class="h2p">
+  <h1 id="baslik">H2 Ünitesi (X-1370) — Takip Panosu</h1>
+  <div class="h2-sim" id="sim-uyari"><b>SİMÜLASYON.</b> DCS/OPC değerleri gerçek değildir; panonun bağlantı kurulduktan sonraki görünümünü göstermek için H&amp;MB normal vakası ve saha kayıtları etrafında üretildi. Eşikler ve referanslar gerçek dokümanlardan (Alarm List Rev02, H&amp;MB Rev C, O&amp;M). Saha (SAHA) ve LIMS değerleri gerçektir.</div>
+  <div class="h2-strip" id="ozet">
+    <span class="h2-pill p-bad"><b data-draw="say-bad" data-source="sim_durum">—</b> aksiyon</span>
+    <span class="h2-pill p-warn"><b data-draw="say-warn" data-source="sim_durum">—</b> izle</span>
+    <span class="h2-pill p-grey"><b data-draw="say-grey" data-source="sim_durum">—</b> veri şüpheli</span>
+    <span class="h2-pill p-ok"><b data-draw="say-ok" data-source="sim_durum">—</b> normal</span>
+    <span class="h2-strip-time">Son DCS verisi <b data-draw="son-zaman" data-source="sim_durum">—</b></span>
+  </div>
+  <div class="h2-src" id="kaynaklar">
+    <span class="h2-chip"><b>DCS (simülasyon):</b> saatlik kararlı rejim, 30 gün</span>
+    <span class="h2-chip"><b>LIMS (H2 ürün):</b> son numune <span data-draw="lims-tarih" data-source="lims" data-field="tarih" data-row="0">—</span></span>
+    <span class="h2-chip"><b>SAHA portatif:</b> son kayıt <span data-draw="son-saha" data-source="saha_kpi" data-field="kayit_id" data-row="0">—</span></span>
+    <span class="h2-chip"><b>Mod:</b> E-1375A bir coil körlü (geçici)</span>
+  </div>
+
+  <div class="h2-tabs" role="tablist" id="sekmeler">
+    <button class="h2-tab" role="tab" data-tab="l1" aria-selected="true">L1 Operatör</button>
+    <button class="h2-tab" role="tab" data-tab="l2" aria-selected="false">L2 Mühendis</button>
+    <button class="h2-tab" role="tab" data-tab="l0" aria-selected="false">L0 Veri sağlığı</button>
+    <button class="h2-tab" role="tab" data-tab="l3" aria-selected="false">L3 Yönetim</button>
+  </div>
+
+  <section id="l1" data-tab-panel="l1">
+    <details class="h2-help" id="okuma"><summary>Pano nasıl okunur</summary><p>Bloklar proses akış sırasındadır: Besleme → Reformer → Fırın → Shift → PSA → Buhar. Normal KPI'lar sessizdir; yalnızca izle (amber), aksiyon (kırmızı) ve veri şüpheli (gri, DQ &lt; 70) satırları işaretlenir. Çizgi grafik son 24 saati gösterir: açık bant referans ± tolerans, kesikli kırmızı çizgi alarm sınırı, nokta son değer. Alttaki çubukta renkli uçlar L/H alarm bölgesi, ince çentik referans, kalın işaret son değerdir. Zaman yalnızca üst şeritteki son DCS verisinden farklıysa satırda yazılır.</p></details>
+    <div class="h2-blocks" id="l1-bloklar" data-draw="l1-blocks" data-source="sim_durum kpi"></div>
+  </section>
+
+  <section id="l2" data-tab-panel="l2" hidden>
+    <h2 id="trend">KPI trendi (30 gün)</h2>
+    <div class="h2-ctl"><select class="dash-select" data-draw="kpi-sec" aria-label="KPI seç" data-source="sim_durum"></select><span class="h2-muted" data-draw="kpi-bilgi" data-source="sim_durum">—</span></div>
+    <div class="h2-card" id="kart-trend">
+      <div class="h2-chart" data-draw="ch-trend" data-source="sim_kpi sim_durum kpi_esik sim_olay"></div>
+      <div class="h2-legend"><span><i style="border-color:var(--cds-chart-muted)"></i>Saatlik</span><span><i data-draw="lg-med"></i>Günlük medyan</span><span><i style="border-color:var(--cds-chart-reference)" class="ref"></i>Referans</span><span><i style="border-color:var(--cds-chart-status-critical)" class="ref"></i>Alarm sınırı</span><span>▏Olay</span></div>
+    </div>
+    <h2 id="teshis">Teşhis kartı</h2>
+    <p class="h2-muted">Bir neden yalnızca iki bağımsız KPI aynı yönü gösterdiğinde adıyla söylenir; tek KPI'lık sinyal “izle” olarak kalır.</p>
+    <div class="h2-tablewrap">
+      <table id="teshis-tablo" data-source="sim_teshis" data-row-key="kural">
+        <thead><tr><th data-field="kural">Kural</th><th data-field="sonuc">Sonuç</th><th data-field="aciklama">Açıklama</th></tr></thead>
+        <tbody data-draw="teshis-rows"></tbody>
+      </table>
+    </div>
+    <h2 id="saha-grafik">Saha ölçümleri (gerçek)</h2>
+    <div class="h2-grid">
+      <div class="h2-card" id="kart-ch4"><h3>K18 Metan kaçağı — HTS giriş kuru CH4 (%)</h3><div class="h2-chart" data-draw="ch-ch4" data-source="saha_kpi tasarim"></div></div>
+      <div class="h2-card" id="kart-conv"><h3>K20 HTS CO dönüşümü (%, tahmini)</h3><div class="h2-chart" data-draw="ch-conv" data-source="saha_kpi tasarim"></div></div>
+    </div>
+  </section>
+
+  <section id="l0" data-tab-panel="l0" hidden>
+    <h2 id="dq">DCS veri kalitesi</h2>
+    <div class="h2-tablewrap">
+      <table id="dq-dcs" data-source="sim_durum" data-row-key="kpi_id">
+        <thead><tr><th data-field="kpi_id">KPI</th><th data-field="ad">Ad</th><th class="n" data-field="dq">DQ</th><th data-field="zaman">Son veri</th><th data-field="neden">Durum nedeni</th></tr></thead>
+        <tbody data-draw="dq-dcs-rows"></tbody>
+      </table>
+    </div>
+    <h2 id="olaylar">Olaylar ve modlar</h2>
+    <div class="h2-tablewrap">
+      <table id="olay-tablo" data-source="sim_olay" data-row-key="baslangic">
+        <thead><tr><th data-field="baslangic">Başlangıç</th><th data-field="bitis">Bitiş</th><th data-field="tur">Tür</th><th data-field="aciklama">Açıklama</th></tr></thead>
+        <tbody data-draw="olay-rows"></tbody>
+      </table>
+    </div>
+    <h2 id="saha-dq">SAHA kayıtları (gerçek)</h2>
+    <div class="h2-tablewrap">
+      <table id="dq-tablo" data-source="saha_kpi" data-row-key="kayit_id">
+        <thead><tr><th data-field="kayit_id">Kayıt</th><th class="n" data-field="hts_toplam">HTS toplam %</th><th class="n" data-field="psa_toplam">PSA toplam %</th><th class="n" data-field="o2_max">Maks. O2 %</th><th class="n" data-field="c_fark">C dengesi farkı</th><th data-field="q9">Sonuç</th></tr></thead>
+        <tbody data-draw="dq-rows"></tbody>
+      </table>
+    </div>
+    <h2 id="lims-dq">LIMS — H2 ürün numunesi (gerçek)</h2>
+    <div class="h2-tablewrap">
+      <table id="lims-tablo" data-source="lims_kontrol" data-row-key="bilesen">
+        <thead><tr><th data-field="bilesen">Bileşen</th><th class="n" data-field="sonuc">Sonuç</th><th data-field="birim">Birim</th><th data-field="spes">Spesifikasyon</th><th data-field="durum">Durum</th></tr></thead>
+        <tbody data-draw="lims-rows"></tbody>
+      </table>
+    </div>
+    <h2 id="olculemeyen">Ölçülemeyen KPI'lar</h2>
+    <ul class="h2-ul" data-draw="olcum-yok" data-source="kpi"></ul>
+  </section>
+
+  <section id="l3" data-tab-panel="l3" hidden>
+    <div class="h2-blocks" data-draw="l3-tiles" data-source="sim_durum kpi"></div>
+    <h2 id="ng-trend">Brüt ve net özgül NG (günlük medyan, kg NG / kg H2)</h2>
+    <p class="h2-muted">Brüt değer PTA purge katkısıyla oynar; verim için net değer (purge hariç) okunur.</p>
+    <div class="h2-card" id="kart-ng"><div class="h2-chart" data-draw="ch-ng" data-source="sim_durum kpi_esik"></div><div class="h2-legend" data-draw="lg-ng"></div></div>
+  </section>
+</div>
+
+<script>
+dash.calc('saha_kpi', {
+  title: 'Saha kayıtlarından KPI ve DQ',
+  description: 'Her saha kaydı için K18, K20, K29, K30, Q9 toplamları ve HTS karbon dengesi; en yeni kayıt ilk satırda.',
+  inputs: ['saha'],
+  fn: (saha) => {
+    const n = (v) => (v === null || v === undefined || v === '') ? null : +v;
+    const r2 = (v) => v === null || !isFinite(v) ? null : Math.round(v * 100) / 100;
+    const PURGE_CO2 = 1.49; // H&MB akım 050, normal vaka
+    return saha.map((s) => {
+      const yi = n(s.hts_co) / 100, yo = n(s.sep_co) / 100;
+      const X = (yi - yo) / (yi * (1 + yo));
+      const cIn = n(s.hts_ch4) + n(s.hts_co) + n(s.hts_co2);
+      const cOutExp = cIn / (1 + X * yi);
+      const cOut = n(s.sep_ch4) + n(s.sep_co) + n(s.sep_co2);
+      const xs = (n(s.psa_co2) - PURGE_CO2) / (n(s.sep_co2) - PURGE_CO2);
+      const htsSum = n(s.hts_ch4) + n(s.hts_o2) + n(s.hts_co) + n(s.hts_co2) + n(s.hts_h2) + n(s.hts_bal);
+      const psaSum = n(s.psa_ch4) + n(s.psa_o2) + n(s.psa_co) + n(s.psa_co2) + n(s.psa_h2) + n(s.psa_bal);
+      const o2 = Math.max(n(s.hts_o2), n(s.psa_o2), n(s.sep_o2));
+      const cf = cOutExp - cOut;
+      const fails = [];
+      if (Math.abs(htsSum - 100) > 1) fails.push('HTS toplamı');
+      if (Math.abs(psaSum - 100) > 1) fails.push('PSA toplamı');
+      if (o2 > 0.10) fails.push('O2');
+      if (Math.abs(cf) > 1.5) fails.push('C dengesi');
+      return {
+        kayit_id: s.kayit_id, tarih: s.tarih,
+        k18: r2(n(s.hts_ch4)), sep_co: r2(n(s.sep_co)), k20: r2(X * 100), k29: r2((1 - xs) * 100), k30: r2(n(s.psa_bal)),
+        hts_toplam: r2(htsSum), psa_toplam: r2(psaSum), o2_max: r2(o2), c_fark: r2(cf),
+        q9: fails.length ? 'Şüpheli: ' + fails.join(', ') : 'Geçti',
+        hts_ok: Math.abs(htsSum - 100) <= 1 ? 1 : 0,
+        hts_yatak: n(s.hts_yatak_T_C), reformer: n(s.reformer_T_C), yuk: n(s.yuk_pct), s_c: n(s.s_c),
+        h2: n(s.h2_uretim_kgh), ng: n(s.ng_besleme_kgh)
+      };
+    }).sort((a, b) => (a.tarih < b.tarih ? 1 : -1));
+  }
+});
+
+dash.calc('lims_kontrol', {
+  title: 'LIMS birim kontrolü',
+  description: 'LIMS H2 ürün sonuçları; birimi spesifikasyon bandıyla tutarsız olanlar işaretlenir.',
+  inputs: ['lims'],
+  fn: (lims) => lims.map((r) => {
+    const ust = +r.spes_ust, alt = +r.spes_alt, v = +r.sonuc;
+    let durum;
+    if (r.bilesen === 'Purity') durum = v < alt ? 'Aksiyon: spesifikasyon altı' : 'Normal';
+    else if (r.birim === '%' && ust > 100) durum = 'Birim imkânsız (% ile 0–' + ust + ')';
+    else if (r.birim === '%' && ust >= 1) durum = 'Birim teyitsiz (ppm olabilir)';
+    else durum = v > ust ? 'Aksiyon: spesifikasyon üstü' : 'Normal';
+    return { bilesen: r.bilesen, sonuc: v, birim: r.birim, spes: alt + '–' + ust, durum, tarih: r.tarih };
+  })
+});
+
+dash.calc('sim_durum', {
+  title: 'KPI durumu (simülasyon)',
+  description: 'Her KPI için son değer, DQ ve üç sinyalin en kötüsü: mutlak limit, referans sapması, 14 günlük Theil–Sen eğimi ve EWMA (λ = 0,2). DQ < 70 gri.',
+  inputs: ['sim_kpi', 'kpi_esik', 'kpi', 'sim_olay', 'saha_kpi', 'tasarim'],
+  fn: (sim, esik, kpi, olay, saha, tasarim) => {
+    const num = (v) => (v === null || v === undefined || v === '') ? null : +v;
+    const med = (a) => { const s = a.slice().sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+    const by = {};
+    sim.forEach((r) => { (by[r.kpi_id] = by[r.kpi_id] || []).push({ z: r.zaman, v: +r.deger, dq: +r.dq }); });
+    const e1375 = olay.some((o) => o.tur === 'mod' && /E-1375A/.test(o.aciklama) && !o.bitis);
+    const RANK = { ok: 0, grey: 1, warn: 2, bad: 3 };
+    const rows = esik.filter((e) => by[e.kpi_id]).map((e) => {
+      const s = by[e.kpi_id].sort((a, b) => (a.z < b.z ? -1 : 1));
+      const son = s[s.length - 1];
+      const ref = num(e.ref), L = num(e.L), H = num(e.H), LL = num(e.LL), HH = num(e.HH), tol = num(e.ref_tol);
+      const days = {};
+      s.forEach((p) => { (days[p.z.slice(0, 10)] = days[p.z.slice(0, 10)] || []).push(p.v); });
+      const gun = Object.keys(days).sort().map((g) => ({ g, v: med(days[g]) }));
+      const last14 = gun.slice(-14), sl = [];
+      for (let i = 0; i < last14.length; i++) for (let j = i + 1; j < last14.length; j++) sl.push((last14[j].v - last14[i].v) / (j - i));
+      const slopeWk = sl.length ? med(sl) * 7 : 0;
+      const base = Math.abs(ref || med(gun.map((d) => d.v))) || 1;
+      const slopePct = slopeWk / base * 100;
+      const vals = gun.map((d) => d.v), mu = vals.reduce((a, b) => a + b, 0) / vals.length;
+      const sd = Math.sqrt(vals.reduce((a, b) => a + (b - mu) ** 2, 0) / Math.max(1, vals.length - 1)) || 1e-9;
+      const lam = 0.2, se = sd * Math.sqrt(lam / (2 - lam));
+      let ew = vals[0]; const zs = [];
+      vals.forEach((v) => { ew = lam * v + (1 - lam) * ew; zs.push((ew - mu) / se); });
+      const z = zs[zs.length - 1];
+      let st = 'ok'; const why = [];
+      const up = (lvl, t) => { if (RANK[lvl] > RANK[st]) st = lvl; why.push(t); };
+      const v = son.v;
+      if ((HH !== null && v >= HH) || (LL !== null && v <= LL)) up('bad', 'trip sınırı');
+      else if (H !== null && v >= H) up('bad', 'H ' + H + ' aşıldı');
+      else if (L !== null && v <= L) up('bad', 'L ' + L + ' altında');
+      else if (H !== null && ref !== null && v >= ref + 0.9 * (H - ref)) up('warn', 'H ' + H + ' sınırına yakın');
+      else if (L !== null && ref !== null && v <= ref - 0.9 * (ref - L)) up('warn', 'L ' + L + ' sınırına yakın');
+      if (tol !== null && ref !== null && Math.abs(v - ref) > tol) up('warn', 'referanstan ' + (v - ref).toFixed(1) + ' sapma');
+      const yon = num(e.egim_yon) || 0, ys = num(e.egim_sari), yk = num(e.egim_kirmizi);
+      if (yon && ys !== null) {
+        const bad = yon * slopePct;
+        if (yk !== null && bad >= yk) up('bad', 'eğim %' + slopePct.toFixed(1) + '/hafta');
+        else if (bad >= ys) up('warn', 'eğim %' + slopePct.toFixed(1) + '/hafta');
+      }
+      if (yon) {
+        const last3 = zs.slice(-3);
+        if (last3.length === 3 && last3.every((q) => yon * q > 3)) up('bad', 'EWMA 3σ dışı (3 gün)');
+        else if (yon * z > 2) up('warn', 'EWMA 2σ dışı');
+      }
+      let not = '';
+      if (e.kpi_id === 'K10' && e1375 && st !== 'ok') { st = 'warn'; not = 'E-1375A körleme: geçici konfigürasyon'; }
+      if (son.dq < 70) { st = 'grey'; why.unshift('DQ ' + son.dq); }
+      const k = kpi.find((x) => x.kpi_id === e.kpi_id) || {};
+      let mesafe = '';
+      if (H !== null && L !== null) mesafe = 'H’ye ' + (H - v).toFixed(1) + ' · L’ye ' + (v - L).toFixed(1);
+      else if (H !== null) mesafe = 'H ' + H + '’ye ' + (H - v).toFixed(2);
+      else if (L !== null) mesafe = 'L ' + L + '’ye ' + (v - L).toFixed(2);
+      else if (ref !== null) mesafe = 'referans ' + ref + ' (' + e.ref_ad + ')';
+      return {
+        kpi_id: e.kpi_id, ad: e.gosterim || k.ad || e.kpi_id, birim: e.birim, katman: k.katman || '', panel: k.panel || '',
+        son: Math.round(v * 1000) / 1000, zaman: son.z, dq: son.dq, durum: st, neden: why.join('; ') || 'normal', not,
+        mesafe, egim_pct: Math.round(slopePct * 10) / 10, ref, L, H, tol,
+        spark: s.slice(-24).map((p) => p.v), gun
+      };
+    });
+    // Saha ölçümünden: metan kaçağı (HTS giriş kuru CH4) ve CO kaçağı (separatör çıkış kuru CO)
+    const nrm = tasarim.find((t) => t.vaka === 'Normal') || {}, tas = tasarim.find((t) => t.vaka === 'Tasarım') || {};
+    const ok = saha.filter((r) => r.hts_ok === 1).slice().sort((a, b) => (a.tarih < b.tarih ? -1 : 1));
+    const slip = (id, ad, field, refField) => {
+      if (!ok.length) return null;
+      const k = kpi.find((x) => x.kpi_id === id) || {};
+      const son = ok[ok.length - 1], v = son[field], ref = num(nrm[refField]), dz = num(tas[refField]);
+      let st = 'ok'; const why = [];
+      if (dz !== null && v > dz) { st = 'warn'; why.push('tasarım vakası ' + dz + ' üstünde'); }
+      else if (ref !== null && v > 1.5 * ref) { st = 'warn'; why.push('normal vakanın ' + (v / ref).toFixed(1) + ' katı'); }
+      return {
+        kpi_id: id, ad, birim: '% kuru', katman: k.katman || 'L1', panel: k.panel || '',
+        son: v, zaman: son.tarih, dq: 80, durum: st, neden: why.join('; ') || 'normal',
+        not: 'SAHA portatif ölçüm; span gazı doğrulaması bekliyor (tahmini)',
+        mesafe: 'normal ' + ref + ' · tasarım ' + dz, egim_pct: 0, ref, L: null, H: dz,
+        spark: ok.slice(-7).map((r) => r[field]), gun: ok.map((r) => ({ g: r.tarih, v: r[field] }))
+      };
+    };
+    return rows.concat([
+      slip('K18', 'Metan kaçağı (HTS giriş kuru CH4)', 'k18', 'hts_giris_ch4'),
+      slip('K49', 'CO kaçağı (separatör çıkış kuru CO)', 'sep_co', 'hts_cikis_co')
+    ].filter(Boolean));
+  }
+});
+
+dash.calc('sim_teshis', {
+  title: 'Teşhis kuralları (simülasyon)',
+  description: 'Spesifikasyondaki sekiz teşhis kuralının KPI durumlarına göre değerlendirmesi.',
+  inputs: ['sim_durum', 'saha_kpi'],
+  fn: (d, saha) => {
+    const g = (id) => d.find((x) => x.kpi_id === id);
+    const s = (id, yon, esik) => { const k = g(id); return k ? yon * k.egim_pct >= esik : false; };
+    const out = [];
+    const add = (kural, sonuc, aciklama) => out.push({ kural, sonuc, aciklama });
+    add('R1 · K18↑ ve K19↑', 'veri yetersiz', 'K19 ATE OPC + saha bileşimi gerektirir; saha kayıtlarında metan kaçağı H&MB normaliyle uyumlu.');
+    const r2a = s('K04', 1, 2), r2b = s('K05', 1, 2);
+    add('R2 · K04↑ ve K05↑', r2a && r2b ? 'tetiklendi' : (r2a || r2b ? 'tek KPI' : 'yok'),
+      r2a && r2b ? 'Tüp içi ısı transferi düşüşü olası; K12 ve termografi ile teyit.' : (r2a ? 'K04 %' + g('K04').egim_pct + '/hafta artıyor, K05 desteklemiyor: neden söylenmez, izle.' : 'Belirti yok.'));
+    add('R3 · K15↓ ve K20↓', s('K15', -1, 3) ? 'tek KPI' : 'yok', 'K15 eğimi %' + (g('K15') ? g('K15').egim_pct : '—') + '/hafta; K20 saha kaydı tahmini.');
+    const k22 = s('K22', -1, 1), k23 = g('K23') && g('K23').durum === 'ok';
+    add('R4 · K22↓, K23 sabit', k22 && k23 ? 'tetiklendi' : 'yok', k22 ? 'PSA vana kaçağı veya adsorban bozulması olası; K28 farkına bak.' : 'Geri kazanım eğimi eşik içinde.');
+    add('R5 · K24 N2↑ ve K30↑', 'veri yetersiz', 'LIMS’te tek numune var; eğim için en az 10 kayıt gerekir.');
+    const k10 = g('K10');
+    add('R6 · K10 sapması ve FT-90074≈0', k10 && k10.durum !== 'ok' ? 'bilinen durum' : 'yok', k10 && k10.not ? k10.not + '; K11 izlenir.' : 'Belirti yok.');
+    add('R7 · K08 OP→100 ve K07↓', 'veri yok', 'ID fan damper OP simülasyonda yok.');
+    const k31 = g('K31'); let sw = null;
+    if (k31) { const a = k31.spark; sw = (Math.max(...a) - Math.min(...a)) / (a.slice().sort((x, y) => x - y)[a.length >> 1]) * 100; }
+    add('R8 · K31 salınımı, K01 sabit', sw !== null && sw > 30 ? 'tetiklendi' : 'yok', sw !== null ? 'Son 24 saatte K31 salınımı %' + sw.toFixed(0) + '; purge katkısı, verim kaybı değil. K32’ye bakılır.' : '');
+    return out;
+  }
+});
+</script>
+
+<script>
+(function () {
+  const tabs = document.querySelectorAll('.h2-tab');
+  const panels = document.querySelectorAll('[data-tab-panel]');
+  function open(id) {
+    let found = false;
+    panels.forEach((p) => { const on = p.getAttribute('data-tab-panel') === id; if (on) found = true; p.hidden = !on; });
+    if (!found) return;
+    tabs.forEach((t) => t.setAttribute('aria-selected', t.getAttribute('data-tab') === id ? 'true' : 'false'));
+    dash.setLink(id);
+  }
+  tabs.forEach((t) => t.addEventListener('click', () => open(t.getAttribute('data-tab'))));
+  const h = (location.hash || '').replace('#', '');
+  if (h) open(h);
+  window.addEventListener('beforeprint', () => panels.forEach((p) => { p.hidden = false; }));
+  window.addEventListener('afterprint', () => { const sel = document.querySelector('.h2-tab[aria-selected="true"]'); open(sel ? sel.getAttribute('data-tab') : 'l1'); });
+})();
+window.h2fmt = {
+  kayit: (s) => s ? s.slice(8, 10) + '.' + s.slice(5, 7) + ' ' + s.slice(11, 16) : '—',
+  num: (v, d) => (v === null || v === undefined || !isFinite(v)) ? '—' : d3.format(',.' + (d ?? 2) + 'f')(v).replace(/,/g, ' ').replace('.', ','),
+  dig: (v) => { const a = Math.abs(v); return a >= 100 ? 0 : a >= 10 ? 1 : a >= 1 ? 2 : 3; }
+};
+window.h2state = { sel: 'K04' };
+</script>
+
+<script>
+function cnt(st) { return (el) => { const q = dash.data('sim_durum'); const n = q.status === 'ok' ? q.data.filter((r) => r.durum === st).length : null; el.textContent = n === null ? '—' : String(n); const p = el.closest('.h2-pill'); if (p) p.classList.toggle('zero', n === 0); }; }
+dash.draw('say-bad', cnt('bad'));
+dash.draw('say-warn', cnt('warn'));
+dash.draw('say-grey', cnt('grey'));
+dash.draw('say-ok', cnt('ok'));
+dash.draw('son-zaman', (el) => { const q = dash.data('sim_durum'); el.textContent = q.status === 'ok' && q.data.length ? h2fmt.kayit(q.data.map((r) => r.zaman).sort().pop()) : '—'; });
+dash.draw('lims-tarih', (el) => { const q = dash.data('lims'); el.textContent = q.status === 'ok' && q.data.length ? h2fmt.kayit(q.data[0].tarih) : '—'; });
+dash.draw('son-saha', (el) => { const q = dash.data('saha_kpi'); el.textContent = q.status === 'ok' && q.data.length ? h2fmt.kayit(q.data[0].kayit_id) : '—'; });
+
+(function () {
+  const RANK = { ok: 0, grey: 1, warn: 2, bad: 3 };
+  const LBL = { ok: '', grey: 'veri şüpheli', warn: 'izle', bad: 'aksiyon' };
+  const TAG = /\s*\b([A-Z]{2,4}-\d{5}[A-Z]?)\b/;
+  const fin = (v) => v !== null && v !== undefined && v !== '' && isFinite(v);
+  const trd = (s) => String(s || '').replace(/(\d)\.(\d)/g, '$1,$2');
+  const fv = (v) => h2fmt.num(+v, h2fmt.dig(+v));
+  const tone = (st) => st === 'bad' ? 'var(--color-bad)' : st === 'warn' ? 'var(--h2-warn)' : null;
+  function mk(tag, cls, txt) { const e = document.createElement(tag); if (cls) e.className = cls; if (txt !== undefined) e.textContent = txt; return e; }
+  function spark(box, r) {
+    box.replaceChildren();
+    const arr = (r.spark || []).map(Number).filter(fin);
+    if (arr.length < 2) return;
+    const W = Math.max(60, Math.floor(box.clientWidth)), H = 30;
+    let [lo, hi] = d3.extent(arr);
+    const ref = fin(r.ref) ? +r.ref : null;
+    const minSpan = (fin(r.L) && fin(r.H)) ? 0.1 * (r.H - r.L) : (Math.abs(ref !== null ? ref : d3.mean(arr)) * 0.05 || 1);
+    if (hi - lo < minSpan) { const c = (hi + lo) / 2; lo = c - minSpan / 2; hi = c + minSpan / 2; }
+    const pad = (hi - lo) * 0.12; lo -= pad; hi += pad;
+    const x = d3.scaleLinear().domain([0, arr.length - 1]).range([2, W - 5]);
+    const y = d3.scaleLinear().domain([lo, hi]).range([H - 3, 3]);
+    const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', r.ad + ', son 24 saat');
+    if (ref !== null && fin(r.tol)) {
+      const a = Math.max(lo, ref - r.tol), b = Math.min(hi, ref + r.tol);
+      if (b > a) svg.append('rect').attr('x', 0).attr('width', W).attr('y', y(b)).attr('height', y(a) - y(b)).style('fill', 'var(--cds-chart-grid)');
+    }
+    if (ref !== null && ref > lo && ref < hi) svg.append('line').attr('x1', 0).attr('x2', W).attr('y1', y(ref)).attr('y2', y(ref)).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '2 2');
+    [r.L, r.H].forEach((lim) => { if (fin(lim) && lim > lo && lim < hi) svg.append('line').attr('x1', 0).attr('x2', W).attr('y1', y(lim)).attr('y2', y(lim)).style('stroke', 'var(--cds-chart-status-critical)').style('stroke-dasharray', '3 2'); });
+    svg.append('path').datum(arr).attr('fill', 'none').style('stroke', tone(r.durum) || 'var(--cds-chart-muted)').style('stroke-width', 1.5).style('stroke-dasharray', r.durum === 'grey' ? '3 2' : null).attr('d', d3.line().x((v, i) => x(i)).y((v) => y(v)));
+    svg.append('circle').attr('cx', x(arr.length - 1)).attr('cy', y(arr[arr.length - 1])).attr('r', 2.5).style('fill', tone(r.durum) || 'var(--color-fg)');
+  }
+  function bar(r) {
+    const L = fin(r.L) ? +r.L : null, H = fin(r.H) ? +r.H : null, ref = fin(r.ref) ? +r.ref : null, v = +r.son;
+    if (L === null && H === null && ref === null) return null;
+    const design = /^normal /.test(r.mesafe || '');
+    const pts = [v, L, H, ref].filter((p) => p !== null);
+    let lo = Math.min(...pts), hi = Math.max(...pts);
+    const sp = (hi - lo) || Math.abs(v) * 0.1 || 1; lo -= sp * 0.15; hi += sp * 0.15;
+    const pc = (p) => Math.max(0, Math.min(100, (p - lo) / (hi - lo) * 100));
+    const row = mk('div', 'h2-barrow');
+    row.appendChild(mk('span', 'h2-lbl', L !== null ? 'L ' + fv(L) : ''));
+    const tr = mk('div', 'h2-track');
+    tr.setAttribute('role', 'img');
+    tr.setAttribute('aria-label', 'Son değer ' + fv(v) + (L !== null ? ', L ' + fv(L) : '') + (H !== null ? (design ? ', tasarım ' : ', H ') + fv(H) : '') + (ref !== null ? ', referans ' + fv(ref) : ''));
+    if (L !== null) { const z = mk('div', 'h2-zone'); z.style.left = '0'; z.style.width = pc(L) + '%'; tr.appendChild(z); }
+    if (H !== null) { const z = mk('div', 'h2-zone' + (design ? ' warn' : '')); z.style.left = pc(H) + '%'; z.style.right = '0'; tr.appendChild(z); }
+    if (ref !== null) { const t = mk('div', 'h2-reftick'); t.style.left = pc(ref) + '%'; tr.appendChild(t); }
+    const m = mk('div', 'h2-mark'); m.style.left = pc(v) + '%'; const c = tone(r.durum); if (c) m.style.background = c; tr.appendChild(m);
+    row.appendChild(tr);
+    row.appendChild(mk('span', 'h2-lbl', H !== null ? (design ? 'tasarım ' : 'H ') + fv(H) : (L === null ? 'ref ' + fv(ref) : '')));
+    return row;
+  }
+  function build(el, katman) {
+    const q = dash.data('sim_durum');
+    el.replaceChildren();
+    if (q.status !== 'ok') { el.appendChild(mk('p', 'h2-muted', q.status === 'error' ? 'DCS verisi yüklenemedi.' : '—')); return; }
+    const latest = q.data.map((r) => r.zaman).sort().pop();
+    const order = katman === 'L1' ? ['Besleme', 'Reformer', 'Fırın', 'Shift', 'PSA', 'Buhar'] : ['Yönetim'];
+    const later = [];
+    order.forEach((panel) => {
+      const ks = q.data.filter((r) => r.katman === katman && r.panel === panel);
+      if (!ks.length) return;
+      let worst = 'ok';
+      ks.forEach((r) => { if (RANK[r.durum] > RANK[worst]) worst = r.durum; });
+      const blk = mk('div', 'h2-block' + (worst === 'ok' ? '' : ' st-' + worst)); blk.id = 'blok-' + katman + '-' + panel;
+      const head = mk('div', 'h2-bhead');
+      head.appendChild(mk('h3', '', panel));
+      head.appendChild(mk('span', 'h2-muted', ks.length + ' KPI' + (worst === 'ok' ? '' : ' · ' + LBL[worst])));
+      blk.appendChild(head);
+      ks.forEach((r) => {
+        const t = mk('div', 'h2-tile' + (r.durum === 'ok' ? '' : ' is-' + r.durum)); t.id = 'kpi-' + katman + '-' + r.kpi_id;
+        const ad = String(r.ad || r.kpi_id), m = ad.match(TAG);
+        const name = m ? ad.replace(TAG, '').replace(/\s{2,}/g, ' ').trim() : ad;
+        const r1 = mk('div', 'h2-trow');
+        const tn = mk('div', 'h2-tn');
+        tn.appendChild(mk('span', 'h2-tname', name));
+        tn.appendChild(mk('span', 'h2-tag', (m ? m[1] + ' · ' : '') + r.kpi_id));
+        r1.appendChild(tn);
+        if (r.durum !== 'ok') r1.appendChild(mk('span', 'h2-badge ' + r.durum, LBL[r.durum]));
+        t.appendChild(r1);
+        const vr = mk('div', 'h2-vrow');
+        const v = mk('div', 'h2-tval' + (r.durum === 'ok' ? '' : ' ' + r.durum));
+        const pre = r.birim === '%';
+        if (pre) v.appendChild(mk('span', 'h2-unit pre', '%'));
+        const vs = mk('span', '', fv(r.son));
+        vs.setAttribute('data-source', 'sim_durum'); vs.setAttribute('data-field', 'son'); vs.setAttribute('data-where', 'kpi_id=' + r.kpi_id);
+        v.appendChild(vs);
+        if (!pre && r.birim) v.appendChild(mk('span', 'h2-unit', r.birim));
+        vr.appendChild(v);
+        const sp = mk('div', 'h2-spark'); vr.appendChild(sp);
+        t.appendChild(vr);
+        const b = bar(r); if (b) t.appendChild(b);
+        if (r.zaman !== latest) t.appendChild(mk('div', 'h2-meta', 'Ölçüm ' + h2fmt.kayit(r.zaman)));
+        if (r.durum !== 'ok') t.appendChild(mk('div', 'h2-why', trd(r.neden)));
+        if (r.not) t.appendChild(mk('div', 'h2-note', trd(r.not)));
+        blk.appendChild(t);
+        later.push([sp, r]);
+      });
+      el.appendChild(blk);
+    });
+    later.forEach(([sp, r]) => spark(sp, r));
+  }
+  dash.draw('l1-blocks', (el) => build(el, 'L1'));
+  dash.draw('l3-tiles', (el) => build(el, 'L3'));
+})();
+</script>
+
+<script>
+dash.draw('kpi-sec', (sel) => {
+  const q = dash.data('sim_durum');
+  const rows = q.status === 'ok' ? q.data.slice().sort((a, b) => (a.kpi_id < b.kpi_id ? -1 : 1)) : [];
+  sel.replaceChildren(...rows.map((r) => new Option(r.kpi_id + ' · ' + r.ad, r.kpi_id)));
+  if (rows.length && !rows.some((r) => r.kpi_id === h2state.sel)) h2state.sel = rows[0].kpi_id;
+  sel.value = h2state.sel;
+  sel.onchange = () => { h2state.sel = sel.value; dash.draw('ch-trend'); dash.draw('kpi-bilgi'); };
+});
+dash.draw('kpi-bilgi', (el) => {
+  const q = dash.data('sim_durum');
+  const r = q.status === 'ok' ? q.data.find((x) => x.kpi_id === h2state.sel) : null;
+  el.textContent = r ? 'Eğim %' + h2fmt.num(r.egim_pct, 1) + '/hafta · ' + r.neden : '—';
+});
+dash.draw('lg-med', (el) => { el.style.borderColor = dash.colors[0]; });
+dash.draw('ch-trend', (el) => {
+  const qs = ['sim_kpi', 'sim_durum', 'sim_olay'].map((id) => dash.data(id));
+  el.replaceChildren();
+  if (qs.some((q) => q.status !== 'ok')) { const p = document.createElement('p'); p.className = 'h2-muted'; p.textContent = qs.some((q) => q.status === 'error') ? 'Veri yüklenemedi.' : '—'; el.appendChild(p); return; }
+  const id = h2state.sel, info = qs[1].data.find((r) => r.kpi_id === id);
+  if (!info) return;
+  const med = info.gun.map((g) => ({ t: d3.timeParse('%Y-%m-%dT%H:%M')(g.g.length > 10 ? g.g : g.g + 'T12:00'), v: g.v }));
+  let pts = qs[0].data.filter((r) => r.kpi_id === id).map((r) => ({ t: d3.timeParse('%Y-%m-%dT%H:%M')(r.zaman), v: +r.deger }));
+  if (!pts.length) pts = med;
+  if (!pts.length) return;
+  const W = Math.max(280, el.clientWidth), H = 260, m = { t: 14, r: 14, b: 30, l: 52 };
+  const x = d3.scaleTime().domain(d3.extent(pts, (p) => p.t)).range([m.l, W - m.r]);
+  const vals = pts.map((p) => p.v).concat([info.ref, info.L, info.H].filter((v) => v !== null && isFinite(v)));
+  const lo = d3.min(pts, (p) => p.v), hi = d3.max(pts, (p) => p.v), span = (hi - lo) || 1;
+  const inView = vals.filter((v) => v >= lo - 2 * span && v <= hi + 2 * span);
+  const ext = d3.extent(inView);
+  const y = d3.scaleLinear().domain([ext[0] - span * 0.1, ext[1] + span * 0.1]).nice().range([H - m.b, m.t]);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', id + ' son 30 gün saatlik değer ve günlük medyan');
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat('')).call((g) => g.select('.domain').remove());
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor((W - m.l - m.r) / 80))).tickFormat(d3.timeFormat('%d.%m')));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((v) => h2fmt.num(v, h2fmt.dig(v))));
+  qs[2].data.forEach((o) => {
+    const t0 = d3.timeParse('%Y-%m-%dT%H:%M')(o.baslangic);
+    if (!t0 || t0 < x.domain()[0] || t0 > x.domain()[1]) return;
+    svg.append('line').attr('x1', x(t0)).attr('x2', x(t0)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').style('stroke-width', 1);
+  });
+  const rl = (v, lbl, crit) => { if (v === null || !isFinite(v) || v < y.domain()[0] || v > y.domain()[1]) return; svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(v)).attr('y2', y(v)).style('stroke', crit ? 'var(--cds-chart-status-critical)' : 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3'); svg.append('text').attr('x', W - m.r).attr('y', y(v) - 4).attr('text-anchor', 'end').style('fill', 'var(--cds-text-secondary)').style('font-size', 'var(--cds-font-size-caption)').text(lbl); };
+  rl(info.ref, 'ref ' + h2fmt.num(info.ref, h2fmt.dig(info.ref)), false); rl(info.H, 'H ' + info.H, true); rl(info.L, 'L ' + info.L, true);
+  svg.append('path').datum(pts).attr('fill', 'none').style('stroke', 'var(--cds-chart-muted)').style('stroke-width', 1).attr('d', d3.line().x((p) => x(p.t)).y((p) => y(p.v)));
+  svg.append('path').datum(med).attr('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2).attr('d', d3.line().x((p) => x(p.t)).y((p) => y(p.v)));
+  const tip = document.createElement('div'); tip.className = 'h2-tip'; tip.hidden = true; el.appendChild(tip);
+  svg.selectAll(null).data(med).join('circle').attr('r', 3).attr('cx', (p) => x(p.t)).attr('cy', (p) => y(p.v)).style('fill', dash.colors[0])
+    .on('pointerenter', (ev, p) => { tip.textContent = d3.timeFormat('%d.%m.%Y')(p.t) + ' · medyan ' + h2fmt.num(p.v, h2fmt.dig(p.v)) + ' ' + info.birim; tip.hidden = false; const px = x(p.t) / W * el.clientWidth; tip.style.left = Math.min(Math.max(0, px - 70), el.clientWidth - 200) + 'px'; tip.style.top = '0px'; })
+    .on('pointerleave', () => { tip.hidden = true; });
+});
+dash.draw('teshis-rows', (el) => {
+  const q = dash.data('sim_teshis');
+  el.replaceChildren();
+  if (q.status !== 'ok') { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 3; td.textContent = q.status === 'error' ? 'Yüklenemedi.' : '—'; tr.appendChild(td); el.appendChild(tr); return; }
+  q.data.forEach((r) => {
+    const tr = document.createElement('tr');
+    [[r.kural], [r.sonuc, r.sonuc === 'tetiklendi' ? 'h2-bad' : (r.sonuc === 'tek KPI' || r.sonuc === 'bilinen durum') ? 'h2-warn' : ''], [r.aciklama]]
+      .forEach(([t, c]) => { const td = document.createElement('td'); td.textContent = t; if (c) td.className = c; tr.appendChild(td); });
+    el.appendChild(tr);
+  });
+});
+window.h2line = function (el, opt) {
+  el.replaceChildren();
+  const rows = opt.rows.filter((r) => r[opt.field] !== null && isFinite(r[opt.field])).slice().sort((a, b) => (a.tarih < b.tarih ? -1 : 1));
+  if (!rows.length) return;
+  const W = Math.max(260, el.clientWidth), H = 220, m = { t: 12, r: 12, b: 30, l: 44 };
+  const parse = d3.timeParse('%Y-%m-%dT%H:%M');
+  const x = d3.scaleTime().domain(d3.extent(rows, (r) => parse(r.tarih))).range([m.l, W - m.r]);
+  const vals = rows.map((r) => r[opt.field]).concat(opt.refs.map((f) => f.value));
+  const ext = d3.extent(vals), pad = (ext[1] - ext[0]) * 0.12 || 1;
+  const y = d3.scaleLinear().domain([ext[0] - pad, ext[1] + pad]).nice().range([H - m.b, m.t]);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', opt.aria);
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r)).tickFormat('')).call((g) => g.select('.domain').remove());
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.min(5, Math.floor((W - m.l - m.r) / 80)))).tickFormat(d3.timeFormat('%d.%m')));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat((v) => h2fmt.num(v, opt.digits)));
+  opt.refs.forEach((rf) => { svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(rf.value)).attr('y2', y(rf.value)).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3'); svg.append('text').attr('x', W - m.r).attr('y', y(rf.value) - 4).attr('text-anchor', 'end').style('fill', 'var(--cds-text-secondary)').style('font-size', 'var(--cds-font-size-caption)').text(rf.label); });
+  svg.append('path').datum(rows).attr('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2).attr('d', d3.line().x((r) => x(parse(r.tarih))).y((r) => y(r[opt.field])));
+  const tip = document.createElement('div'); tip.className = 'h2-tip'; tip.hidden = true; el.appendChild(tip);
+  svg.selectAll(null).data(rows).join('circle').attr('r', 4).attr('cx', (r) => x(parse(r.tarih))).attr('cy', (r) => y(r[opt.field])).style('fill', (r) => r.hts_ok === 0 ? 'var(--cds-chart-status-critical)' : dash.colors[0])
+    .on('pointerenter', (ev, r) => { tip.textContent = h2fmt.kayit(r.kayit_id) + ' · ' + h2fmt.num(r[opt.field], opt.digits) + ' %' + (r.hts_ok === 0 ? ' (Q9 red)' : ''); tip.hidden = false; const px = x(parse(r.tarih)) / W * el.clientWidth; tip.style.left = Math.min(Math.max(0, px - 60), el.clientWidth - 200) + 'px'; tip.style.top = '0px'; })
+    .on('pointerleave', () => { tip.hidden = true; });
+};
+function sahaRef(vaka, f) { const q = dash.data('tasarim'); const r = q.status === 'ok' ? q.data.find((x) => x.vaka === vaka) : null; return r ? +r[f] : null; }
+function sahaOk(el) { const a = dash.data('saha_kpi'), b = dash.data('tasarim'); if (a.status === 'ok' && b.status === 'ok') return true; el.replaceChildren(); const p = document.createElement('p'); p.className = 'h2-muted'; p.textContent = (a.status === 'error' || b.status === 'error') ? 'Veri yüklenemedi.' : '—'; el.appendChild(p); return false; }
+dash.draw('ch-ch4', (el) => { if (!sahaOk(el)) return; const r = sahaRef('Normal', 'hts_giris_ch4'); h2line(el, { rows: dash.data('saha_kpi').data, field: 'k18', refs: [{ value: r, label: 'H&MB normal ' + h2fmt.num(r, 2) }], digits: 2, aria: 'HTS giriş kuru metan, saha kayıtları' }); });
+dash.draw('ch-conv', (el) => { if (!sahaOk(el)) return; const a = sahaRef('Normal', 'hts_donusum_pct'), b = sahaRef('Tasarım', 'hts_donusum_pct'); h2line(el, { rows: dash.data('saha_kpi').data, field: 'k20', refs: [{ value: a, label: 'Normal ' + h2fmt.num(a, 1) }, { value: b, label: 'Tasarım ' + h2fmt.num(b, 1) }], digits: 1, aria: 'HTS CO dönüşümü, saha kayıtları' }); });
+dash.draw('ch-ng', (el) => {
+  const q = dash.data('sim_durum');
+  el.replaceChildren();
+  if (q.status !== 'ok') { const p = document.createElement('p'); p.className = 'h2-muted'; p.textContent = q.status === 'error' ? 'Veri yüklenemedi.' : '—'; el.appendChild(p); return; }
+  const ser = ['K31', 'K32'].map((id) => q.data.find((r) => r.kpi_id === id)).filter(Boolean);
+  if (!ser.length) return;
+  const parse = (g) => d3.timeParse('%Y-%m-%d')(g);
+  const all = ser.flatMap((s) => s.gun);
+  const W = Math.max(280, el.clientWidth), H = 240, m = { t: 14, r: 14, b: 30, l: 44 };
+  const x = d3.scaleTime().domain(d3.extent(all, (p) => parse(p.g))).range([m.l, W - m.r]);
+  const y = d3.scaleLinear().domain([0, d3.max(all, (p) => p.v) * 1.15]).nice().range([H - m.b, m.t]);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Brüt ve net özgül doğalgaz tüketimi, günlük medyan');
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat('')).call((g) => g.select('.domain').remove());
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor((W - m.l - m.r) / 80))).tickFormat(d3.timeFormat('%d.%m')));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5));
+  ser.forEach((s, i) => svg.append('path').datum(s.gun).attr('fill', 'none').style('stroke', dash.colors[i]).style('stroke-width', 2).attr('d', d3.line().x((p) => x(parse(p.g))).y((p) => y(p.v))));
+});
+dash.draw('lg-ng', (el) => { el.replaceChildren(); [['K31 brüt (purge dahil)', 0], ['K32 net (purge hariç)', 1]].forEach(([t, i]) => { const s = document.createElement('span'); const ic = document.createElement('i'); ic.style.borderColor = dash.colors[i]; s.appendChild(ic); s.appendChild(document.createTextNode(t)); el.appendChild(s); }); });
+</script>
+
+<script>
+function rowsInto(el, id, cols, err) {
+  const q = dash.data(id);
+  el.replaceChildren();
+  if (q.status !== 'ok') { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = cols.length; td.textContent = q.status === 'error' ? err : '—'; tr.appendChild(td); el.appendChild(tr); return null; }
+  return q.data;
+}
+dash.draw('dq-dcs-rows', (el) => {
+  const d = rowsInto(el, 'sim_durum', [1, 2, 3, 4, 5], 'DCS verisi yüklenemedi.'); if (!d) return;
+  d.slice().sort((a, b) => a.dq - b.dq || (a.kpi_id < b.kpi_id ? -1 : 1)).forEach((r) => {
+    const tr = document.createElement('tr');
+    [[r.kpi_id], [r.ad], [String(r.dq), r.dq < 70 ? 'h2-bad n' : 'n'], [h2fmt.kayit(r.zaman)], [r.neden, r.durum === 'bad' ? 'h2-bad' : r.durum === 'warn' ? 'h2-warn' : '']]
+      .forEach(([t, c]) => { const td = document.createElement('td'); td.textContent = t; if (c) td.className = c; tr.appendChild(td); });
+    el.appendChild(tr);
+  });
+});
+dash.draw('olay-rows', (el) => {
+  const d = rowsInto(el, 'sim_olay', [1, 2, 3, 4], 'Olaylar yüklenemedi.'); if (!d) return;
+  d.forEach((r) => { const tr = document.createElement('tr'); [h2fmt.kayit(r.baslangic), r.bitis ? h2fmt.kayit(r.bitis) : 'sürüyor', r.tur, r.aciklama].forEach((t) => { const td = document.createElement('td'); td.textContent = t; tr.appendChild(td); }); tr.setAttribute('data-key', encodeURIComponent(r.baslangic)); el.appendChild(tr); });
+});
+dash.draw('dq-rows', (el) => {
+  const d = rowsInto(el, 'saha_kpi', [1, 2, 3, 4, 5, 6], 'Saha kayıtları yüklenemedi.'); if (!d) return;
+  d.forEach((r) => {
+    const tr = document.createElement('tr');
+    [[h2fmt.kayit(r.kayit_id)], [h2fmt.num(r.hts_toplam, 2), Math.abs(r.hts_toplam - 100) > 1 ? 'h2-bad n' : 'n'], [h2fmt.num(r.psa_toplam, 2), Math.abs(r.psa_toplam - 100) > 1 ? 'h2-bad n' : 'n'], [h2fmt.num(r.o2_max, 2), r.o2_max > 0.10 ? 'h2-bad n' : 'n'], [h2fmt.num(r.c_fark, 2), Math.abs(r.c_fark) > 1.5 ? 'h2-bad n' : 'n'], [r.q9, r.q9 === 'Geçti' ? '' : 'h2-bad']]
+      .forEach(([t, c]) => { const td = document.createElement('td'); td.textContent = t; if (c) td.className = c; tr.appendChild(td); });
+    tr.setAttribute('data-key', encodeURIComponent(r.kayit_id));
+    el.appendChild(tr);
+  });
+});
+dash.draw('lims-rows', (el) => {
+  const d = rowsInto(el, 'lims_kontrol', [1, 2, 3, 4, 5], 'LIMS verisi yüklenemedi.'); if (!d) return;
+  d.forEach((r) => {
+    const tr = document.createElement('tr');
+    [[r.bilesen], [String(r.sonuc).replace('.', ','), 'n'], [r.birim], [r.spes], [r.durum, r.durum === 'Normal' ? '' : (r.durum.startsWith('Aksiyon') ? 'h2-bad' : 'h2-warn')]]
+      .forEach(([t, c]) => { const td = document.createElement('td'); td.textContent = t; if (c) td.className = c; tr.appendChild(td); });
+    el.appendChild(tr);
+  });
+});
+dash.draw('olcum-yok', (el) => {
+  const q = dash.data('kpi');
+  el.replaceChildren();
+  if (q.status !== 'ok') { const li = document.createElement('li'); li.textContent = '—'; el.appendChild(li); return; }
+  q.data.filter((k) => k.durum === 'ölçülemiyor').forEach((k) => { const li = document.createElement('li'); li.textContent = k.kpi_id + ' · ' + k.ad; el.appendChild(li); });
+});
+</script>

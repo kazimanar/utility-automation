@@ -1,0 +1,555 @@
+                                  NEW PTA COMPLEX PROJECT. X-1370 (H2
+                                           PRODUCTION UNIT)
+                                                      Proyecto / Project: 33208
+
+
+
+
+                                                New PTA Complex Project
+
+
+                                                     New PTA Complex Project
+
+              CONTRACTOR PROJECT No. 10330                                                CONTRACTOR UNIT : 10330-20
+
+
+     REQUISITION FOR PURCHASE No. (RFP): 103300210                             EQUIPMENT: X-1370 (H2 PRODUCTION UNIT)
+
+REVIEW RESPONSE BY CONTRACTOR:
+CONTRACTOR review and comments do not indicate either responsibility or liability for accuracy and completeness of this document or alter any
+contractual terms and conditions:
+
+         REJECTED                                       Reviewed With Comments                             Review Without Comments
+
+         COMMENTS            AS                         REVIEWED AS BUILT                                  FOR INFORMATION
+         NOTES
+
+         VOID
+                                                                                                 DATE:           20/10/2026
+
+                                       DOCUMENT DATA VENDOR IDENTIFICATION: TECNICAL-TR
+
+                                    DOCUMENT TITLE: H2 UNIT SAFEGUARDING NARRATIVE
+
+                                                                                   REV:
+VENDOR DOCUMENT No.:A4-33208-PRO-023                                                           CODE: LIS-0012
+                                                                                   04
+CONTRACTOR. DOCUMENT No.:                                                          REV:
+
+COMPANY DOCUMENT No.: V-103002100-X-1370-0016                                      REV:
+                  A4-3208-PRO-023
+                  Rev. 03
+                  H2 UNIT SAFEGUARDING NARRATIVES
+
+
+
+
+                                             A4-33208-PRO-023
+                       H2 UNIT SAFEGUARDING NARRATIVES
+
+
+
+
+  04      20/10/2026        AEL/CBT       GML        EAC        As Built   Including coments
+                                                                            from Start-up and
+                                                                                         Test
+  03      20/12/2024           AEL        GML        EAC
+
+
+  02      17/10/2024           AEL        GML        EAC
+
+
+  01      16/02/2023           AEL        GML        EAC      Issued For          With client
+                                                            Construction          comments
+                                                                                    included
+  00      02/11/2022           AEL        GML        EAC      Issued For   Software Fat Test
+                                                            Construction         comments
+                                                                                   included
+      C     23/09/22           AEL        GML        EAC      Issued for          With client
+                                                               Approval           comments
+                                                                                    included
+      B   24/06/2022           AEL        GML        EAC      Issued for                     -
+                                                               Approval
+
+      A   30/07/2021           AEL        GML        EAC      Issued for         First edition
+                                                                  Hazop
+
+Rev        Date             Done      Check’d.   Approv’d    Description        Notes
+                                       A4-3208-PRO-023
+                                       Rev. 03
+                                       H2 UNIT SAFEGUARDING NARRATIVES
+
+
+
+
+                                                                                    X-1370. H2 PRODUCTION UNIT
+
+CONTENTS
+
+ 1   INTRODUCTION ......................................................................................................................... 3
+ 1.1 References................................................................................................................................................................ 3
+ 2        FUNCTIONAL DESCRIPTION OF SAFETY INTERLOCKS .............................................................. 3
+ 2.1      Z-9000. Plant Shutdown ....................................................................................................................................... 3
+ 2.2      Z-9001A. Burner (Pilot) Shutdown / ID Fans Shutdown ................................................................................. 5
+ 2.3      Z-9001B. Burner (Pilot) Shutdown....................................................................................................................... 5
+ 2.4      Z-9002. PSA Offgas Shutdown .......................................................................................................................... 5
+ 2.5      Z-9003.PSA Shutdown .......................................................................................................................................... 6
+ 2.6      Z-9004. Boiler feed Water Shutdown .............................................................................................................. 6
+ 2.7      Z-9005. Quench pumps shutdown and plant shutdown ................................................................................. 7
+ 2.8      Z-9006. Natural gas Compressor Shutdown.................................................................................................... 7
+ 2.9      Z-9020÷9025. Natural gas Compressor Shutdown ...................................................................................... 9
+
+ 3        GENERAL NOTES ....................................................................................................................... 9
+ 4   ANNEX I SAFETY BLOCK CALCULATION DESCRIPTION ............................................................ 9
+ 4.1 Steam/Carbon Ratio block calculation .............................................................................................................. 9
+ 4.2 Radiant Chamber pressure SP block calculation .......................................................................................... 11
+                        A4-3208-PRO-023
+                        Rev. 03
+                        H2 UNIT SAFEGUARDING NARRATIVES
+
+
+
+1 INTRODUCTION
+
+  In order to ensure a safe operation for the H2 Production Unit, X-1370, an emergency shutdown and interlock system
+  has been provided. Interlock system will protect the PSA, the Reformer and the associated equipment in case of system
+  failure, abnormal conditions, etc.
+  During normal operation and start-up, malfunction of equipment may lead to unsafe situation. If an emergency occurs
+  in the plant, the process must be returned to safe conditions regardless operator action.
+  The purpose of a shutdown system is to perform certain functions, as close/open valves or stop pumps, automatically
+  upon command. The command may be the automatic activation of a relay, or the pushing of a button by an operator.
+  Whatever triggers the shutdown system, it is essential that all the functions assigned to it are properly executed. The
+  reliability of the shutdown system is therefore of critical importance.
+  After any automatic shutdown, trained operators shall take manual actions in order to ensure all the equipments of
+  the plant will be in the safest condition and ready to start up again.
+
+
+
+1.1 References
+
+  The safeguarding narratives shall be read in conjunction with the last revision of the following documents:
+  •    V-1033002100-X-1370-0007 H2 Unit P&IDs
+  •    V-1033002100-X-1370-0015 H2 Unit Cause and Effect Diagram
+  •    V-1033002100-X-1370-0262 H2 Unit Control Narrative
+  •    V-1033002100-C-1371A-0003 Compressor Package P&IDs
+
+
+
+2 FUNCTIONAL DESCRIPTION OF SAFETY INTERLOCKS
+2.1 Z-9000. Plant Shutdown
+  The Plant Shutdown involves the shutdown of all the fuel sources (NG and offgas) being burned in the Reformer,
+  keeping the pilot working. It will be initiated by any of the following causes:
+  a) Burner (Pilot) Shutdown, Z-9001
+  b) Low Low Pressure Natural Gas to burner, 20-PZILL-90038
+  c)   High High Pressure Natural Gas to burner, 20-PZIHH-90038
+  d) High High Temperature Radiant chamber outlet, 20-TZIHH-90086
+  e)   High High Temperature Reformer outlet, 20-TZIHH-90042A/B/C (2 out of 3)
+  f)   Low Low Steam to carbon ratio, 20-FZYILL-90232B. See Annex I for block description
+  g) Low Low Steam flow to Reformer, 20-FFILL-90033
+  h)   Loss of Induced Fan draft, C-1372A, 20-YZA-90127
+  i)   Loss of Induced Fan draft, C-1372B, 20-YZA-90132
+  j)   High High Temperature Reformer inlet, 20-TZIHH-90070
+  k)   High High Temperature Water Gas Shift Reactor, 20-TZIHH-90045
+  l)   High High Temperature Quench Pot outlet, 20-TZIHH-90036
+  m) Low Low Temperature Quench Pot outlet, 20-TZILL-90036
+  n)   Low Low Pressure Natural Gas at Battery Limit, 20-PZILL-90059
+                       A4-3208-PRO-023
+                       Rev. 03
+                       H2 UNIT SAFEGUARDING NARRATIVES
+
+
+
+o)    High High Pressure Natural Gas at Battery Limit, 20-PZIHH-90059
+p) High High Pressure ant PSA inlet, 20-PZIHH-90053
+q) Low Low Level Waste Heat Boiler, 20-LZILL-90013
+r)    High High Pressure Waste Heat Boiler, 20-PZIHH-90040
+s)    High High Differential Pressure Spillback Quench Pot, 20-PDZIHH-90085
+t)    Low Low Differential Pressure Spillback Quench Pot, 20-PDZILL-90085
+u)    Burner Flame Lost and Low Low Temperature in Radiant Chamber, 20-BZILL-90061A/B (2 out of 2) and 20-TZILL-
+      90086
+Simultaneous safeguarding actions will occur automatically due to the causes indicated above:
+     1) Block valves of Natural Gas to burner are closed (20-XZV-90104 and 20-XZV-90105) via its solenoids (20-
+        SOV-90104 and 20-SOV-90105). When closed limit switch of block valves are detected by logic (20-GZS-
+        90104 and 20-GZS-90105) or 10 seconds after shutdown, vent valve, 20-XZV-90106, is opened via its
+        solenoid, 20-SOV-90106.
+     2) Natural Gas to burner pressure controller, 20-PIC-90014, is placed in manual mode and set output to 0%
+     3) Block valve of Natural Gas to Reformer, 20-XZV-90111, is closed via its solenoid, 20-SOV-90111
+     4) Natural gas flow controller to Reformer, 20-FIC-90027, is placed in manual mode and set output to 0%
+     5) Steam to Reformer flow controller (20-FIC-90019) is placed in manual mode and set up to 0% with a delay
+        of 30 seconds in order to allow purge the reformer with steam.
+     6) Induced Fans, C-1372A and C-1372B are stopped and draft controller, 20-PIC-90071, is placed in manual
+        mode and set up to 0%. Both actions have a delay of 15 seconds.
+     7) Boiler Feed Water flow controller to desuperheater E-1378, 20-FIC-90074 is placed in manual mode and
+        set up to 0%
+     8) Automatic Depressurization via PSA inlet vent. Ramp down Set Point of system backpressure controller, 20-
+        PIC-90084
+     9) Activation of offgas PSA shutdown signal, Z-9002
+     10) Activation of PSA shutdown signal, Z-9003
+     11) Activation of Natural Gas Compressors shutdown signal, Z-9006
+     12) Quench pumps, G-1372A and G-1372B are stopped with a delay of 30 seconds
+ After the Plant Shutdown operators shall close all manual valves to the burner (PSA offgas and Natural Gas) and
+ verify that all double block and bleed valves are in their correct position.
+ Before starting-up the Steam Reformer again, the operator shall investigate and determine the cause(s) that has
+ generated the trip in order to rectify, if necessary.
+ After that, operator shall prepare the plant for restart or continue the shutdown procedure, in case that it is concluded
+ that the trip will last for longer duration.
+ NOTE: After a shutdown if the temperature of the Desulphurizer, D-1371, has decreased below 300ºC, equipments from
+ Natural Gas Compressor to the process-steam mixing tee should be purged though the vent just upstream the mixing tee.
+ This way, Reformer catalyst is protected from Sulphur arriving from desulphurizer reactor, which does not work properly
+ if it is not warm enough.
+ NOTE: DELAYS ARE NOT APPLICABLE FOR EMERGENCY SHUTDOWN (AS POWER FAILURE AND EMERGENCY
+ PUSHBOTTOMS)
+                         A4-3208-PRO-023
+                         Rev. 03
+                         H2 UNIT SAFEGUARDING NARRATIVES
+
+
+
+2.2 Z-9001A. Burner (Pilot) Shutdown / ID Fans Shutdown
+  The burner (pilot) shutdown involves a plant shutdown (Z-9000) and the pilot and ID Fans shutdown. Any of the causes
+  below will result in a trip of the Burner (pilot), Z-9001A and de the IDFans
+  a) Manual Emergency Shutdown from local panel, 20-HS-90267
+  b) Manual Emergency Shutdown from local push button (15 meters from Reformer), 20-HS-90268
+  c)    Low Low Pressure Natural Gas to Pilot, 20-PZILL-90037
+  d) High High Pressure Natural Gas to Pilot, 20-PZIHH-90037
+  e)    Low Low Pressure Radiant Chamber, 20-PZILL-90087A/B/C, (2 out of 3) delayed 3 seconds (Trip value will be
+        changed will load)
+  f)    High High Pressure Radiant Chamber, 20-PZIHH-90087A/B/C (2 out of 3) delayed 10 seconds (Trip value will
+        be changed will load)
+  g) Total Pilot Flame Lost, 20-BZILL-90061A/B (2 out of 2) and 20-BZILL-90090, NG burner inlet line is open, and
+     radiant chamber temperature measured in 20-TT-90062 is below 750ºC
+  h)    Loss of Induced Fan draft, C-1372A, 20-YZA-90127
+  i)    Loss of Induced Fan draft, C-1372B, 20-YZA-90132
+
+
+       Simultaneous safeguarding actions will occur automatically due to the causes indicated above:
+        1) Block valves of Natural Gas to pilot are closed, 20-XZV-90101 and 20-XZV-90102, via its solenoids, 20-
+           SOV-90101 and 20-SOV-90102. When closed limit switch of block valves are detected by logic (20-GZS-
+           90101 and 20-GZS-90102) or 10 seconds after shutdown, vent valve, 20-XZV-90103, is opened via its
+           solenoid, 20-SOV-90103.
+        2) Activate Plant shutdown signal, Z-9000
+        3) Induced Fans, C-1372A and C-1372B are stopped and draft controller, 20-PIC-90071, is placed in manual
+           mode and set up to 0%. These actions have a delay of 5 seconds.
+
+2.3 Z-9001B. Burner (Pilot) Shutdown
+  The burner (pilot) shutdown involves a plant shutdown (Z-9000) and the pilot shutdown. Any of the causes below will
+  result in a trip of the Burner (pilot), Z-9001B
+  a) Pilot Flame Lost, 20-BZILL-90090 and NG burner inlet line is not open
+  Simultaneous safeguarding actions will occur automatically due to the causes indicated above:
+        1) Block valves of Natural Gas to pilot are closed, 20-XZV-90101 and 20-XZV-90102, via its solenoids, 20-
+           SOV-90101 and 20-SOV-90102. When closed limit switch of block valves are detected by logic (20-GZS-
+           90101 and 20-GZS-90102) or 10 seconds after shutdown, vent valve, 20-XZV-90103, is opened via its
+           solenoid, 20-SOV-90103.
+        2) Activate Plant shutdown signal, Z-9000
+
+2.4 Z-9002. PSA Offgas Shutdown
+  The PSA Offgas Shutdown involves venting offgas. PSA Offgas shutdown can be caused by a Plant shutdown (Z-
+  9000), but also there are other causes which are listed below:
+  a) Low Low Pressure Offgas line to burner (20-PZILL-90088)
+  b) High High Pressure Offgas line to burner (20-PZIHH-90088)
+  c)    PSA Shutdown signal (Z-9003)
+  d) Plant Shutdown signal (Z-9000)
+                         A4-3208-PRO-023
+                         Rev. 03
+                         H2 UNIT SAFEGUARDING NARRATIVES
+
+
+
+  The Z-9002 trip group automatically performs the following actions:
+      1) Block valves of Offgas are closed, 20-XZV-90107 and 20-XZV-90108, via its solenoids, 20-SOV-90107
+         and 20-SOV-90108. When closed limit switch of block valves are detected by logic (20-GZS-90107 and
+         20-GZS-90108) or 10 seconds after shutdown, vent valve, 20-XZV-90109, is opened via its solenoid, 20-
+         SOV-90109
+      2) Offgas to burner flow controller, 20-FIC-90064 is placed in manual mode and set output to 0%
+      3) Ramping down plant load to minimum capacity, 20-HIC-90225
+  If only any of the three causes listed above trips, it is foreseen to continue the operation of the reformer section and
+  the PSA, reducing the plant load. Offgas to the burner is automatically replaced with Natural Gas by the control
+  system.
+  Before starting-up the PSA offgas again, the operator shall investigate and determine the causes that have generated
+  the trip in order to rectify the situation before the sequence can continue. Depending on the possibility of restarting
+  the offgas system, it has to be considered whether or not to make a Plant Shutdown.
+
+2.5 Z-9003.PSA Shutdown
+  A Plant Shutdown (Z-9000) causes a trip of the PSA unit. The PSA unit can also be tripped by trip signals provided
+  internally from the PSA unit or by any of the following causes:
+       a) High High temperature Process Gas to PSA Unit, 20-TZIHH-90073
+       b) High High temperature H2 purge line, 20-TZIHH-90280
+       c)   High High Level Syngas Separator, 20-LZIHH-90076
+       d) Plant Shutdown, Z-9000
+       e)   PSA Shutdown
+  Simultaneous safeguarding actions will occur automatically due to the causes indicated above:
+      1) PSA inlet block valve, 20-XZV-90276, is closed via its solenoid, 20-SOV-90276
+      2) Activate Offgas PSA shutdown signal, Z-9002
+      3) Open PSA inlet vent, 20-PCV-90084, to 50% and then place system pressure controller, PIC-90084, in auto
+         with a SP of 10 barg (to be adjusted during testing)
+  If only the PSA unit trips, it is foreseen to continue the operation of the reformer section. Process gas will be vented to
+  safe location through 20-PCV-90084. Offgas to the burner is automatically replaced with Natural Gas by the control
+  system and load shall be ramped down to minimum capacity value (35%).
+  Depending on the possibility of restarting the PSA system in a short period of time, it has to be considered whether or
+  not to make a Plant Shutdown. Operation without the PSA shall not be keeping during long periods of time, for safety
+  reasons, as syngas is vented to atmosphere.
+
+2.6 Z-9004. Boiler feed Water Shutdown
+  Trip of the Boiler feed water pumps, G-1371A/B, is caused by:
+       a) Low Low level deaerator, 20-LZILL-90001
+       b) High High Level Waste Heat Boiler, 20-LZIHH-90013
+ The following actions are automatically carried out when Z-9004 has been activated:
+      1) Boiler Feed Water Pumps, G-1371A/B, are stopped by switching off GM-1371A/B
+      2) BFW to E-1372 flow controller, 20-FIC-90092, and WHB level controller, 20-LIC-90011 are placed in
+         manual and set output to 0%.
+      3) O2 Scavenger Skid Pumps, GM-1373 A/B are stopped
+      4) Phosphates Skid Pumps, GM-1374 A/B are stopped
+  Z-9004 can be reset when the cause (High High Level in WHB or Low Low Level in DA) has been mitigated.
+                          A4-3208-PRO-023
+                          Rev. 03
+                          H2 UNIT SAFEGUARDING NARRATIVES
+
+
+
+2.7 Z-9005. Quench pumps shutdown and plant shutdown
+    Trip of the Quench Pumps, G-1372A/B, is caused by:
+         a) Low Low Level syngas separator, 20-LZILL-90076
+         b) Lost of both quench pumps running signals, G-1372A and G-1372B, 20-YZA-90147 and 20-YZA-90152
+    The following actions are automatically carried out when Z-9005 has been activated:
+         1) Quench Pumps, G-1372A and G-1372B, are stopped by switching off GM-1372A/B.
+         2) Syngas separator Level controller, 20-LIC-90075, is placed in manual and set output to 0%. This action shall
+            be activated only in case of Low Low Level in syngas separator.
+         3) Reformer Shutdown, Z-9000
+
+2.8 Z-9006. Natural gas Compressor Shutdown
+   A Plant Shutdown (Z-9000) and High High Pressure in Natural gas compressor discharge, 20-PZIHH-90018 causes a
+   trip of both Natural Gas Compressors,
+   Simultaneous safeguarding actions will occur automatically due to the causes indicated above:
+         1) Stop Natural Gas compressors, C-1371A and C-1372B
+         2) Close NG compressor suction valve, 20-SOV-90301A and 20-SOV-90301B
+         3) Close NG compressors discharge valve, 20-SOV-90308
+         4) Open NG compressors blowdown valve, 20-SOV-90309
+         5) Open NG compressor recycle valve, 20-PV-90025A and 20-PV-90025B
+         6) Stop Compressor Pre lube oil pump, G-1380B and G-1390B
+         7) Stop Air cooler Fan Motor, E-1394
+Operator shall move following manual valves: close 20-VL-201A, 20-VL-201B, 20-VL-203A and 20-VL 2073B and move
+to vent position 20-VL-202A AND 20-VL-202B
+Discharge valve (20-XZV-90308) close, blowdown vale (20-XZV-90309) open and air cooler fan motor (20-E-1394) stop
+only if a single compressor is running. If both compressor are running, these actions will not take place to allow second
+compressor keep working.
+   Also, each compressor can also be trigged by other causes:
+   Compressor C-1371A:
+         a) Loss of Running of Natural gas compressor C-1371A, 20-YZA-90117
+         b) High High temperature NG compressor C-1371A inlet, 20-TZIHH-90303A
+         c)   High High temperature NG compressor C-1371A discharge, 20-TZIHH-90304A
+         d) Low Low pressure Lube oil system NG compressor C-1371A, 20-PZILL-90316A
+         e)   Low Low flow lube oil system C-1371A, 20-FZSLL-90315A
+         f)   Emergency NG compressor shutdown C-1371A, 20-HS-90323A
+         g) High High vibration NG main motor compressor C-1371A, 20-VZIHH-90325A
+         h)   High High vibration NG compressor C-1371A, 20-VZIHH-90324A
+         i)   High High temperature in C-1371A bearing, 20-TZIHH-90326A
+         j)   High High temperature in C-1371A bearing, 20-TZIHH-90327A
+    Simultaneous safeguarding actions will occur automatically due to the causes indicated above:
+         1) Stop Natural Gas compressor, C-1371A
+         2) Close NG compressor suction valve, 20-SOV-90301A
+                          A4-3208-PRO-023
+                          Rev. 03
+                          H2 UNIT SAFEGUARDING NARRATIVES
+
+
+
+         3) Close NG compressors discharge valve, 20-SOV-90308
+         4) Open NG compressors blowdown valve, 20-SOV-90309
+         5) Open NG compressor recycle valve, 20-PV-90025A
+         6) Stop Compressor Pre lube oil pump, G-1380B
+         7) Stop Air cooler Fan Motor, E-1394
+    Operator shall move following manual valves: close 20-VL-201A and 20-VL 2073A and move to vent position 20-
+    VL-202A
+Discharge valve (20-XZV-90308) close, blowdown vale (20-XZV-90309) open and air cooler fan motor (20-E-1394) stop
+only if a single compressor is running. If both compressor are running, these actions will not take place to allow second
+compressor keep working.
+    Compressor C-1371B:
+         a) Loss of Running of Natural gas compressor C-1371B, 20-YZA-90122
+         b) High High temperature NG compressor C-1371B inlet, 20-TZIHH-90303B
+         c)   High High temperature NG compressor C-1371B discharge, 20-TZIHH-90304B
+         d) Low Low pressure Lube oil system NG compressor C-1371B, 20-PZILL-90316B
+         e)   Low Low flow lube oil system C-1371B, 20-FZSLL-90315B
+         f)   Emergency NG compressor shutdown C-1371B, 20-HS-90323B
+         g) High High vibration NG main motor compressor C-1371B, 20-VZIHH-90325B
+         h)   High High vibration NG compressor C-1371B, 20-VZIHH-90324B
+         i)   High High temperature in C-1371B bearing, 20-TZIHH-90326B
+         j)   High High temperature in C-1371B bearing, 20-TZIHH-90327B
+    Simultaneous safeguarding actions will occur automatically due to the causes indicated above:
+         1) Stop Natural Gas compressor C-1371B
+         2) Close NG compressor suction valve, 20-SOV-90301B
+         3) Close NG compressors discharge valve, 20-SOV-90308
+         4) Open NG compressors blowdown valve, 20-SOV-90309
+         5) Open NG compressor recycle valve, 20-PV-90025B
+         6) Stop Compressor Pre lube oil pump, G-1390B
+         7) Stop Air cooler Fan Motor, E-1394
+Operator shall move following manual valves: close 20-VL-201B and 20-VL 2073B and move to vent position 20-VL-202B
+Discharge valve (20-XZV-90308) close, blowdown vale (20-XZV-90309) open and air cooler fan motor (20-E-1394) stop
+only if a single compressor is running. If both compressor are running, these actions will not take place to allow second
+compressor keep working.
+    Note: When high high alarm is detected in 20-TT-90026A, 90027A, 90026B, 90027B, the operator shall manually
+    shut down the compressor to protect the compressor from mechanical damage and keep the compressor guarantees
+                             A4-3208-PRO-023
+                             Rev. 03
+                             H2 UNIT SAFEGUARDING NARRATIVES
+
+
+
+2.9 Z-9020÷9025. Rotative Equipment Interlocks
+  Trip of the Quench pumps, G-1372A/B, are caused by loss of Quench Pump G-1372A/B Running respectively.
+  Trip of the BWF Pumps, G-1371 A/B, are caused by:
+       a) Loss of BWF Pumps G-1371A/B Running respectively
+  Additionally,
+       b) trip of G-1371A is caused by Low Low Pressure Discharge BFW Pump G-1371A/B, 20-PZILL-90003 and YI-
+          90137
+       c)     trip of G-1371B is caused by Low Low Pressure Discharge BFW Pump G-1371A/B, 20-PZILL-90003 and YI-
+              90142
+
+
+3 GENERAL NOTES
+
+  1.        All safety interlocks whose initiators are displayed with the tag followed by A/B/C are activated by elements
+            with 2oo3 logic.
+  2.        All safety interlocks whose initiators are displayed with the that followed by A/B are activated by elements with
+            2oo2 logic.
+  3.        All delays are not applicable for Emergency shutdown, as power failure and emergency pushbottoms.
+
+
+4 ANNEX I SAFETY BLOCK CALCULATION DESCRIPTION
+4.1 Steam/Carbon Ratio block calculation
+
+
+                                                     S/C RATIO
+
+                                                              FFZI                  FZY         IN1
+
+                                                             90232B                 90232B
+
+                                                                                          IN2
+
+                                                   OP                 √                               OP               √
+
+                                            IN1          FZY          OP   (kg/h)                          FZY
+                                                        90098                                            90033         IN2
+
+                                                  IN2                                                            IN1
+                                                                                                      (kg/h)
+                                (kg/h)
+
+
+
+
+                                                                                                                             (barg)
+                                                    (barg)
+
+
+
+
+                                                                                                                                      MEDIAN
+
+                                  FZI                  PZI                                                     FZI              PZI
+
+                                                   90018                                               90033                 90040
+                                90098
+
+
+
+
+                                                                                                           FZT                 PZT
+                                  FZT                PZT                                                                     90040A/
+                                 90098                                                                    90033
+                                                    90018                                                                      B/C
+
+
+
+
+                                NATURAL GAS TO SR                                                               STEAM TO SR
+
+                                         FIGURE 4-14-2. STEAM TO CARBON BLOCKS CALCULATION DIAGRAM
+                       A4-3208-PRO-023
+                       Rev. 03
+                       H2 UNIT SAFEGUARDING NARRATIVES
+
+
+
+20-FZY-90232B
+Type:
+Arithmetic block. Divides the input signals
+This block calculates actual Steam/C ratio.
+Function:
+    Inputs:
+•   IN1: OP 20-FZY-90033. Current Steam flow rate to Steam Reformer (engineering units, kg/h)
+•   IN2: OP 20-FZY-90098. Current NG flow (engineering units, kg/h)
+    Output:
+•   OP: S/C Ratio current value SIS indication (engineering units, mol/mol)
+20-FZY-90098
+Type:
+Arithmetic block.
+Pressure compensation of the natural gas flow indicator signal (20-FI-90098)
+Function:
+    Inputs:
+•   IN1: PV 20-FZT-90098. Uncompensated NG flow rate (engineering units, kg/h)
+•   IN2: PV 20-PZT-90018. NG pressure (engineering units, barg)
+    Output:
+•   OP: IN2 20-FZY-90232B. Compensated NG feed (engineering units, kg/h)
+20-FZY-90033
+Type:
+Arithmetic block.
+Pressure compensation of the steam flow indicator signal (20-FZI-90033)
+Function:
+    Inputs:
+•   IN1: PV 20-FZT-90033. Uncompensated steam flow rate (engineering units, kg/h)
+•   IN2: PV 20-PZT-90040. Steam pressure (engineering units, barg)
+
+    Output:
+•   OP: IN1 20-FZY-90232B. Compensated steam flow (engineering units, kg/h)
+                        A4-3208-PRO-023
+                        Rev. 03
+                        H2 UNIT SAFEGUARDING NARRATIVES
+
+
+
+4.2 Radiant Chamber pressure SP block calculation
+                                                 OP           √                     f(x)
+                                                                                                     PZI-90087A
+                                          IN1          FZY    OP   (kg/h)   PZY      OP
+                                                                                                     PZI-90087B
+                                                      90098                 90087          (mmH2O)
+                                                                                                     PZI-90087C
+                                                IN2
+
+                             (kg/h)
+
+
+
+
+                                                  (barg)
+                               FZI                   PZI
+                             90098               90018
+
+
+
+
+                               FZT                 PZT
+                              90098               90018
+
+
+
+
+                             NATURAL GAS TO SR
+
+
+                                      FIGURE 4-3. RADIANT CHAMBER PRESSURE SP BLOCK CALCULATION
+
+
+
+  20-PZY-90287
+  Type:
+  Arithmetic block
+  Reformer pressure set point calculation.
+  Function:
+      Inputs:
+  •   IN1: OP 20-FZY-90098. NG Flow to SR (engineering units. kg/h)
+      Outputs:
+  •   OP: SP 20-PZI-90087A/B/C. Radiant chamber pressure calculated set point (engineering units. -11 to -31
+      mmH2O)
+

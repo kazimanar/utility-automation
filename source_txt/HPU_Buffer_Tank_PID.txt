@@ -1,0 +1,167 @@
+                                  DWG No.:
+
+                                                                                                                           F-1351
+                                                                                                                                                                                                                                                                                                                                                                               GENERAL NOTES
+
+                                                                                                                         H2 BUFFER TANK                                                                                                                                                                 A. FOR STANDARD SYMBOLS, DETAILS AND LEGEND SHEETS
+                                                                                                                                                                                                                                                                                                           SEE DRAWINGS 10330-00-120-PI-00001 THROUGH
+                                                                                                                                                                                                                                                                                                           10330-00-120-PI-00018.
+                                                                          ID x T / T                                                       3.9 m X 7.7 m
+                                                                                                                                                                                                                                                                                                        B. ALL THE INSTRUMENTS TAGS TO BE PREFIXED BY
+                                                                          DESIGN PRESSURE                                                  12 barg                                                                                                                                                         UNIT CODE, UNLESS OTHERWISE STATED.
+
+                                                                          DESIGN TEMPERATURE                                               80 °C                                                                                                                                                        C. FOR GENERAL REPRESENTATION ON P&IDs ALL VENT/DRAIN/BLEED
+                                                                                                                                                                                                                                                                                                           TERMINATIONS ARE SHOWN WITH PLUG. ALL BLEEDS ARE
+                                                                          OPERATING PRESSURE                                               8.8 barg                                                                                                                                                        NORMALLY CLOSED.
+
+                                                                          OPERATING TEMPERATURE                                            40 °C
+
+                                                                          INSULATION                                                       N                                                                                                                                                                                                                                                       NOTES
+                                                                          TRIM SPECIFICATION                                               VT-760201-A1H-N
+                                                                                                                                                                                                                                                                                                        1. SHOULD BE READABLE FROM GRADE.
+                                                                                                                                                                         F-1351.T                                                                                                                       2. PROVIDE 10MM DRAIN HOLE AT LOW POINT OF OUTLET PIPING.
+                                                                                TO ATM
+                                                                                                                                                                                                                                                                                                        3. AT SAFE LOCATION AWAY FROM OPERATING PERSONNEL
+                                                                          AT SAFE LOCATION
+                                                                                                                                                                                                                                                                                                           PLATFORMS AND HYDROGEN COMPRESSOR INLET.
+                                                                                                                                                                                                                                                                                                        4. BLOCK VALVES INSTALLED WITH STEM ORIENTED HORIZONTAL
+
+
+
+
+                                                                                  R-760201-3"-A1B-N
+                                                                                                                                                                                                                                                                                                           OR 45° DOWNWARDS.
+                                                                                                       3
+
+
+
+
+                                                                                                                                                                                 SIZE:1D2
+                                    TO ATM                                                                                                                                      PSET:12 BARG
+                              AT SAFE LOCATION                                                                                                                                    PSV
+
+                                                                              2                                                                                                 76004A
+                                                                                                      NO LIQUID POCKETS
+                                      R-760202-3"-A1B-N
+
+
+
+
+                                                          3                                                     RV.F1351            3"x2"                                     CL.300
+                                                                     WEEP HOLE                                                                                                2"x1"
+
+
+                                                                                                                                                                         0.75"
+                                                                                                                          SIZE: 1D2
+                                                                                                                         PSET:12 BARG                                     LO        4
+
+                                                                                                           PSV
+                                                                                                        76004B
+
+
+
+
+                                                                                                                                                     H-760203-2"-A1H-N
+                                                                                                                                          DRAINING
+                                                          NO LIQUID POCKETS                                                                                                                                                                                               HIDROGEN
+                                  2                                                                                                                                                                                                                   H-760201-3"-A1H-N
+                                                                                                       CL.300                                                                                                                                                                 10330-20-120-PI-01303
+                                                                                                                                   FREE
+                                                               RV.F1351      3"x2"
+                            WEEP HOLE                                                                  2"x1"                                                                                                                                   H2.X1370
+                                                                                                                                                                                                                                                                          TO HYDROGEN
+                                                                                                                                                                                                                                                                          COMPRESSOR
+                                                                                                      0.75"
+
+                                                                                                      LC             4
+                                                                                                                            FREE
+                                                                                                                            DRAINING
+                                                                                                                                                                                           CSO
+                                                                                                        H-760204-2"-A1H-N
+
+
+
+
+                                                                                                                                                                                               N2              2"                                                                                                                                                                                    HOLD
+                                                                                                                                                                     CL.300                                     N4
+                                                                                                                                                                    N5
+
+
+                                                                                                                                                                                                                                                                          SIGNAL
+                                                                                                                                                                                                                               PT      PIC
+                                                                                                                                                                                                                P1 2"                                                         10330-20-120-PI-07601
+                                                                                                                                                                                                                              76003   76003
+                                                                                                                                                                                                                                                                          TO HYDROGEN
+                                                                                                                                                                                                                                                                          PRODUCTION UNIT
+
+                                                                                                                                                                                                                                        PI
+                                                                                                                                                                                                                                      76003A
+
+
+
+                                                                                                                                                                                                                                        1                                                                                                       REFERENCE DRAWINGS
+                                                                                                                                                                                                                                                                                                                                                                                   TITLE                                                             DRAWING No.
+
+
+
+
+                                                                                                                                                                                          F-1351
+                                                                                                                                                                                                                    M1   MW
+HYDROGEN
+                              H-760101-3"-A1H-N                                                                                                                                                                                                                                                                                                                                EQUIPMENT
+    10330-20-120-PI-07601                                                                                                                                                N1
+                                                                                                                            CSO                                                                                                                                                                         F-1351
+                                                                  H2.X1370                                                                0.75"
+FROM PSA IN HPU
+UNIT (X-1371)
+
+
+
+
+                                                                                                                                                3"
+                                                                                                                                  SO                                     N6
+                                                                                                                                              NC
+
+
+
+
+                                                                                                                                                                                                                                                                                                         02        14-02-25                                               FINAL ISSUE                                                      LDS         MUF        MSK
+
+
+
+                                                                                                                                                                                                   N3                                                                                                    00       18-02-22                                     ISSUED FOR REVIEW                                                           AMT         MUF        FBP
+                                                                                                           3000 mm
+
+
+
+
+                                                                                                                                                                                                   3"                                                                                                                                                                                                                                                             APPR.
+                                                                                                                                                                                                                                                                                                         REV.          DATE                                                       DESCRIPTION                                                   BY     CHD.
+
+                                                                                                                                                                                                                                                                                                                                                            REVISIONS
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                     CONTRACT No:
+                                                                                                                                                                                        H2.X1370
+                                                                                                                                                                                                         PCW-760201-3"-A1H-N                                                                                                                                                                                                         JOB No:
+                                                                                                                                                                                                                                                                                                                                                                                                                                                       10330
+                                                                                                                                                                                                                                                                                                                                                                                                                                     REQ. No:
+                                                                                                                                                                                                        A1H
+                                                                                                                                                                                                        A1B                                                                                                This drawing is property of Tecnicas Reunidas S.A. Its reproduction without permission in writing is strictly forbidden   PLANT LOCATION
+                                                                                                                                                                                                                                                                                                      DWG. No:                                                                                                                REV.
+                                                                                                                                                                                                                                                                                                                                                                                                                                     ADANA-TURKEY
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                 NEW    PTA.
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                     COMPLEX            PROJECT
+                                                                                                                                                                                                        PCW-760202-3"-A1B-N
+                                                                                                                                                                                         PCSW.1
+                                                                                                                                                                                                                                                                                                              PIPING AND INSTRUMENT DIAGRAM                                                                                          SCALE:
+
+                                                                                                                                                                                                                                                                                                                                        20 - UTILITIES                                                                               SHT No.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                              1
+                                                                                                                                                                                                                                                                                                                                       H2 BUFFER TANK
+                                                                                                                                                                                              PCSW                                                                                                      OWNER DWG No.:                                                                                                                                        REV.
+
+                                                                                                                                                                                                                                                                                                                                                    10330-20-120-PI-07602                                                                                          02
+

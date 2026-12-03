@@ -1,0 +1,50 @@
+kpi_id,ad,formül,girdiler,durum,varsayım,birim,kararlı rejim şartı,eşik / tasarım ref.,eşik kaynağı,panel,katman
+K01,Tesis yükü,FT-90027 / 221.5 × 100,FT-90027,✅,,%,—,Bant 30–105; kararlı rejim ≥35,Kontrol narratifi §3.1; Safeguarding §2.5,Reformer,L1
+K02,S/C oranı (FY-90232A),"FY-90232A (DCS hesap bloğu, OPC’den okunur); Q7: hesap servisi yedek hesabı","FY-90232A; yedek: FT-90019,PT-90022,FT-90074,FT-90027,PT-90025,TT-90026",✅,,mol/mol,evet,"Trip LL 2.5, alarm L 2.7; tasarım 3; normal vaka 5.1",Alarm Rev02; H&MB,Reformer,L1
+K03,Reformer çıkış sıcaklığı ve TE-90041 sapması,median(TZE-90042A/B/C); Δ = TE-90041 − medyan,"TZE-90042A/B/C,TE-90041",✅,,°C,evet,"SP 850 (Not 7: TZT-90042 üzerinden); L 800, H 875, trip HH 900",Alarm Rev02,Reformer,L1
+K04,Radyant–reformer çıkış farkı,TE-90067 − K03,"TE-90067,TZE-90042A/B/C",✅,,°C,evet,"Tasarım 173, normal 50; aynı yükte eğim izlenir",O&M Tablo 3-5/3-6,Reformer,L2
+K05,Özgül ateşleme,Q_yakma / FT-90027,"FT-90028B,FT-90064,FT-90027",🟡,NG LHV H&MB; offgas LHV PSA dengesinden,Mcal/kg NG,evet,"Normal 12.0, tasarım 9.67",Burner API DS Rev B; H&MB,Fırın,L2
+K06,Offgas’ın ateşlemedeki payı,Q_offgas / Q_yakma,"FT-90064,FT-90028B",🟡,K05 ile aynı,%,evet,Normal %64,Burner API DS,Fırın,L2
+K07,Radyant çıkış O2,AT-90072,AT-90072,✅,,%vol kuru,evet,L 1.7,Alarm Rev02 (narratif 1.5 yaş — çelişki C2),Fırın,L1
+K08,Çekiş ve ID fan damper marjı,PIC-90071 PV − SP; PIC-90071 OP,"PT-90071,PIC-90071.SP/OP",✅,OP okunabilirliği çıkarım,"mmH2O, %",evet,"L −35, H −8.5; trip LL −40",Alarm Rev02,Fırın,L1
+K09,ID fan özgül gücü,JI-90127|90132 / Q_yakma,"JI-90127,JI-90132,K05 girdileri",✅,JI okunabilirliği çıkarım,kW/(Gcal/h),evet,Eğim/EWMA,—,Fırın,L2
+K10,Besleme kızdırıcı yeterliliği (E-1375),TIC-90034 PV − SP; FT-90074 / yük,"TT-90034,FT-90074,TIC-90034.SP",✅,E-1375A körleme dönemi bayrakla ayrılır,"°C, kg/h",evet,"SP 550, H 570; FT-90074 ref tasarım 15.4 / normal 0.91 kg/h",Alarm Rev02; O&M Tablo 3-1,Reformer,L1
+K11,E-1375 baca gazı ΔT,TE-90089 − TE-90068,"TE-90089,TE-90068",✅,,°C,evet,TE-90068 ref tasarım 850 / normal 734,O&M Tablo 3-6; E-1375 DS,Reformer,L2
+K12,Reformer–quench–E-1374 hattı normalize ΔP,(PT-90035 − PT-90048) × (ṁ_tas/ṁ)²; ṁ = NG + buhar,"PT-90035,PT-90048,FT-90027,FT-90019",✅,ΔP ∝ ṁ²,bar,evet,"Tasarım 1.0, normal 0.5",O&M Tablo 3-4,Reformer,L2
+K13,Desülfürizer sıcaklık bandı,"TT-90031, TT-90029","TT-90031,TT-90029",✅,,°C,evet,Bant 350–400; alarm L 340 / H 380; SP 360,O&M §3.1.1; Alarm Rev02,Besleme,L1
+K14,Desülfürizer çıkış H2S,—,numune (2) LIMS/SAHA’da yok,❌,,ppm,—,<0.1 ppm,O&M Tablo 9-1,L0,L0
+K15,HTS sıcaklık artışı,TT-90047 − TT-90043,"TT-90047,TT-90043",✅,,°C,evet,"Tasarım 70.8, normal 44.9",H&MB,Shift,L2
+K16,HTS giriş çiy noktası marjı,"TT-90043 − Tdew(PT-90048, y_H2O)","TT-90043,PT-90048,K02",🟡,"y_H2O, S/C ve H&MB oranından",°C,evet,≥30,O&M §3.1.3,Shift,L1
+K17,HTS yatak ΔP,—,PDG-90046 lokal,❌,,bar,—,~0.06,O&M §3.1.3,L0,L0
+K18,Metan kaçağı / methane slip (HTS giriş kuru CH4),SAHA HTS giriş CH4 (quench yalnız su ekler),SAHA,✅,HTS girişi = reformer çıkışı kuru bileşimi (çıkarım),% kuru,kayıt anı yük ≥35,"Normal 0.61, tasarım 2.61",H&MB,Reformer,L1
+K19,Reformer metan ATE,"T_eq(Kp_SMR; SAHA HTS giriş, H2O dengeden, PT-90035) − K03","SAHA,K02,PT-90035,TZE-90042",🟡,H2O hesapla; çıkış basıncı PT-90035 − ΔP,°C,evet,Eğim,mühendislik kütüphanesi — OEM/kataliz teyidi,Reformer,L2
+K20,HTS CO dönüşümü,"X = (y_in − y_out)/(y_in·(1 + y_out)), kuru CO","SAHA HTS giriş, separatör çıkış",✅,span gazı kontrolü ve HTS karbon dengesi geçene kadar tahmini,%,evet,"Normal 90.0, tasarım 83.7",H&MB (hesaplanan),Shift,L2
+K21,HTS shift ATE,T_eq(K_WGS; SAHA separatör çıkışı) − TT-90047,"SAHA,TT-90047",🟡,H2O dengeden,°C,evet,Eğim,mühendislik kütüphanesi,Shift,L2
+K22,PSA H2 geri kazanımı,FT-90180k × safl. ÷ (FT-90171k/MW × y_H2),"FT-90171,PT-90172,TT-90170,FT-90180,AT-90178,SAHA PSA giriş",🟡,Orifis tasarım yoğunluğu H&MB tasarım vakasından,%,evet,"Tasarım/normal 75.0, turndown 65.0",H&MB (hesaplanan),PSA,L2
+K23,H2 ürün saflığı,AT-90178; Q8: LIMS saflık,"AT-90178,LIMS",✅,,%,evet,L 99.8,Alarm Rev02; PSA manuel,PSA,L1
+K24,Ürün safsızlıkları,"LIMS O2, N2, CO, CO2",LIMS,✅,LIMS birimi % mi ppm mi teyit edilmeli,LIMS birimi,—,"LIMS spesifikasyonu: N2 0–0.1, CO 0–10, CO2 0–10, O2 0–400",LIMS numune 153832,PSA,L1
+K25,H2 talep takibi ve ürün vent,FIC-90180 PV − SP; PIC-90054B OP,"FT-90180,FIC-90180.SP,PIC-90054B.OP",✅,vent debisi ölçülmüyor; OP vekil (çıkarım),"kg/h, %",evet,FIC L 16 / H 82,Alarm Rev02,PSA,L1
+K26,Offgas vent,PIC-90062B OP,PIC-90062B.OP,✅,vent debisi ölçülmüyor,%,evet,Sürekli >0 = kayıp,Narratif §3.4.3,PSA,L1
+K27,PSA kütle dengesi (Q6),FT-90171k − (FT-90180k + FT-90064k),"FT-90171,FT-90180,FT-90064",✅,ventler sıfır kabul,% sapma,evet,|sapma| < 5 (öneri),—,L0,L0
+K28,Adsorber basınç profili,PT-90177A–D; çevrim adımı basınç deseninden çıkarılır,PT-90177A–D,🟡,PSA adım durumu okunamıyor,barg,evet,Adsorberler arası fark,PSA manuel §2.4,PSA,L2
+K29,"PTA purge payı (PSA beslemesi, kuru molar)",1 − (CO2_PSA − CO2_pg)/(CO2_sep − CO2_pg); Q7: FI-13225/FT-90171,"SAHA,FI-13225,FT-90171",🟡,CO2_pg = %1.49 (H&MB akım 050),%,evet,Normal vakada yaklaşık %30 (molar),H&MB,PSA,L2
+K30,PSA giriş inert yükü,SAHA PSA giriş balansı (N2 + diğer),SAHA,✅,,% kuru,—,Separatör çıkış balansı ile fark = purge katkısı,SAHA kaydı,PSA,L2
+K31,Brüt özgül NG,(FT-90027 + FT-90028B)/FT-90180k,"FT-90027,FT-90028B,FT-90180",✅,,kg/kg H2,evet,"Tasarım 4.41, normal 2.58, turndown 5.56",H&MB,Yönetim,L3
+K32,Net özgül NG (purge hariç),NG ÷ (FT-90180k × reformer H2 payı),"K31 girdileri,K29,K22",🟡,reformer H2 payı K29’dan,kg/kg H2,evet,Tasarım 4.41,H&MB,Yönetim,L3
+K33,İhraç buharı / H2,FT-90020k / FT-90180k,"FT-90020,FT-90180",✅,,kg/kg,evet,"Normal 176/41.8, tasarım 546/68.5",O&M Tablo 3-2,Yönetim,L3
+K34,Kullanılabilirlik ve trip sayısı,Z-9000…9006 tetik olayları; yük < %30 süreleri,"FT-90027, trip sinyalleri",🟡,Trip sinyallerinin okunabilirliği teyitsiz; yedek: yük sıfıra düşüşü,"adet, %",—,—,Safeguarding Narrative,Yönetim,L3
+K35,Buhar–BFW dengesi (Q6),FT-90092 − (FT-90019 + FT-90020 + FT-90021),"FT-90092,FT-90019,FT-90020,FT-90021",🟡,Blöf ölçülmüyor; ~%1.6,kg/h,evet,Sapma eğimi,H&MB normal,L0,L0
+K36,WHB blöf iletkenliği,AT-90009,AT-90009,✅,,µS/cm,evet,"SP 100, H 250",Alarm Rev02,Buhar,L1
+K37,WHB baca gazı yaklaşımı,TE-90069 − Tsat(PT-90022),"TE-90069,PT-90022",✅,IAPWS doygunluk,°C,evet,TE-90069 ref 252 / 241; H 285,O&M; Alarm Rev02,Buhar,L2
+K38,WHB proses gazı çıkışı,TT-90049,TT-90049,✅,,°C,evet,"Ref 272 / 248; L 220, H 290",O&M; Alarm Rev02,Buhar,L2
+K39,Deaeratör çalışması,"TT-90030, PT-90023, LT-90002","TT-90030,PT-90023,LT-90002",✅,,"°C, barg, %",evet,PIC SP 0.44; LIC SP 65,Alarm Rev02,Buhar,L1
+K40,BFW / buhar kimyası,—,O&M numune (10)(11)(12) LIMS’te yok,❌,LIMS’te varsa ✅ olur,—,—,TBD-OEM,O&M Tablo 9-2,L0,L0
+K41,Kimyasal tüketim hızı,"d(LT-90340)/dt, d(LT-90346)/dt","LT-90340,LT-90346",✅,tank hacmi BULUNAMADI → %/gün,%/gün,—,L 30 %,Alarm Rev02,Buhar,L1
+K42,NG kompresör durum izleme (A/B),"Titreşim, yatak T, yağ P/T/ΔP, filtre ΔP, deşarj T","VZT-90324/25,TZE-90326/27,PZT-90316,TE-90317,PDT-90318,PDT-90300,TZE-90304",✅,Titreşim/yatak limitleri sahada kesinleşecek (Alarm Not 1/2),çeşitli,çalışırken,Alarm Rev02 limitleri,Alarm Rev02,Besleme,L1
+K43,NG kompresör özgül gücü,JI(C-1371) / FT-90027,JI tag no BULUNAMADI,🟡,"P&ID sh.10’da JI/II var, numara çözülemedi",kWh/kg,çalışırken,—,P&ID sh.10,Besleme,L2
+K44,Quench sistemi,"TZE-90036, PDT-90085, PDIC-90082 OP","TZE-90036,PDT-90085,PDIC-90082.OP",✅,,"°C, bar",evet,"TZ-90036 SP 360 (<%60 yük) / 370 (>%60); trip LL 200, HH 430","Alarm Rev02 Not 5, 8",Shift,L1
+K45,Quench su debisi,—,—,❌,,kg/h,—,Normal 218.65 kg/h (akım 080),H&MB,L0,L0
+K46,Reformer tüp cidar sıcaklığı,—,—,❌,,°C,—,—,O&M §10.5 (yıllık termografi),L0,L0
+K47,Sürekli sentez gazı CH4/CO analizi,—,—,❌,SAHA kaydı günde 1–2 nokta veriyor,%,—,—,—,L0,L0
+K49,CO kaçağı / CO slip (separatör çıkış kuru CO),SAHA separatör çıkışı CO (kuru); HTS çıkışı = separatör kuru bileşimi,SAHA,✅,HTS çıkışı ile separatör arasında yalnız su yoğuşur (çıkarım); span gazı doğrulanana kadar tahmini,% kuru,kayıt anı yük ≥35,"Normal 1.01, tasarım 2.11; tasarım üstü → izle","H&MB Rev C (akım 040, kuru)",Shift,L1
+K48,"Baca emisyonları (NOx, CO)",—,—,❌,,mg/Nm³,—,—,O&M Tablo 9-1,L0,L0

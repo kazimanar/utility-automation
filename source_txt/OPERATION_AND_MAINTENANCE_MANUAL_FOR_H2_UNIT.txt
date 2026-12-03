@@ -1,0 +1,1920 @@
+                                               New PTA Complex Project
+
+
+          CONTRACTOR PROJECT No.                   10330              UNIT
+
+
+PURCHASE ORDER No.            1033002100                              EQUIPMENT: X-1370
+
+
+REVIEW RESPONSE BY CONTRACTOR:
+
+CONTRACTOR review and comments do not indicate either responsibility or liability for accuracy and completeness of this document or
+alter any contractual terms and conditions:
+
+
+
+
+         REJECTED                                  REVIEWED WITH MINOR COMMENTS                   x    REVIEW WITHOUT COMMENTS
+
+
+
+         FOR INFORMATION                           REVIEWED WITH MAJOR COMMENTS
+
+
+         VOID                                      REVIEWED AS BUILT
+
+
+                                                                                             DATE:    30-NOV-2022
+VENDOR IDENTIFICATION:          TECNICAS REUNIDAS, S.A.
+
+
+DOCUMENT TITLE: OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT - X-1370
+
+
+VENDOR DOCUMENT No: A4-33208-PRO-018                                         REV:     00   VDDR CODE: MAN-0001
+
+
+TR DOCUMENT No.:        V-1033002100-X-1370-0276                             REV: C
+
+
+
+
+                                              This document is property of Técnicas Reunidas.
+
+                               Its reproduction without previous permission in writing is strictly forbidden.
+          A4-3208-PRO-018
+          Rev. 00
+          OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+
+                                  A4-33208-PRO-018
+OPERATION AND MAINTENANCE MANUAL
+                      FOR H2 UNIT
+
+
+
+
+ 00   02/11/2022    AEL/DUR        GML         EAC     Issued For      Software Fat Test
+                                                     Construction    comments included
+
+  B   13/09/2022    AEL/DUR        GML         EAC      Issued for     Client comments
+                                                         Approval               included
+
+  A   08/07/2022    AEL/DUR        GML         EAC      Issued for          First edition
+                                                         Approval
+
+Rev    Date         Done      Check’d.   Approv’d    Description           Notes
+
+
+
+                                 X-1370. H2 PRODUCTION UNIT
+                                A4-3208-PRO-018
+                                Rev. 00
+                                OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+CONTENTS
+1         INTRODUCTION ..................................................................................................................... 4
+
+2       PROCESS DESCRIPTION ...................................................................................................... 4
+    2.1   General Description ............................................................................................................ 4
+    2.2   Feed Pretreatment .............................................................................................................. 4
+    2.3   Reforming section ............................................................................................................... 5
+    2.4   Shift Conversion ................................................................................................................. 5
+    2.5   Process Gas Cooling system ............................................................................................. 5
+    2.6   Hydrogen Purification system (PSA) .................................................................................. 5
+    2.7   Heat Recovery (burner) ...................................................................................................... 6
+    2.8   Steam generation and blowdown ....................................................................................... 6
+    2.9   Boiler Feed Water preparation ........................................................................................... 6
+
+3       OPERATING PARAMETERS ................................................................................................. 7
+    3.1    Operating variables............................................................................................................. 7
+      3.1.1     Feed desulfurization ................................................................................................... 7
+      3.1.2     Steam Reformer.......................................................................................................... 7
+      3.1.3     HT Shift conversion..................................................................................................... 8
+      3.1.4     Steam generation........................................................................................................ 8
+    3.2    Instrument settings ............................................................................................................. 8
+      3.2.1     Flow instruments ......................................................................................................... 9
+      3.2.2     Pressure instruments .................................................................................................. 9
+      3.2.3     Temperature Instruments ......................................................................................... 10
+      3.2.4     Level Instruments...................................................................................................... 11
+
+4       PRELIMINARY PROCEDURES AND PRECOMMISSIONING ............................................ 12
+    4.1    Preliminary Inspection of Equipment ................................................................................ 12
+    4.2    Utilities .............................................................................................................................. 12
+      4.2.1       Instrument Air System .............................................................................................. 13
+      4.2.2       Nitrogen System ....................................................................................................... 13
+      4.2.3       Demineralized Water ................................................................................................ 13
+      4.2.1       LP Steam Import System .......................................................................................... 14
+      4.2.2       Cooling Water System .............................................................................................. 14
+
+5         START-UP PROCEDURE ..................................................................................................... 15
+
+6       NORMAL OPERATION ......................................................................................................... 15
+    6.1    General Considerations .................................................................................................... 15
+    6.2    Desulfurization section...................................................................................................... 15
+    6.3    Reforming section ............................................................................................................. 15
+    6.4    Fuel control ....................................................................................................................... 16
+    6.5    Process gas cooling and HTS section .............................................................................. 16
+    6.6    BFW, process condensate and steam system ................................................................. 17
+    6.7    PSA ................................................................................................................................... 17
+    6.8    Changing operating conditions ......................................................................................... 18
+      6.8.1     Changing plant load and steam/carbon ratio ............................................................ 18
+
+7         NORMAL SHUTDOWN PROCEDURE ................................................................................. 18
+    7.1     General considerations of Normal Shutdown ................................................................... 18
+    7.2     Description of normal shutdown sequence....................................................................... 19
+                             A4-3208-PRO-018
+                             Rev. 00
+                             OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+     7.2.1    Reduction of Plant Capacity ..................................................................................... 19
+     7.2.2    PSA Shutdown .......................................................................................................... 19
+     7.2.3    Reforming and Desulfurization section shutdown .................................................... 21
+       7.2.3.1 Formation of nickel carbonyl ................................................................................... 22
+
+8      RESTART AFTER SHUTDOWN ........................................................................................... 22
+
+9      ANALYTICAL MANUAL ....................................................................................................... 23
+
+10    OPERATIONAL ROUTINES AND MAINTENANCE SCHEDULE ..................................... 26
+ 10.1   Activities to be completed each shift .............................................................................. 26
+ 10.2   Activities to be completed on a daily basis .................................................................... 26
+ 10.3   Activities to be completed on a weekly basis ................................................................. 26
+ 10.4   Activities to be completed on a monthly basis ............................................................... 26
+ 10.5   Activities to be completed on a yearly basis .................................................................. 27
+
+11    INSPECTION AND REMOVAL OF PLANT CATALYSTS................................................. 27
+ 11.1    Non-self-heating catalysts .............................................................................................. 27
+ 11.2    Self-heating catalyst ....................................................................................................... 27
+ 11.3    Catalyst sampling ........................................................................................................... 28
+
+12    SAFETY .............................................................................................................................. 29
+ 12.1     General .......................................................................................................................... 29
+ 12.2     Summary of Potential Hazards ...................................................................................... 29
+ 12.3     Hazardous area classification ........................................................................................ 33
+ 12.4     General Properties of Gases and Catalyst used on site ................................................ 33
+   12.4.1   Catalyst ..................................................................................................................... 33
+   12.4.2   PSA Adsorbents........................................................................................................ 34
+   12.4.3   Hydrogen .................................................................................................................. 34
+   12.4.4   Carbon monoxide...................................................................................................... 35
+   12.4.5   Natural gas................................................................................................................ 35
+   12.4.6   Nitrogen .................................................................................................................... 35
+
+13       ANNEX 1. IOM MANUAL REFERENCES.......................................................................... 36
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+1 INTRODUCTION
+
+The Operation and Maintenance Manual gives a detailed description of the procedures for installation,
+operation and maintenance of equipment of the H2 Unit to be used at site. This manual has been prepared to
+assist the operating personnel with the initial start-up and subsequent operation of the plant. It has been
+prepared by design engineers based on general engineering concepts and their experience in start-up
+operations of similar facilities.
+The procedures described herein should be understood as a preliminary guideline that should be reviewed
+during the commissioning and initial operation of the plant.
+
+
+
+2 PROCESS DESCRIPTION
+2.1 General Description
+The H2 Unit is designed to produce high purity hydrogen using natural gas as feedstock. Hydrogen is produced
+by catalytic steam reforming of natural gas in a tubular reformer. Additional hydrogen is produced by the
+reaction of carbon monoxide and steam in the HTS Converter.
+Impurities such as CO, CH4, CO2 and N2 are removed by the Pressure Swing Adsorption System (PSA),
+producing high purity hydrogen. Also, the PSA has to purify the H2 purge stream, F-1376, which comes from
+the PTA Plant (Pure Terephthalic acid).
+Tail gas from the PSA system and natural gas are burnt in the Reformer furnace. Steam required for the
+process is generated by recovering waste heat from the flue gas and the HTS effluent. Excess steam
+generated by the H2 Unit is exported to the PTA LP steam system.
+The H2 Unit consists of the following sections:
+    1. Feed Pretreatment
+    2. Reforming section
+    3. Shift Conversion
+    4. Process gas cooling system
+    5. Hydrogen Purification (PSA)
+    6. Heat Recovery (Burner)
+    7. Steam Generation and blowdown
+
+2.2 Feed Pretreatment
+In case Natural gas feed contains sulfur compounds, they have to be removed, in order to prevent poisoning
+of the reforming and shift conversion catalyst.
+The natural gas feed is supplied at 4.3 – 5.5 barg and ambient temperature. It is compressed in the NG
+compressor (C-1371A/B) up to 15.8 barg and preheated in the Feed preheater (E-1374) up to 350-400ºC to
+enter the Desulfurization reactor (D-1371). It has a bed of zinc oxide absorbent, which can remove inorganic
+sulphur, H2S. H2S reacts with ZnO, maximizing the absorption of sulphur.
+Natural gas flow to steam reformer is controlled upstream Feed Preheater (E-1374) with a flow control valve,
+20-FV-90027.
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+2.3 Reforming section
+The desulfurized feed is mixed with a controlled amount of saturated steam before flowing to the Feed
+Superheater coils (E-1375A and E-1375B) and the Feed Desuperheater (E-1378). Then, the mixture of natural
+gas and steam enters the catalyst tubes of the Reformer (E-1371), at 550ºC. It is distributed over the Reformer
+tubes filled with nickel-based catalyst, in which the reforming reactions take place. A single burner located at
+the bottom of the furnace provides the energy for the reforming reactions. Process gas flows through the
+catalyst tubes upward.
+Steam reforming of natural gas is described by the following reactions:
+                                               :                          ↔       3
+                                       ℎ                                  ↔
+The reforming reaction is highly endothermic. Also water gas shift reaction occurs in the reformer. This reaction
+is exothermic. The overall reforming process is endothermic, that is, it absorbs heat to complete the reaction.
+To obtain high conversion of CH4, Reformer outlet temperature is controlled at 850ºC. There is a cascade
+control with the radiant chamber temperature, which finally acts over the Natural Gas fuel to the burner.
+
+2.4 Shift Conversion
+The hot process gas exiting the Reformer passes through the Syngas Quench (E-1377), where it is suddenly
+cooled with quench water to around 380ºC. Then, process gas passes through the Feed Preheater (E-1374)
+before entering the HTS reactor (D-1372). The HTS inlet temperature is controlled to approximately 333ºC, at
+the beginning of the catalyst life and 348ºC at the end of the catalyst life. HTS inlet temperature is controlled
+with quench water flow injected in the Syngas Quench. The reactor vessel is filled with a Fe/Cr-based catalyst.
+The goal of the HTS is to increase hydrogen production, converting the carbon monoxide, present in the syngas
+produced in the steam reformer, into carbon dioxide and hydrogen, as follows:
+                                                       ↔
+This reaction is exothermic, and so there will be a temperature rise across the reactor. This temperature rise
+will vary according to the plant load and the steam to carbon ratio.
+
+2.5 Process Gas Cooling system
+From the HTS reactor, the process gas flows to the Waste Heat Boiler (E-1372), and the BFW preheater (E-
+1373), being progressively cooled. Finally, it enters the Process Gas Condenser (E-1376), where is cooled to
+35-40ºC, condensing the excess water in the stream. Then, the gas and condensed water enter the Process
+Gas Separator (F-1374), where the condensed water is collected before the syngas stream is sent to the PSA.
+The condensed water is discharged from the separator to the Quench Pumps (G-1371A/B) and to the
+Deaerator (F-1377) through the level control valve.
+Quench pumps pump the required water to cool down the process gas in the Syngas Quench, E-1377.
+
+2.6 Hydrogen Purification system (PSA)
+The generated syngas and the recirculated H2 purge stream from the PTA are sent to the PSA unit. The PSA
+recovers and purifies the Hydrogen that is sent to the PTA unit. This technology relies on differences in the
+adsorption properties of gases to separate them under pressure.
+The Pressure Swing Adsorption System (PSA), consists of four adsorption beds. The adsorber towers operate
+on a repeated cycle having 4 steps: pressurization, adsorption, depressurization and regeneration. This is fully
+automated.
+During the adsorption step, process gas flows through the adsorption bed. Impurities present in the process
+gas are selectively adsorbed, and the high purity hydrogen product leaves the PSA system.
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+During the PSA regeneration, impurities are desorbed from the adsorbents. The regeneration process consists
+of a depressurization of the bed, followed by a purge with clean hydrogen. Waste gas produced during
+adsorbent regeneration, known as offgas or tail gas, is collected in the offgas drums, F-1372A/B, inside the
+PSA package, before being returned to the Reformer burner as primary fuel. The offgas drum is designed to
+minimize the fluctuation in the offgas flow to the burner during the PSA cycles. Offgas flow to the burner is
+controlled by a flow control valve and pressure in the offgas drum is controlled by a control valve located in a
+vent downstream de drum.
+For more information, refer to the PSA vendor documentation.
+
+2.7 Heat Recovery (burner)
+The heat required for the reforming reactions in the Steam Reformer is supplied by the combustion of the PSA
+offgas, supplemented by natural gas as make-up fuel. During full load and normal operation, PSA offgas
+provides the major amount of heat to the furnace.
+When the PSA unit is not in operation, the maximum sustainable heat load on the furnace is 60% of the design
+heat load. This heat is only supplied by natural gas.
+The Reformer burner consists on a single up-fired burner located in the floor of the Reformer. The burner fires
+the PSA offgas and natural gas. The burner operates in conjunction with an Induced Draft Fan (C-1372A/B).
+The furnace operates at a negative pressure of approximately -5 to -28 mm H2O, depending on the load.
+Flue gas leaves the radiant chamber at 900-1100ºC, depending on the load, and it is used to superheat the
+feed-steam mixture in the Feed Superheater (E-1375A and E-1375B). Flue gas exiting the convection section
+is used to generate steam in the Waste Heat Boiler (E-1372). Finally, the flue gas is discharged to atmosphere
+through the Induced Draft Fan (C-1372A/B).
+
+2.8 Steam generation and blowdown
+Steam is generated in the Waste Heat Boiler (E-1372) by cooling the flue gas in one channel and the HTS
+effluent in the other channel. The major portion of the heat is released by the flue gas. Generated steam leaves
+the boiler at 15.7 barg and it has three destinations: Steam Reformer, Deaerator and the PTA LP Steam Battery
+Limit. Pressure is controlled by a pressure control valve located in the steam line to LP steam BL. Steam to
+the reformer is controlled by a flow control valve and it is adjusted to meet the required steam to carbon ratio.
+Part of the generated steam is sent to the Deaerator to preheat demi water and recirculated condensate, and
+to keep the desired pressure in the equipment, 0.3 barg.
+PTA LP steam system operating conditions are 3.5 barg and 154ºC. Export steam has to be cooled down
+downstream 20-PV-90022 before going to LP steam system. There is a desuperheater (E-1379) to control
+export steam temperature at 154ºC upstream LP steam BL.
+A continuous blowdown is provided on the Waste Heat boiler (E-1372), to keep conductivity under control and
+to prevent the build-up of contaminants. The blowdown effluent is routed to the Blowdown Drum (F-1375),
+where the flash steam generated in the depressurization is released to atmosphere and the non-flashed
+blowdown is cooled with Raw Water before being discharged to PTA drain system. Moreover, the Waste Heat
+Boiler (E-1372) is provided by an intermittent blowdown valve to remove deposits from the bottom of the boiler.
+The intermittent blowdown is flashed and sent to the Blowdown Drum (F-1375), as well.
+
+2.9 Boiler Feed Water preparation
+The Deaerator (F-1377) generates Boiler Feed Water from imported demi water and from recirculated
+condensate which comes from Process Gas Separator (F-1374). It operates close to atmospheric pressure
+(0.3 barg) and at 105 ºC, to maximize stripping efficiency. The stripped water is treated with oxygen scavenger,
+which is added from the chemical dosing package to the water tank of the Deaerator. The level in the Deaerator
+is maintained by the flow rate of demi water fed, which is controlled by a level control valve.
+BFW from Deaerator is sent to BFW pumps (G-1371A/B). It is pumped to the BFW preheater (E-1373), where
+it is preheated before being sent to the WHB.
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+The flow rate of BFW to the WHB (E-1372) is controlled by the amount of generated steam and the level of
+the boiler (three element control).
+
+
+
+3 OPERATING PARAMETERS
+
+The H2 Unit is designed to provide Hydrogen to the PTA plant, minimizing maintenance and operator attention.
+However, an effective mode of operation can only be achieved if operating personnel have the required
+formation and are closely monitoring the Unit operation. This section contains the basic process information
+and related operating variables for each step of the H2 Unit. See Annex 1, where IOM manual for all
+equipments, valves and instruments are referred.
+
+3.1 Operating variables
+3.1.1 Feed desulfurization
+The operating variables which affect the performance of the desulfurizer are:
+    1. Amount of sulphur in the feed gas
+    2. Feed gas flow rate
+    3. Feed gas temperature
+The Sulphur content of the feed gas is determined by external factors (natural gas composition) and is not
+considered to be controllable. It should be checked periodically to verify if the actual level of sulphur is
+acceptable and is close to the design values.
+The feed gas temperature, which is a controllable variable, has a significant impact on the performance of the
+desulfurization catalyst. The proper temperature range is 350 – 400ºC.
+
+3.1.2 Steam Reformer
+Proper operation of the Steam Reformer is crucial to the overall operation of the hydrogen plant. For this
+reason, the following variables should be monitored in order to achieve optimum reforming performance
+Feed Gas temperature. The SR optimal inlet temperature value is 550ºC. This temperature is controlled by
+the amount of water injected in the desuperheater E-1378.
+Steam to Carbon Ratio. This is a critical parameter. At reduced steam to carbon ratios, carbon will be formed,
+and the reformer tubes will plug. S/C ratio design value is 3 and carbon may form at ratio of 2.5 or below.
+Methane Leakage. Variations in the reformer operating pressure, outlet temperature and S/C ratio can cause
+a significant change in the process gas composition. In addition, catalyst aging and Sulphur poisoning impact
+the reforming process (loss of activity). As a result, the operation of the downstream shift conversion and the
+PSA can be adversely affected. For this reason, the methane leakage is used to monitor operation of the
+reformer, and the loss of activity. Also, it is used as measure of the correct performance of the catalyst. The
+methane content of the syngas should be about 2.5-3% (dry basis) for the design case and lower at low load.
+The impact on the methane leakage resulting from a change in each of the controllable variables, is as follows:
+    •   As the reformer outlet pressure is increased, methane leakage in the process gas increases.
+    •   As the reformer outlet temperature is increased, methane leakage in the process gas decreases.
+    •   As the S/C ratio of the reformer feed is increased, methane leakage in the process gas decreases.
+    •   As catalyst losses activity, methane leakage increases.
+During normal operation, the design values for controlled variables are:
+    •   Reformer outlet temperature: 850ºC
+                       A4-3208-PRO-018
+                       Rev. 00
+                       OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+    •   S/C ratio: 3
+Pressure is not considered to be a controllable variable since it is determined by pressure requirements of the
+Hydrogen product of the PSA inlet.
+Burner draft. The burners require a minimum draft for proper operation. The design draft for reformer radiant
+section is -28 mmH2O.
+The induced draft, C-137A/B, is used to draw the flue gas from the radiant and convection sections. The ID
+Fan uses a suction damper to control the draft to the burner. For varying firing rates, the opening of the ID Fan
+suction damper is adjusted to achieve the required draft which is related with the required excess of air.
+The ID Fan is designed to produce a certain static pressure at a given volumetric flow rate. If the flue gas is
+significantly hotter than design, the gas density will decrease, and the volumetric flow will increase, resulting
+in a higher static pressure. Under this unfavorable operating condition, the fan may be unable to overcome the
+system pressure drop. In this case, corrective measures must be taken to reduce the flue gas temperature,
+such us increase BFW to WHB.
+Firing condition. Excess of air, normally required to ensure a satisfactory combustion of fuels, is 10%. This
+results in approximately 1.9% of oxygen in the flue gas (dry basis).
+As a check for incomplete combustion of the fuel gas, the flue gas should be analyzed for the presence of
+carbon monoxide and hydrocarbons. The presence of CO and/or hydrocarbons in the flue gas may result in
+afterburning in the convection section. Afterburning is indicated by a rapid increase of temperatures within the
+convection section, which can result in severe internal and structural damage if immediate corrective action is
+not taken. Afterburning may be alleviated by slightly reducing the firing rate and increasing the combustion air
+rate, increasing the draft. Oxygen in the flue gas is measured at the outlet of the radiant section, by 20-AI-
+90072, to ensure there is not incomplete combustion.
+
+3.1.3 HT Shift conversion
+The main operating variable of the HTS is temperature. The steam to carbon ratio affects significantly the HTS
+performance, but it is not considered to be a controllable variable since it is determined by the operation of the
+reformer.
+HTS design inlet temperature is 333ºC.
+Care must be taken to minimize the operating temperature of the HTS in order to maximize the life of the
+catalyst. Furthermore, liquid contact or condensation of water on the HTS catalyst can result in a severe
+catalyst damage or in a loss of activity. Therefore, care must be taken to maintain an inlet process gas
+temperature that is at least 30ºC above the process gas dew point.
+Periodic checks should be made of the pressure drop across the HTS reactor in order to monitor catalyst
+attrition and fouling. Under normal operating conditions, the pressure drop is about 0.06 bar
+The expected temperature rise across the HTS bed is about 70 ºC.
+
+3.1.4 Steam generation
+In addition to providing the required process steam, the steam generation system serves as a temperature
+control mechanism for the process and the flue gas.
+The amount of steam generated by process gas is a function of the plant load. Moreover, amount of process
+gas heat available for recovery by the process steam generator is affected by the operating temperature of the
+HTS.
+The amount of the flue gas heat available for recovery by the steam generation coil is affected by the amount
+of excess combustion air mixed with the fuel.
+
+3.2 Instrument settings
+The information provided in the following tables are based on the following cases:
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+    Design case  Peak Hydrogen Generation Capacity. It is the PTA start-up scenario where the
+     Hydrogen demand will have to be met using only the Steam reforming without the F-1356 H2 purge
+     stream
+    Normal case  Normal operation case at SOCL. Required H2 flowrate is proved by generating
+     Hydrogen with the Steam Reformer and extracting Hydrogen from the F-1356 H2 purge stream.
+Refer to Heat & Material Balance (Doc_A4-33208-PRO-027 last edition) for the relevant process parameters
+for other operating cases.
+
+3.2.1 Flow instruments
+
+Flow controllers
+TABLE 3-1. SET POINT OF FLOW CONTROLLERS FOR DESING AND NORMAL CASES
+
+                                                                                   Normal
+     TAG                  Description           Unit       Design Case
+                                                                                operation case
+ 20-FI-90027          Natural Gas Feed          kg/h           221.5                 78
+ 20-FI-90019          Steam to process          kg/h            699                  427
+ 20-FI-90074            BFW to E-1378           kg/h           15.4                 0.91
+ 20-FI-90092            BFW to E-1372           kg/h           1460                  713
+    20-FI-           Natural gas to burner      kg/h           80.5                  30
+  90028A/B
+ 20-FI-90064         PSA offgas to Burner       kg/h           564.9                343
+ 20-FI-90180          Hydrogen Product          kg/h           68.5                 41.8
+
+Flow Indicators
+TABLE 3-2. FLOWMETER REFERENCE VALUES FOR DESIGN AND NORMAL CASES
+
+                                                                                 Normal
+     TAG                  Description           Unit       Design Case
+                                                                              operation case
+
+ 20-FI-90020             Export Steam           kg/h          546.3                  176
+
+ 20-FI-90021           Steam to deaerator       kg/h           200                   100
+ 20-FI-90171             Syngas PSA inlet       kg/h          633.4                 384.4
+
+
+3.2.2 Pressure instruments
+
+Pressure controllers
+TABLE 3-3. SET POINT OF PRESSURE CONTROLLERS FOR DESING AND NORMAL CASES
+
+                                                                                 Normal
+     TAG                  Description           Unit       Design Case
+                                                                              operation case
+                   Natural gas Feed Pressure
+ 20-PI-90025                                    barg                     15.8
+                    (C-1371A/B discharge)
+ 20-PI-90071       Reformer Draft Pressure     mmH2O            -28                  -11
+ 20-PI-90084          PSA inlet pressure        barg                     10
+                  A4-3208-PRO-018
+                  Rev. 00
+                  OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+ 20-PI-90181          H2 product pressure     barg                     8.5
+ 20-PI-90062          PSA offgas pressure     barg                     0.3
+                      Natural gas to burner                20-PIC-90014A: 0.05 barg
+ 20-PI-90014                                  barg
+                            pressure                        20-PIC-90014B: 2 barg
+ 20-PI-90022             WHB pressure         barg                   15.8
+ 20-PI-90023           Deaerator pressure     barg                    0.3
+
+Pressure indicators
+TABLE 3-4. PRESSURE REFERENCE VALUES FOR DESIGN AND NORMAL CASES
+
+                                                                              Normal
+     TAG                  Description         Unit       Design Case
+                                                                           operation case
+ 20-PI-90024        NG at battery limit       barg                  4.3 – 5.5
+                   Steam Reformer inlet
+ 20-PI-90035                                  barg           12                   10.7
+                          pressure
+ 20-PI-90048         HTS inlet pressure       barg           11                   10.2
+ 20-PI-90063      PSA offgas inlet burner     barg                 0.015 – 0.15
+                   BFW pump discharge
+ 20-PI-90003                                  barg           24                   24
+                          pressure
+
+
+3.2.3 Temperature Instruments
+
+Temperature controllers
+TABLE 3-5. SET POINT OF TEMPERATURE CONTROLLERS FOR DESING AND NORMAL CASES
+
+                                                                                Normal
+     TAG                  Description         Unit       Design Case
+                                                                             operation case
+                     Desulfurizer inlet
+ 20-TI-90029                                    °C           355                  360
+                       temperature
+                   Steam Reformer inlet
+ 20-TI-90034                                    °C                     550
+                       temperature
+                  Steam Reformer outlet
+ 20-TI-90041                                    °C                     850
+                       temperature
+ 20-TI-90043      HTS inlet temperature         °C                     333
+                     Radiant chamber
+ 20-TI-90067                                    °C          1023                  900
+                       temperature
+               Export steam temperature at
+ 20-TI-90097                                    °C                     154
+                             BL
+                     A4-3208-PRO-018
+                     Rev. 00
+                     OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+Temperature indicators
+TABLE 3-6. TEMPERATURE REFERENCE VALUES FOR DESIGN AND NORMAL CASES
+
+                                                                                 Normal
+       TAG                 Description             Unit   Design Case
+                                                                              operation case
+                  NG C-1371A/B discharge
+ 20-TT-90026                                        °C                  117
+                       temperature
+ 20-TT-90031     Desulfurizer temperature           °C        355                  360
+                Syngas quench temperature           °C
+ 20-TI-90036                                                  377                  364
+                           outlet
+ 20-TI-90045         HTS temperature                °C         -                    -
+ 20-TI-90047      HTS outlet temperature            °C        404                  378
+                        Syngas WHB outlet           °C
+ 20-TI-90049                                                  272                  248
+                           temperature
+                Syngas BFW preheater outlet         °C
+ 20-TG-90050                                                  173                  158
+                        temperature
+                    Syngas G-L separator outlet     °C
+ 20-TI-90073                                                   40                  37
+                            temperature
+ 20-TI-90170           PSA inlet temperature        °C         40                  37
+ 20-TI-90179         H2 product temperature         °C         40                  37
+                      Radiant chamber outlet        °C
+ 20-TI-90089                                                  1023                 900
+                            temperature
+                 Convection section outlet          °C
+ 20-TI-90068                                                  850                  734
+                       temperature
+                   Flue gas WHB outlet              °C
+ 20-TI-90069                                                  252                  241
+                       temperature
+                    Steam WHB outlet                °C
+ 20-TI-90091                                                  204                  204
+                       temperature
+ 20-TI-90030      Deaerator temperature             °C                  107
+ 20-TI-90008    BFW WHB inlet temperature           °C        157                  160
+
+
+3.2.4 Level Instruments
+
+Level controllers
+TABLE 3-7. SET POINT OF LEVEL CONTROLLERS FOR DESING AND NORMAL CASES
+
+ TAG            Description                       Unit    Design Case            Normal
+                                                                              operation case
+ 20-LI-90002    Deaerator level                     %     50 (To be adjusted during testing)
+ 20-LI-90011    WHB level                           %                    65
+ 20-LI-90075    Syngas G-L separator level          %                    50
+                     A4-3208-PRO-018
+                     Rev. 00
+                     OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+Level indicators
+TABLE 3-8. LEVEL REFERENCE VALUES FOR DESIGN AND NORMAL CASES
+
+ TAG               Description                      Unit          Design Case             Normal
+                                                                                       operation case
+ 20-LG-90051       Blowdown level                   %                            N/A
+ 20-LG-90044       H2 purge drum level              %                            N/A
+
+Level of these vessels will be vary during normal operation
+
+
+
+4 PRELIMINARY PROCEDURES AND PRECOMMISSIONING
+
+In this section a very general guidelines are described. Instructions from precommissioning and commissioning
+responsible person shall be followed.
+
+4.1 Preliminary Inspection of Equipment
+Following installation of the skids, connection of process piping and instrumentation, but prior to the loading of
+catalyst and adsorbents, a detailed inspection of the plant should be carried out, ensuring the plant has been
+constructed in accordance with the design documents:
+    1. Check every line, equipment, instrument, valve, piping accessories, etc., to see all of them conform to
+       the P&ID’s, mechanical diagrams, electrical and instrument diagram and design specification.
+    2. Check that the feed and product lines, and utilities are tied properly at battery limits.
+    3. Remove any dirt, welding rods, slag, etc., that may be in the field fabricated equipment, by flushing
+       with water or blowing wit dry nitrogen or air. If water is used, ensure that all of the water is subsequently
+       drained from the plant, and install flow orifice after having drained the plant. For this reason, if it is
+       possible, avoid flushing with water.
+    4. Verify that all rotating equipment have been correctly installed, aligned, lubricated and the rotation
+       checked.
+    5. Check WHB heat treatment has been complete. See document “WHB: Heat Treatment procedure –
+       E-1372” (Doc: V-1033002100-E-1372-0012)
+    6. Check that all catalysts have been received at the plant site. Verify the catalyst types and the amount
+       of each of them. Catalyst should be stored and loading in accordance with vendor recommendations.
+       See document “Chemical dosing package loading plant” (Doc: V-1033002100-X-1371-0014).
+    7. Check all insulation is complete.
+
+4.2 Utilities
+The utility commissioning procedures described in this section assume that the following has been completed:
+    •   Each utility system outside the H2 Unit, X-1370, is in service up to battery limit.
+    •   All instrumentation associated with each of the utility systems have been checked, calibrated and they
+        are in service.
+    •   All interlocks associated with each of the utility systems have been checked and are in service.
+    •   All relief devices associated with each of the utility systems have been installed and are in service
+    •   All strainers and filters have been installed.
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+4.2.1 Instrument Air System
+As the instrument air header is put in service, it should be monitored for leaks. Any leak found should be
+repaired. The following procedure can be used to pre-commission the instrument air system:
+    1. Verify that each instrument air consumer is isolated from the instrument air supply header.
+    2. Slowly open the 2” manual valve at battery limit and slowly pressurize the instrument air header.
+    3. Check the pressure in 20-PG-90271
+    4. Check all instrument air piping low points, for moisture and dirt, and blow clear as necessary.
+    5. Before placing the users in service blow the line to each user in order to verify they are clean.
+    6. Place each instrument air consumer in service as required.
+
+4.2.2 Nitrogen System
+The nitrogen header should only be placed in service once it has been considered safe to import nitrogen into
+the plant. As the nitrogen system is put in service, it should be monitored for leaks. Any leaks found should be
+repaired.
+    1. Verify that the 1 1/2” manual valve located at battery limits is closed
+    2. Verify that all drains in the nitrogen header all closed
+    3. Verify that all nitrogen users are closed:
+        •   LN-900122-3/4”-A1B-N
+        •   LN-900125-1 ½”-A1B-N
+        •   LN-900109-1 ½”-A1B-N
+        •   LN-900120-3/4”-A1B-N
+        •   LN-900111-3/4”-A1B-N
+        •   LN-900119-3/4”-A1B-N
+        •   LN-900121-1 1/2”-A1B-N
+        •   LN-900124-3/4”-A1B-N
+    4. Open de 1 ½” isolation valve located at battery limit. Then slowly open the globe valve located
+       downstream and pressurize the system
+    5. Check pressure in 20-PG-90269
+    6. Check all nitrogen piping at the utility stations and nitrogen consumers and all low points for moisture
+       and dirt and blow clear as necessary.
+    7. Before placing consumers into service, blow the line to each user in order to ensure cleanliness.
+
+4.2.3 Demineralized Water
+As the demi water system is put into service it should be monitored for leaks. Any leaks found should be
+repaired
+    1. Verify that the ¾” manual valve located at battery limit is closed.
+    2. Verify that the F-1377 level control valve, 20-LV-90002, is closed as well as its isolated and its by-pass
+       valves.
+    3. Check pressure in 20-PG-76571 upstream Demi Water Battery Limit
+    4. Slowly open the ¾” block valve at battery limits and fill the system from BL though to 20-LV-90002.
+       Look for leaks and repair them, if necessary.
+    5. Open 20-LV-90002 upstream drain and isolation valves, and flow water from battery limit to this point
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+    6. Vent all of the air out of the lines using high point vent valves.
+    7. Flush water at this point until the water is clear.
+    8. Then, close drain and isolation valves upstream 20-LV-90002. At this point demi water system is ready
+       to fill the Deaerator, F-1377
+
+4.2.1 LP Steam Import System
+ As the LP steam header is put into service, it should be monitored for leaks. Any leaks found should be
+repaired.
+    1. Verify that LP steam 2” manual valve located at battery limits is closed.
+    2. Verify that the LP steam valves at each user are closed. It is extremely important to be sure that
+       manual valve in LP import steam to E-1375 is closed.
+    3. Verify all vent and drain valves are closed
+    4. Slowly open the manual valve at battery limit and begin to warm up and pressurized the LP steam
+       header. This step must be performed very slowly to avoid steam hammer and damage to piping and
+       equipment.
+    5. Check pressure in 20-PG-90270
+    6. Check for any leak and repair, if necessary.
+    7. Open manual valve in LP import steam to deaerator. Previous to open this manual valve, it is important
+       to verify manual valve in MS-900405-1 ½”- B1W-ET, just upstream LP import steam injection, is
+       closed. Open 20-PV-90023 and its isolation valves.
+    8. Flowing steam from battery limit to deaerator, venting through deaerator vent, to ensure cleanliness
+
+4.2.2 Cooling Water System
+The initial commissioning of the cooling water system will include flushing of all lines and exchangers. The
+cooling water system must be commissioned and placed in operation prior to the run of the BFW pumps. As
+the CW system is put in service, it should be monitored for leaks. Any leak found should be repaired.
+    1. Verify that the 4” manual valve located at battery limit of Cooling Water supply and return are closed.
+    2. Verify that 4” isolation valves at syngas condenser, E-1376, inlet and outlet are closed, as well as its
+       drain valves.
+    3. Verify that the 1 ½” isolation valves at cooling water lines supply and return, to lube oil system of
+       compressor package, are closed.
+    4. Slowly open the block valve in CWS line at battery limit and pressurize up to distribution block valves.
+       Look for any leak.
+    5. Check pressure in 20-PG-90272
+    6. Then slowly open E-1376 inlet and outlet isolation valves and fill the equipment and the lines up to
+       CWR battery limit. Check for any leaks.
+    7. After that, slowly open lube oil coolers inlet and outlet isolation valves and fill the heat exchangers and
+       the lines up to CWR battery limit. Check for any leaks.
+    8. Then open CWR isolation valve at battery limit
+    9. When cooling water system is on circulation, check high point vents to verify that system is free of any
+       trapped air pocked.
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+5 START-UP PROCEDURE
+
+Refer to “H2 Unit Start-up Narrative” (Doc.: V-1033002100-X-1370-0277)
+
+
+
+6 NORMAL OPERATION
+6.1 General Considerations
+The purpose of this chapter is to point out the most important process parameters to ensure a normal and
+continuous operation of the H2 Unit. This chapter only applies once start-up has been completed and the plant
+is operating in a stable mode.
+In normal operation all control loops shall be in automatic mode. Reformer load will be controlled by the H2
+demand from the PTA.
+Operators shall constantly supervise the unit and make sure that all operating parameters are in their normal
+values. Deviation from normal values shall be detected as soon as possible in order to make a timely
+intervention, if possible.
+The conditions in the plant should be kept as constant as possible. Sudden changes in load, temperature or
+pressure should be avoided because they might harm equipments.
+Control valves, rotatory equipments and instruments should be carefully maintained in accordance with
+supplier’s recommendations. The electrical equipment should be checked periodically and if any fault is
+detected, it should be corrected immediately.
+Normal sampling and laboratory analysis should be performed as per the procedure described in Section 9.
+Hydrogen product and blowdown conductivity analyzers should be checked according to supplier’s
+recommendations and maintenance and/or recalibration performed if required.
+
+6.2 Desulfurization section
+Natural gas is available form battery limit at 4.3 – 5.5 barg. Natural gas is compressed with C-1371A/B and
+preheated in E-1373 before entering the Desulfurization reactor, D-1371. This reactor is equipped with a
+pressure differential indicator, 20-PDG-90046. An increasing pressure drop may be an indication of coking on
+the catalyst.
+The inlet temperature to D-1372 must be between 350-400ºC. A temperature transmitter is installed at the inlet
+of the reactor, and another one in the catalyst bed, for continuous monitoring of temperature.
+
+6.3 Reforming section
+During normal operation Reformer inlet temperature will be around 550ºC (20-TIC-90034). 20-TZT-90070,
+located at the inlet of the reformer, is provided with high and low alarm and high high trip. Too high inlet
+temperatures may result in carbon formation. Too low temperature will decrease the rate of reaction and
+hydrogen production.
+Reformer outlet temperature is controlled at 850ºC (20-TIC-90041). This value should be maintained in order
+to achieve the expected gas composition.
+As the catalyst in the reformer tubes ages, there may be an increase in pressure drop. A large increase in the
+pressure drop may be an indication of carbon formation.
+It is very important to pay attention to skin tube temperature. Temperature shall not exceed design temperature.
+The lifetime of tubes depends on the maximum temperature at which they are operated. The number of
+emergency shutdowns and normal shutdowns has a great impact on the lifetime as well, due to the thermal
+                     A4-3208-PRO-018
+                     Rev. 00
+                     OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+stresses put into the tubes. Moreover, local overheating due to inside or outside tube conditions can have a
+severe impact on the lifetime. Mal-operation of the burner may cause a locally high temperature on the tubes.
+Catalyst deactivation can cause so-called “hot bands” seen as light bands on the same elevation on the tubes,
+as the cooling effect on the tube is removed.
+The skin temperatures of the reformer tubes should be measured at every shift with an infrared pyrometer and
+checked visually twice a shift, particularly for uniformity between the tubes.
+The reformer outlet syngas composition depends on the pressure, the outlet temperature, the steam to carbon
+ratio and the temperature approach to the theoretical equilibrium. The temperature approach depends on the
+catalyst activity and the plant load. Methane slip will be reduced by increasing S/C ratio, by decreasing the
+pressure or by increasing the reformer outlet temperature.
+
+6.4 Fuel control
+During normal operation, S/C ratio is 5.1 and reformer outlet temperature is 850ºC. In this conditions, about
+64% of the heat input required for the reforming reaction is supplied by PSA offgas. The remaining firing is
+supplied by natural gas fuel. For the design case (peak H2 production) S/C is 3, reformer outlet temperature
+is 850ºC and approximately 50% of the heat input required for the reforming reaction is supplied by PSA offgas.
+It is very important to ensure the correct control of fuel flow at all times. In cases of upsets, variations in
+compositions, etc., the operators must intervene, in order to avoid overheating of the catalyst tubes and
+undesired variation in process gas composition from the reformer. A high temperature alarm and trip is placed
+on the radiant chamber.
+The natural gas fuel flow is controlled by 20-FIC-90028 and 20-PIC-90014A/B. The total fired heat input is
+calculated by 20-FY-90206, based on the offgas and natural gas flow and their LHV. The LHV of each fuel is
+specified by the operator. In case the operating conditions change significantly, the operator must adjust the
+LHV inputs based on gas composition analysis.
+The furnace must work always with an excess of air. A deficit of combustion air will lead to the risk of
+uncontrolled combustion in the furnace, which will lead to a decrease of the tube lifetime. And a very high
+excess of air, which means a too high draft will lead to a potential flame out. Combustion air flow is not directly
+controlled. Draft in the radiant chamber is controlled ensuring air flow is the required to ensure certain excess
+of oxygen in the flue gas.
+
+6.5 Process gas cooling and HTS section
+The process gas from the tubular reformer is cooled from 850ºC to approximately 380ºC in the Syngas Quench,
+E-1377. Then, it is further cooled to 333ºC to be sent to the HTS Reactor, D-1372.
+The process gas leaving the HTS is cooled in the WHB, E.1372, in the BFW preheater, E-1373 and in the
+Process Gas Condenser, E-1376. Finally, condensate is removed in the Process Condenser Separator, F-
+1374.
+The temperature of the BFW at the outlet of E-1373 is controlled to avoid steaming. If BFW temperature is
+close to bubble point syngas by-pass will be open to reduce heat exchange (20-TIC-90008)
+Before the cooled syngas reached the PSA Unit, it is mixed with the H2 purge stream, F-1376, which comes
+from the PTA Unit.
+HTS inlet temperature is controlled at 333ºC by 20-TIC-90043, which acts adjusting the quench water injected
+in E-1377. The shift reaction is exothermic resulting in a temperature increase across the reactor of
+approximately 70-80ºC. The catalyst must not be excessively heated at any time, even for short time periods,
+as this can result in irreversible loss of activity.
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+6.6 BFW, process condensate and steam system
+It is extremely important to make sure that the steam supply to the reformer never fails. It shall be checked
+that the steam pressure (20-PIC-90022) and level (20-LIC-90011) in the WHB, E-1372, are adequate at all
+times.
+The performance of the WHB, E-1372, must be closely followed. If the outlet temperatures on the hot sides
+(flue gas and process gas) increase, the boiler may be fouled.
+Fouling of the boilers may be due to poor water quality (insufficient boiler blowdown) or due to deposits of dust
+from catalyst.
+The quality of BFW must be checked regularly. Chlorine in BFW may lead to stress corrosion cracking in
+austenitic steel and poisoning of the HTS catalyst. Silica will block the pores of the reforming catalyst making
+them inactive.
+During the initial four weeks of operation, the intermittent blowdown valve of E-1372 should be activated twice
+for 4 seconds in every shift. After the initial four weeks of operation, a single actuation of the blowdown valve
+every 24 hours will be sufficient. Also in this case the operating time that the valve is open should be four
+seconds.
+The continuous blowdown is controlled by means of control valve, 20-AV-90009, and is to be set in accordance
+with the boiler water composition analysis.
+Phosphate solution is added to the WHB, in order to remove hardness builders, Ca2+ and Mg2+.
+The conductivity of blowdown of the WHB is monitored by means of 20-AI-90009. Laboratory analyses for pH
+and conductivity should be carried out as specified in Section 9.
+A part of the saturated steam produced in E-1372 is sent to the Deaerator, F-1377, to preheat the demi water,
+degasify it, and to control pressure in the Deaerator.
+The excess of produced steam is sent to PTA LP steam battery limit. LP steam condition are 154ºC and 3.5
+barg. Export steam is depressurized with 20-PV-90022 (WHB pressure control valve) and cooled down with
+the desuperheater E-1379, controlling export steam at BL temperature with 20-TIC-90097.
+
+6.7 PSA
+Manipulation of any parameter of the PSA by the operator is unfrequently required. Almost all regulations are
+performed automatically by the PLC. Operators are only required to pay attention to whether the product purity
+is within the optimal range or whether the system has an alarm. See PSA manual (Nº Doc: V-1033002100-F-
+1371A-0016)
+The PSA process is featured by a wide range of product purities and easy adjustment. Under the condition of
+constant feed gas and constant adsorption and desorption pressure, the higher the product purity, the lower
+the hydrogen recovery ratio.
+Therefore, to ensure that the plant in in the optimal condition, the product purity shall be kept within a range
+which can meet the production needs and can be kept as low as possible.
+The method for adjusting the purity of the product is changing the adsorption time:
+    •   Extending the adsorption time will reduce the product purity
+    •   Shortening the adsorption time will improve the product purity
+On the other hand, when load capacity varies, adsorption time shall be adjusted to ensure the product purity
+is on its optimal range. This time will be adjusted automatically by the PLC.
+                     A4-3208-PRO-018
+                     Rev. 00
+                     OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+6.8 Changing operating conditions
+6.8.1 Changing plant load and steam/carbon ratio
+Supervision by the operators should be particularly careful during periods where changes are being made, not
+only where changes are being made, but of the plant as a whole.
+The following points are especially important during load changes:
+    •   Process feed flow must never be increased ahead of steam flow, and correspondingly steam flow must
+        never be decreased ahead of flow of process feedstock. This way steam/carbon ratio will never be
+        lower than its nominal value, 3.
+    •   Fuel to the reformer burner must be controlled in order to avoid overheating of the tubes during load
+        changes.
+    •   The combustion air flow, which means furnace draft, should always be increased ahead of the fuel
+        flow, and correspondingly the fuel flow should be decreased ahead of the combustion air flow.
+    •   The fuel flow should be the last to be increased when the production rate of the plant is increased and
+        the first to be reduced when the production rate is decreased.
+    •   When the load is increased, this should be carried out by increments of maximum 10% of the capacity,
+        and the load ramp should not exceed 2%/min.
+
+
+
+7 NORMAL SHUTDOWN PROCEDURE
+7.1 General considerations of Normal Shutdown
+A normal shutdown is an operation planned in advance for maintenance, repairs or other reasons.
+The main objectives for a normal shutdown are:
+        •   Protection of equipment and catalyst against possible damage.
+        •   To maintain the plant in a condition fit for safety and start-up again.
+The plant is designed for continuous operation during long periods of time. All critical pumps, compressors and
+blowers are provided with a spare unit. A continuous operation of the plant is also preferred, partly to ensure
+that the catalysts are maintained in their active state, and partly from a mechanical point of view, in order to
+avoid stresses due to temperature and pressure variations.
+The life of the reformer tubes and the convective section will largely depend on the number of shutdowns they
+are exposed to.
+When performing a controlled shutdown, the set value of some of the active alarms in the trip system (i.e. low
+flow trips) might be reached. For this reason, it will be necessary to by-pass some trips during the normal
+shutdown sequence (in each step trips to be by-passed will be indicated)
+If reactors are to be opened, they should be cooled down to 40ºC and be kept under nitrogen blanketing.
+In short, the order of shutdown is as follows:
+   1) Reduction of plant load
+   2) Shut-down of the PSA Unit
+   3) Further reduction of the capacity and pressure of the reforming and desulfurization sections
+   4) Shutdown of the reforming and desulfurization sections
+   5) Cool down of the reformer
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+   6) Stop chemical dosing packages
+
+7.2 Description of normal shutdown sequence
+In this section a detailed description of the Normal Shutdown sequence is shown. First of all, notify PTA plant
+of the planned H2 Unit shutdown.
+
+7.2.1 Reduction of Plant Capacity
+       1. Gradually reduce the master rate to 32% (or a maximum of 45%, as it is preferred) by changing the
+          set point of the capacity controller, 20-HC-90225. Steam to Carbon ratio will be kept at design
+          value, 3, until 60% load. Then S/C will be increased as load decreases, as the minimum allowed
+          steam flow is fixed at 60% of its design value.
+       2. At the same time, reduce Reformer temperature to 750ºC (to be adjusted during testing), by
+          changing the set point of the temperature controller, 20-TIC-90041.
+           NOTE: During this step closely monitor temperatures for both trains of the Reformer (Reformer
+           tubes and flue gas)
+       3. Reduce H2 purge stream flow gradually with PCV-13229. Once PCV-13229 is totally closed, close
+          manual isolation valve at battery limit.
+
+
+7.2.2 PSA offgas line Shutdown
+Prior to shutdown of the PSA unit, it is necessary to replace the PSA offgas with natural gas in the reformer
+burner. For doing that:
+       1. Place the PSA offgas flow controller, 20-FIC-90064 in manual mode and slowly reduce the PSA
+          offgas flow to the burner to zero by closing the offgas flow control valve 20-FV-90064. During this
+          step, PSA offgas vent pressure controller, 20-PIC-90062B shall be in auto. This way as 20-FV-
+          90064 is closing, 20-PV-90062 will be open, venting the PSA offgas to the cold flare.
+       2. When 20-FV-90064 is almost closed and offgas flow to the burner is very low 20-PILL-90088 (Low
+          Low Pressure PSA Off gas to burner) will trig Z-9002 closing PSA offgas block valves, 20-XZV-
+          90107 and 20-XZV-90108, and opening bleed valve, 20-XZV-90109. After that, close manual
+          isolation valves of this line.
+           NOTE: During this step, closely monitor the Reformer flue gas temperature as indicated by 20-TI-
+           90089, the Reformer process outlet temperature as indicated by 20-TIC-90041, and the flow of
+           makeup Natural gas as indicated by 20-FIC-90028.
+
+7.2.3 PSA Shutdown
+There are three types of PSA shutdown: Normal scheduled shutdown, emergency shutdown and temporary
+shutdown (See “PSA Operation Manual” (Doc. V-1033002100-F-1371A-0016)
+
+7.2.3.1 Normal shutdown
+Prior to shutdown the PSA, it is recommended to close the H2 battery limit and vent the export hydrogen, and
+to open the syngas vent located upstream the PSA.
+       1. Reduce 20-PIC-90054B set pressure to 9 barg and place the Hydrogen export pressure controller
+          20-PIC-90054A in manual mode and slowly close the Hydrogen export pressure control valve 20-
+          PV-90054A. This will transfer all export hydrogen to the Hydrogen vent pressure control valve, 20-
+          PV-90054B. Hydrogen will be sent to the vent header.
+       2. When 20-PV-90054A is fully close, isolate the export Hydrogen system by closing the 2” manual
+          isolation valve at battery limits.
+                   A4-3208-PRO-018
+                   Rev. 00
+                   OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+       3. Slowly reduce set point of the PSA inlet vent pressure controller, 20-PIC-90084, to 9.5 barg (to be
+          adjusted during testing). PSA inlet vent, 20-PV-90084, will open venting syngas at PSA inlet.
+       4. Place PSA Unit offline. Follow PSA shutdown sequence:
+           a. Close the feed gas inlet valve, 20-XZV-90276 and product gas outlet vent valve, 20-PV-
+              90054B, to isolate the PSA system from the battery limit. Keep the PSA system running and
+              the tail gas pipeline can discharge normally for a while until the system pressure drops to less
+              than 1 barg.
+           b. Push 20-HS-90294 bottom “PSA stop sequence”
+           c. Pressure relief of the system is done through the tail gas vent pipeline (20-PV-90062). Open
+              the valves 20-XZV-90183A/B/C/D manually to discharge the gas contained in the adsorption
+              towers through the tail gas line. The system pressure will decrease gradually. When pressure
+              in the adsorption towers falls below 0.5 barg close valves 20-XZV-90183A/B/C/D and 20-PV-
+              90062.
+           d. In case of long period shutdown, it is necessary to purge with nitrogen the whole system and
+              then keep the system under approximately 0.5 barg of nitrogen:
+                     i. Keep the feed gas inlet valve, 20-XZV-90276, and product gas outlet valve, 20-PV-
+                        90054A closed.
+                    ii. Run the PSA program
+                   iii. Open PSA vent valve 20-PV-90054B and open the nitrogen valve in line LN-9011 and
+                        nitrogen valve at battery limit. Nitrogen is fed though the inlet header pipeline of the
+                        adsorption towers.
+                   iv. Keep nitrogen circulating through the PSA system and venting through 20-PV-
+                       90054B, until the replacement is completed.
+
+
+
+
+          FIGURE 7-1. SCHEME OF NITROGEN MANUAL VALVES POSITION FOR PSA PURGING
+
+      5. Once the PSA normal shutdown process is completed, the PSA is in a positive pressure state (of
+         syngas or nitrogen). Therefore, the PSA can be in a safe shutdown state for a long period of time,
+         and the re-start shall be performed according to the normal start-up steps.
+
+7.2.3.2 Emergency and Temporary Shutdown
+Emergency shutdown shall be performed according to the following steps:
+      1. Press the “PSA Emergency Stop” push bottom, 20-HS-90293. The program will close all
+         sequencing valves.
+      2. Manually close the feed gas inlet valve, 20-XZV-90276 and the product gas outlet valves, 20-PV-
+         90054A and 20-PV-90054B to isolate de PSA system.
+                      A4-3208-PRO-018
+                      Rev. 00
+                      OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+At this point, the program will remember the shutdown state automatically.
+According to the actual situation and the time of the shutdown, if system pressure relief and nitrogen
+replacement are required, refer to the Normal shutdown steps.
+In case of short shutdown (not more than 1 hour) temporary shutdown can be done. The operator shall follow
+the same steps than with the Emergency shutdown but pushing “PSA Temporary stop” bottom, 20-HS-90292.
+*Re-start after and Emergency or Temporary Shutdown
+As the program records the state at the time of the shutdown and the pressure of all the adsorption towers is
+the same as that during the shutdown, the system can be put into operation from the shutdown state, to make
+the system recover the normal operation state in an undisturbed way. It has only a little impact on the product
+purity. Steps are as follows:
+      1.     Confirm that pressure of all the adsorption towers matches the temporary state indicated on the
+             PLC.
+      2.     Check the pressure records of the adsorption tower, to confirm that there is no great change in
+             pressure
+      3.     Push “PSA re-start” bottom, 20-HS-90291, and the system will enter in normal operation
+Be sure that the pressure of all adsorption towers is consistent with the latched shutdown state before recovery
+with this method. Otherwise, the start-up will make gases pass from the High pressure tower to the Low
+pressure tower, which will cause accidents.
+If the pressure of the adsorption tower is not consistent with the displayed state, first gradually release the
+pressure of the adsorption tower (it can be done by opening the outlet valve of the adsorption tower and
+discharge the gas in the adsorption tower through product gas vent pipeline after vent flowrate control by 20-
+PV-90054A/B), or supplement the pressure to the required value with the feed gas, and then restart the system.
+
+7.2.4 Reforming and Desulfurization section shutdown
+The desired main process parameters at this time are as follows, if load is at 32%:
+                 •   Feed to Steam Reformer (20-FIC-90027): 70.2 kg/h
+                 •   Steam to process (20-FIC-90019): 428.4 kg/h
+                 •   Reformer outlet temperature (20-TIC-90041): 800 ºC
+                 •   Backpressure (20-PIC-90084): 9.5 barg
+The steps to shutdown the reformer are, as follow:
+           1. In order to shutdown the reformer, close the 1” manual valve located in the natural gas line to
+              burner (NG-900105) in the fuel skid. Pressure in this line will decrease and PZILL-90038 will trig
+              Z-9000.
+           2. If no immediate restart if planned if it required to shutdown the pilot. For doing that, close the ¾”
+              manual valve located in the natural gas line to the pilot (NG-900202) in the fuel skid. Pressure in
+              this line will decrease and PZILL-90037 will trig Z-9001.
+           3. Once reformer has been stopped and if no immediate restart is planned, the system should be
+              put under conservation. This should be done by blowing nitrogen to dry the system and remove
+              oxygen. The system should be left under 0.5 barg nitrogen pressure, See Section 6. “Nitrogen
+              purging” of “H2 Unit Start-up Narrative” (Doc.: V-1033002100-X-1370-0277) Closely monitor
+              pressure at the inlet of the reformer, to ensure nitrogen flow is not too high.
+               NOTE: Desulfurization section shall be purged as soon as possible, after stopping the Natural
+               gas to the Reformer. Natural gas from this section is sent to the Reformer, so Desulfurizer, D-
+               1371, must be above 320ºC to avoid Sulphur arriving to the Reformer.
+                     A4-3208-PRO-018
+                     Rev. 00
+                     OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+         4. When Reformer outlet temperature, measured in 20-TIC-90041, is below 425ºC or HTS inlet
+            temperature is below 250ºC (to be adjusted during testing) stop quench pumps, G-1372A/B.
+            Place both pumps in manual and stop the one that it is operating.
+             Note: Before stopping the quench pumps, check that reformer outlet is not above 500ºC (syngas
+             quench pot shall not operate without quench water above 500ºC)
+         5. Allow WHB pressure to reduce at this stage. Once pressure is below 5 barg (to be adjusted during
+            testing) close manual isolation valve at export steam battery limit, and open the vent located just
+            downstream of 20-PV-90022.
+         6. If Deaerator pressure decreases below 0.3 barg, feed LP import steam from battery limit, to
+            maintain the normal operation value of the equipment. Close manual valve located in the line of
+            steam from the WHB to the deaerator.
+         7. BFW flow to WHB can be left in service with an increased blowdown until the reformer flue gas
+            temperature is lower than 200ºC. Once the WHB pressure reduce to approximately 2 barg, the
+            WHB local vents can be opened to ensure no vacuum is pulled on the system as it cools down.
+            Close the steam vent located downstream 20-PV-90022. When the system is cold, the blowdown
+            should be closed and is the shutdown is for a prolonged period, WHB should be put under a
+            positive nitrogen pressure for preservation purposes. At this point stop BFW pumps, G-1371A/B.
+            Place both pumps in manual mode and shutdown the one that was operating.
+         8. Shutdown chemical dosing packages.
+
+7.2.4.1 Formation of nickel carbonyl
+If shutdown sequence is completed as it is described in the previous section, there is no risk of formation of
+nickel carbonyl but, in case some steps cannot completed as it is desired, the following considerations should
+be accounted for.
+Nickel carbonyl Ni(CO)4, is an extremely toxic and odorless gas that is stable at low temperatures. Catalyst
+containing metallic nickel, as reformer catalyst, must not be exposed to gases containing CO at temperatures
+below 200ºC. This provides suitable margin to avoid the risk of forming nickel carbonyl.
+It is strongly advised that, during shutdown, vessels containing reduced Ni catalyst, as reformer, are thoroughly
+purged with nitrogen while the catalyst is above 200ºC before cooling further. During start-up the vessels
+should be heated up at a low pressure until the temperature is above 200ºC. Used reforming catalyst do not
+normally contain metallic Ni when cold, but the possibility of nickel carbonyl formation must be considered if a
+normal steaming has not taken place during the shutdown. Pre-reduced reforming catalysts do not contain
+metallic Ni, and the potential to form nickel carbonyl must be considered.
+
+
+
+8 RESTART AFTER SHUTDOWN
+
+In case the reformer has tripped, it is not possible to perform the typical “hot” start-up, without establishing
+nitrogen circulation, because it is necessary to start-up the burner to generate the steam, and without nitrogen
+there will be not flow through the reformer tubes. In this section it is detailed the procedure to restart-up quickly
+after a shutdown, but establishing nitrogen circulation.
+When a Z-9000 is activated, the feed flow to desulfurization section and NG compressor will stop. If a Z-9001
+is activated, pilot is shutdown and it is necessary to perform a normal start-up as described in “H2 Unit start-
+up Narrative” (Doc: V-1033002100-X-1370-0277)
+The restart-up after a shutdown outlined below assumes the following:
+    •   The condition causing the shutdown has been identified and corrected
+    •   No maintenance has been performed on any equipment while the unit was shutdown
+                      A4-3208-PRO-018
+                      Rev. 00
+                      OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+    •   The burner pilot is in service
+    •   The BFW, steam, and condensate systems are in operation
+    •   All excess steam is being exported to battery limits
+First, it is necessary to verify Plant status:
+    •   Verify pilot is lighted
+    •   Verify the natural gas feed controller 20-FIC-90027 is in manual mode and closed
+    •   Verify the feed isolation valve, 20-XZV-90111 is closed
+    •   Verify the process steam flow controller 20-FIC-90019 is in manual mode and close.
+    •   Verify the Process Gas Separator Level, 20-LIC-90075, is in automatic mode.
+    •   Verify that the PSA inlet is isolated from the process system. If possible, close de manual isolation
+        valve.
+    •   Verify the NG fuel flow and pressure controllers, 20-FIC-90028 and 20-PIC-90014A/B, are in manual
+        mode and the valve 20-PV-90014 is closed.
+    •   Verify that the Reformer flue gas temperature, measured by 20-TI-90067, is higher than 500ªC, the
+        Desulfurizer catalyst bed temperature and the HTS catalyst bed temperature as indicated by 20-TI-
+        90045 is greater than 250ºC.
+NOTE: When recovering from a plant trip and performing a quick restart, the Reformer process outlet
+temperature, 20-TIC-90041 should not be used to monitor the Reformer. Instead, focus on the Reformer flue
+gas temperature 20-TIC-90067. The reformer flue gas temperature indication will have a faster response and
+more reliable indication of where the temperature is heading.
+Before starting nitrogen circulation, it is very important that the total content of CH4, CO2 an CO is below 0.1%
+to avoid carbon lay-down on the reforming catalyst. In a normal shutdown, reformer is purged with steam and
+desulfurization section is purged with nitrogen pushing natural gas to the reformer. As there is steam circulating
+through the reformer, there is not risk of carbon lay-down. In an emergency shutdown, reformer is purged with
+steam. Desulfurization section shall be purged with nitrogen venting to the atmosphere.
+Once these verifications have been done, establish nitrogen circulation and the procedure for start-up
+described in “H2 Unit start-up Narrative” (Doc: V-1033002100-X-1370-0277) is followed.
+During reformer restart-up, be very cautious as fuel is added to the reformer burner. It is easy to overshoot the
+desired temperature and potentially damage equipment. It is important to visually monitor the Reformer tubes
+for signs of overheating.
+
+
+
+9 ANALYTICAL MANUAL
+
+In this section, the recommendations for analysis routines to be followed during the plant operation are
+indicated. This list has been developed to both, ensure enough information is available to operate the hydrogen
+plant at optimum conditions and to minimize the analytical workload. It is required that the reduction process
+of the catalysts during plant start-up is appropriately monitored via analysis of composition. Also, during the
+steady operation of the plant, periodic analysis of the main streams is proposed since it will provide with
+information to help identify possible failures as well as anticipate when the catalysts need to be replaced.
+It is essential that the collected samples are representative, meaning that the sampling is performed correctly.
+Many samples are subject to ageing, so the analysis should be performed immediately upon sampling.
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+TABLE 9-1. START-UP, LEARNING PERIOD AND NORMAL OPERATION SAMPLE ROUTINE FOR GASES
+
+    Sample        Frequency       Frequenc     Frequency         Target                  Comments
+                    during         y during      during         species
+                   start-up         Initial      normal
+                                  operation     operation
+ Natural Gas     Once            Weekly,      Monthly, or    H2S, Organic     Max. 10 ppm H2S
+ Feed (1)        before plant    or every     every time     Sulphur,         No Organic S
+                 start-up        time NG      NG supply      Heavy            No    Organic   or    Inorganic
+                                 supply       changes        Metals,          Chlorides
+                                 changes                     Chlorides        No Heavy metals
+                                                                              Plant cannot operate if Natural
+                                                                              Gas Feed contains Organic
+                                                                              Sulphur species, Chlorides or
+                                                                              Heavy Metals
+ Desulfurizer    Once right      Weekly       Monthly        H2S              <0.1 ppm
+ Gas Outlet      after natural
+ (2)             gas flows
+                 through the
+                 reactor
+ Reformer        Hourly          Daily        Monthly        CH4, H2, CO,
+ Process                                                     CO2
+ Gas Outlet /
+ HTS       Gas
+ Inlet (3)
+ HTS       Gas   Hourly          Daily        Monthly        CH4, H2, CO,
+ Outlet (4)                                                  CO2
+  H2     Purge   Hourly          Daily        Weekly         CH4, H2, CO,
+ Gas Stream                                                  CO2      and
+ (5)                                                         contaminants
+ PSA       Gas   Hourly          Daily        Weekly         CH4, H2, CO,
+ Inlet (6)                                                   CO2
+ PSA             Hourly          Daily        Weekly         CH4, H2, CO,
+ Product                                                     CO2      and
+ Hydrogen                                                    contaminants
+ (7)
+ PSA Offgas      Hourly          Daily        Weekly         CH4, H2, CO,     Alternative:    Wobbe      index
+ (8)                                                         CO2              analysis
+ Reformer                        Monthly      Yearly         Emissions
+ Flue      Gas                                               (NOx,    CO,
+ Outlet (9)                                                  CO2)
+
+
+Quality of Boiler Feed Water, Steam and WHB blowdown shall be checked in normal operation as well as
+during start-up. The following table shows the frequency of sampling and the analyses that shall be carried out
+for each sample.
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+TABLE 9-2. SAMPLING ROUTINE FOR BFW, STEAM AND BLOWDOWN
+
+  Sample       Frequency       Frequency        Frequency            Analyses          Comments
+                 during       during Initial      during
+                start-up       operation          normal
+                                                operation
+ Boiler        Hourly          Once per        Weekly         pH
+ Feed                            day                          Dissolved O2,
+ Water (10)                                                   CO2
+                                                              Total Iron
+                                                              Cooper
+                                                              Total Hardness
+                                                              Non-volatile TOC
+                                                              Oily matter
+                                                              Silica
+                                                              Total alkalinity
+                                                              Conductivity
+                                                              Total Solid
+                                                              Total Suspensed
+                                                              Solids
+ WHB           Hourly          Once per        Weekly         Silica
+ Blowdown                        day                          Total Alkalinity
+ (11)                                                         Conductivity*
+                                                              Total Solid
+                                                              Total Suspensed
+                                                              Solids
+ Export        Hourly          Once per        Weekly         Sodium, ppm
+ Steam (12)                      day                          Total dissolved solids
+
+
+*Conductivity is measured continuously with 20-AT-90009.
+Samples are collected in the following points:
+    (1) Natural gas feed: Vent in Deaerator skid upstream 20-PT-90024, line NG-900101-2”-A1B-N
+    (2) Desulfurizer gas outlet: Vent D-1372 outlet; line NG-900104-1 1/2”-B1H-H
+    (3) Reformer Process gas outlet: vent upstream D-1372; line P-900108-4”-C3G-H
+    (4) HTS Gas outlet: vent F-1374 outlet; line P-900603-2”-A3Q-ET
+    (5) H2 Purge gas stream: Vent F-1378 outlet; line P-900718-1 1/2”-A3D-ET
+    (6) PSA Gas inlet: vent upstream block valve 20-XZV-90276; line P-900603-2”-A3Q-ET
+    (7) PSA Product Hydrogen: vent upstream H2 battery limit; line H-900705-1 1/2”-A3D-ET
+    (8) PSA offgas: vent in skids connection line OG-900704-4”-A1H-ET
+    (9) Reformer Flue gas outlet: sample point in stack.
+    (10) Boiler Feed Water: Deaerator drain with a portable analyzer kit
+    (11) Blowdown: 20-AC-90100
+    (12) Export Steam: with a portable analyzer kit
+
+
+Condensate and water under pressure, such as boiler blow down, must be cooled under pressure before being
+sampled in a closed cylinder to avoid that the dissolved gases escape.
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+10 OPERATIONAL ROUTINES AND MAINTENANCE SCHEDULE
+
+It is recommended that all operating personnel become intimately familiar with all details of the plant and
+equipment operation, in order to ensure that the H2 Unit is operated in a safe and efficient manner.
+The goal of this sections is to provide some general guidance about the operational routines and maintenance
+operations that should periodically be carry out.
+NOTE: Any specific requirements contained in the vendor manuals will also need to be undertaken. Pay special
+attention to rotatory equipment manuals.
+
+10.1 Activities to be completed each shift
+    1. Monitor the plant process parameters (pressure, temperature and flow), and react to any alarm or
+       unusual conditions
+    2. Record all process parameters on a log sheet (typically every 4 hours when the plant is operating in
+       steady state condition).
+    3. Conduct a general walk round of the site to determine if there are any leak, unusual noises or abnormal
+       conditions evident and log local instrument readings.
+    4. Check the lube oil system of the compressors (level of lube oil, leaks...)
+
+10.2 Activities to be completed on a daily basis
+    1. Inspect the Reformer tubes and the burner from the peep door on the Reformer base.
+    2. Check BFW and quench water pumps (leaks, noise, vibration...)
+    3. Check Deaerator and WHB dosing chemical packages: level of chemical mixture, proper performance
+       of dosing pumps, no leaks, etc. Complete a water/steam analysis of the Steam generator system and
+       adjust dosing and blowdown as required.
+    4. Drain any accumulated water from the Tail gas drums, F-1372A/B
+    5. Drain any accumulated water from the H2 purge drum, F-1378
+    6. Check level indicator, 20-LG-90051, of blowdown drum, F-1375
+
+10.3 Activities to be completed on a weekly basis
+    1. Calibrate gas analyzers: O2 analyzer in flue gas, 20-AI-90072, and H2 in H2 product line, 20-AI-90172
+       (follow supplier recommendations. See analyzer manuals V-1033002100-X-1370-0187 and V-
+       1033002100-F-1371A-0025)
+    2. Check plant mass balance for consistency
+
+10.4 Activities to be completed on a monthly basis
+    1. Check ID Fan (C-1372A/B) bearings for excessive heat, vibration, etc. and correct any problem found.
+    2. Check the gas analysis at the inlet and outlet of the Shift Converter (D-1372) and of the Reformer (E-
+       1371). This can be used to determine whether the performance of both catalysts is satisfactory or not,
+       whether operating changes need to be made or the catalyst need to be scheduled for replacement.
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+10.5 Activities to be completed on a yearly basis
+The following additional activities are typically scheduled during a maintenance turnaround which is typically
+performed annually. However, statutory and / or client operational requirements may enable some of these
+requirements to be completed on a less frequent basis. In this case the period between maintenance
+turnarounds may be extended:
+    1. Inspect the Waste Heat boiler
+    2. Conduct a thermographic analysis of the Reformer
+    3. Perform a visual inspection or an ultrasonic test of the interior of the vessels, which normally operate
+       with hydrogen.
+    4. Clean the heat exchangers, in particular those that use cooling water
+    5. Re-test the pressure relief valves
+    6. Re-calibrate the instrumentation
+    7. Perform a proof test of the safety instrumented system
+    8. Check valves (PSA switching valves in particular) for leakage and replace seat and seals, as required.
+    9. Perform Reformer flue gas analysis
+
+
+
+11 INSPECTION AND REMOVAL OF PLANT CATALYSTS
+11.1 Non-self-heating catalysts
+The shutdown of the reformer stabilizes the reforming catalyst and therefore it can generally be deemed to be
+non-pyrophoric and non-self-heating. In this case catalyst must be removed from the top of the reformer tubes.
+For small plants, as this one, an industrial vacuum cleaner may be used.
+The vacuum apparatus is normally left at ground level with a fixed pipe connected to a forked manifold, with
+one branch to each tube, in the case of the reformer. A short flexible pipe is used to connect the manifold to
+the extraction tube
+The extracted catalyst is separated in a cyclone fitted into a hopper or drum and is discharged through a chute
+into the receiving container. Compressed air ejectors can be used to provide the vacuum if a suitable air supply
+is available.
+The discharged catalyst can be put into drums or a tipper truck.
+For some applications, filters may be installed, either on the process stream or as part of the vacuum handling
+system. Where vacuum handling system are used, earthing checks will be required and static protection
+measures should be taken. Special care should be taken when changing filters as dust contamination can be
+a source of self-heating.
+
+11.2 Self-heating catalyst
+The HTS catalyst is self-heating in its reduced state, and special care is required for the discharge. The
+Desulfurization catalyst is potentially self-heating as well because of adsorbed hydrocarbons or finely divided
+carbon that can be present. In both cases, it is very important that air is not allowed to enter the vessel during
+the discharging process. Otherwise, the catalyst can be overheated and become agglomerated, making
+discharge much more difficult. Also, there is a real danger of damage to the vessel.
+The catalyst can be discharged under a positive nitrogen blanket in the vessel. Only one discharge port should
+be opened, to prevent air being drawn into the vessel by a “chimney effect”. Some form of hinged cover or
+                     A4-3208-PRO-018
+                     Rev. 00
+                     OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+slide valve should be used on the exit port, to control the outflow of the catalyst and reduce the chance of air
+ingress.
+During the discharge, bed temperatures should be monitored for any signs of overheating. If the temperatures
+start to rise too much, the discharging should be stopped and the ingress air restricted. If necessary, a flow of
+nitrogen should be established until the catalyst has cooled to a safe level. During the discharging process,
+water hoses should be available to quench the discharged catalyst if excessive overheating occurs outside the
+vessel.
+Once a potentially self-heating catalyst has been discharged, it should be kept away from all inflammable
+materials. It must be fully oxidized and stabilized before being moved from site. The best method of oxidation
+is to spread the catalyst over a wide area. It is virtually impossible to fully oxidize a catalyst stored in drums or
+skips. Care must be exercised by anyone involved in this process as the catalyst can become extremely hot
+very quickly.
+It is possible to render some self-heating catalyst safe for normal discharge by an in situ process of re-
+oxidation. This involves setting up a circulating (or once through) system similar to that used for the catalyst
+reduction. The process then involves the controlled addition of air to the circulating nitrogen, to keep the
+temperatures in the bed at safe levels. Higher temperatures than during reduction can be allowed (assuming
+the catalyst is not to be re-used), provided that the temperatures do not reach levels that could cause catalyst
+agglomeration or damage the vessel. Also, it is necessary to ensure good control and measurement of the
+amount of air being admitted.
+When self-heating catalyst are discharged using vacuum methods, sufficient inert gas must be available for
+injection into the bottom of the vessel to compensate for the amount being withdrawn with the catalyst in the
+vacuum equipment. If the inert gas supply does not match the rate of extraction, some air will be drawn down
+into the vessel and the top of the catalyst. This could cause local overheating which could affect the discharge
+apparatus. The catalyst handling technicians should be provided with insulated gloves for handling the
+extraction pipe. The temperatures in the bed must be monitored, and extraction stopped until the inert gas
+blanket is reestablished if there are signs of overheating.
+It can be prevented by an inert gas purge directed through the bottom of the discharged catalyst. A circulating
+system can be used so that a limited inert gas supply does not slow down the rate of catalyst extraction. This
+requires a circulating pump, which sucks the catalyst from the vessel, separates the catalyst from the
+circulating gas, and returns the is important that the inert gas/air mixture is not sucked through the discharged
+catalyst in the extraction hopper. This inert gas to the top of the vessel from the delivery side of the pump. A
+purge of fresh inert gas is maintained up from the bottom of the installed catalyst and is supplemented at the
+top of the bed by the gas returned from the pump delivery.
+
+11.3 Catalyst sampling
+It is recommended to take samples of discharged catalyst in order to carry out chemical and physical analyses.
+This may involve sending the samples to suitable equipped laboratories away from the plant site, as catalyst
+supplier’s laboratory. The following guidelines must be followed when moving and dispatching samples.
+Copies of the appropriate Material Safety Datasheets (MSDS) should be kept with all catalyst samples. As
+necessary, modifies MSDS should be produced to reflect the different properties of the used material.
+Containers should be individually labelled giving clear indications of the catalyst type in each and that the
+catalyst is spent.
+Samples should be stored and moved in sealed, strong plastic bottles, or in metal cans. Glass bottles and
+polythene bags are easily damaged, and this can lead to loss of pellets and dust release.
+Special care is required with catalyst samples that are self-heating. Even if they are stored in sealed containers
+blanketed with inert gas, self-heating catalyst samples must not be sent by air. Any samples to be sent by air
+must be made safe by complete oxidation.
+                     A4-3208-PRO-018
+                     Rev. 00
+                     OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+12 SAFETY
+12.1 General
+The following sections are proved as a general guide only to the safe operation and maintenance of the H2
+unit.
+Whilst these plants are designed to operate efficiently and reliable there is always a possibility of an emergency
+occurring on the plant.
+
+12.2 Summary of Potential Hazards
+Despite the plant has being designed to minimize the exposure of Operating and Maintenance personnel to
+hazard, the following hazard are typically present:
+    1. Fire and/or explosion
+    2. Asphyxiation from exposure to atmospheres that are low in oxygen content
+    3. Electrical shock
+    4. Falls from ladders or platforms
+    5. Chemical Handling
+    6. Equipment noise
+    7. Heat Stress
+This section is pretended to give general recommendations for ensuring safety in each of these areas.
+Fire and Explosion
+Carbon monoxide, methane and hydrogen gas are all continuously present on the plant when in operation and
+each of these gases is flammable when mixed with oxygen.
+The following table indicates the flammable limits of each of these gases with air.
+
+
+TABLE 12-1. LEL AND UEL OF MAIN FLAMABLE COMPONENTS
+
+ Component                     Lower Explosive      Upper Explosive Limit
+                               Limit (LEL), % vol   (UEL), %vol
+ Hydrogen                                       4                         77
+ Carbon Monoxide                             12.5                         74
+ Methane                                        5                         15
+ Ethane                                         3                        12.5
+
+If a fire occurs with any of these gases and the flames are extinguished without stopping the gas flow, the
+gases can re-ignite explosively. To reduce the possibility of fire and /or explosion the following precautions
+should be adopted:
+    1. Do not allow smoking on site at any time
+    2. Do not allow mobile phones to be used on site in any areas where potentially explosive atmospheres
+       may exist.
+    3. Do not allow any hot works on site unless the area where the work is to be performed is tested for the
+       presence of a flammable atmosphere and work is strictly controlled using a hot permit system.
+    4. Provide adequate signage on the site to inform personnel when they are entering an area where
+       potentially explosive atmospheres are likely to occur.
+                      A4-3208-PRO-018
+                      Rev. 00
+                      OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+    5. Ensure all electrical equipment used on site has the adequate ATEX certification. Any portable
+       electrical equipment that is bought onto the site which is not suitable for a potentially explosive
+       atmosphere must only be operated under the hot work permit system.
+    6. Aluminum alloys when impacted on steel structures can produce an incentive spark which is capable
+       of igniting an explosive atmosphere. Therefore, normal maintenance equipment used on site, such as
+       aluminum ladders and scaffolding, are potential ignition sources. Care should be taken if items such
+       as these are used on site.
+    7. Due to the very low ignition of hydrogen, a static discharge could ignite potentially explosive
+       atmosphere. Take measures to prevent static discharges by wearing antistatic clothing, using antistatic
+       tools and providing adequate equipotential bonding on equipment.
+    8. Purge the plant with nitrogen if air ingress into the process system is suspected, before feeding any
+       flammable material.
+Fire Fighting
+If a fire is detected, immediately alert the fire department, evacuate all non-essential personnel from the area
+and shut down the plant (Emergency shutdown)
+If possible, shut off the flow of fuel to the fire, whereas do not put yourself in danger.
+Use water cannons and/or hoses to cool equipment adjacent to the fire but do not extinguish the fire until the
+fuel source is removed, as this can lead to re-ignition of the fuel causing an explosion.
+If the fire is large, only the Fire Department is equipped to fight the fire. If the fire is small, local fire extinguishers
+may be used to control the fire but ensure the correct extinguisher is used to fight the fire. For instance, an
+electrical fire should only be fought with an extinguisher containing carbon dioxide or dry chemical and never
+with water.
+Asphyxiation Hazards
+Asphyxiation can occur when oxygen content in the atmosphere is reduced below normal levels. Safe oxygen
+levels for human occupation are considered to be between 19.5% and 23% (vol). When the concentration of
+oxygen in the atmosphere falls below 16% symptoms of anoxia begin to appear in human. If the concentration
+of oxygen falls below 6% respiration stops. Sudden entry into areas containing a very low concentration of
+oxygen will result in almost immediate loss of consciousness with no warning.
+If it is suspected that oxygen concentration falls below what is considered the safe range, special precautions
+are required, as providing an adequate ventilation in the area or using breathing equipment to enter the area.
+H2 Unit is placed outdoor, but near an opening vessel or duct there is a risk of having an atmosphere with
+reduced oxygen concentration, especially when nitrogen purging operations are in progress.
+As nitrogen, hydrogen and carbon monoxide are colorless and odorless gases, they cannot be detected by
+human senses. It is required the use of atmospheric monitors to ensure a suitable atmosphere for humans, in
+places where there is a risk of oxygen low concentration. Ensure that atmospheric monitors are maintained
+and calibrated in accordance with the manufacturer instructions at all times.
+Entry into vessels implies a very hazard, due to the high possibility of atmosphere inside the vessel will be
+oxygen deficient. Vessel entry should only be considered when absolutely necessary and strictly controlled via
+vessel entry permit system.
+Electrical shock
+Improper use and/or setting of electrical devices or attempting to service equipment without first disconnecting
+the electric power source can lead to electrical shock. The following list provides general precaution that should
+be considered when operating and/or maintaining electrical equipment:
+    1. Only qualified electrical personnel should maintain electrical equipment.
+    2. Maintenance on any electrical equipment should only be carried out under an electrical permit system
+       which has provisions for positive electrical isolations.
+    3. Safety interlocks on electrical equipment should never be bypassed.
+                     A4-3208-PRO-018
+                     Rev. 00
+                     OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+    4. Before starting work on any electrical equipment, become thoroughly familiar with the manufacturer’s
+       instructions and follow them explicitly.
+    5. Before removing any covers or opening any doors which permit access to the primary circuits, it is
+       essential that the circuit is de-energized and locked out.
+    6. All electrical connections should be considered live until proved otherwise.
+    7. Switches that have been opened to de-energized a circuit to permit work to be undertaken, should be
+       padlocked or blocked open and clearly labeled.
+    8. Ensure any arc chutes and barriers are in place before operating circuit breakers, contacts, and
+       switches under load. Arc chutes are essential to confine and extinguish arc. Without the chutes the
+       arcs may do serious damage.
+    9. Do not close a breaker or contact with the compartment door open. Always keep all doors closed and
+       latched when equipment is operating.
+    10. Breaker tripping capacitors retain their charge for some time after disconnecting power. Discharge
+        capacitors before touching any wiring or connections.
+    11. The insulating surfaces of high voltage equipment should never be touched when the equipment is
+        energized. A voltage stress exists across the entire surface from terminals to grounded parts, and
+        serious injury or death can result from coming contact with this material.
+    12. Transformer tap changers are not usually designed to interrupt current. For this reason, the tap
+        changer must not be operated while the transformer is energized, and the transformer must not be
+        energized unless the tap changer handle is locked in an operating position.
+    13. If a motor trips due to an overload, do not increase the overload trip device setting to keep the motor
+        running without investigating and correcting the cause of the overload.
+    14. Never work on energized electrical equipment alone. Always have someone else in the immediate
+        vicinity in case of accident or another emergency.
+    15. Plant safety depend upon proper operation and maintenance of the electrical equipment. Keep this
+        equipment in good working condition by routinely inspecting and maintaining the equipment, is
+        required.
+Falls from Ladders or platforms
+When work from a ladder or platform is required, the following recommendations should be followed:
+    1. Ensure any portable ladder or scaffolding complies with the site standard and is covered under the
+       permit to work system.
+    2. Do not climb ladders or work at elevated height if you feel dizzy or sick.
+    3. Wear appropriate footwear to maximize grip; if possible avoid work on ladders and platforms when
+       wet, but in any event use special case under such conditions to avoid slipping.
+    4. Use a safety harness whenever working at elevated height over 1.6 m (or other maximum height limit
+       set by the site requirement or national occupational health and safety requirements).
+    5. Use both hands when climbing ladders, hoist up tools after you have reached your work position.
+    6. If possible, do not work alone.
+Chemical handling
+The following general advice is provided on chemical handling and suggested first aid procedures given.
+Inhalation of chemical
+Chemicals which vaporize may be inhaled by personnel in the area. This may lead to a local irritation of the
+upper respiratory tract (nose, mouth, and throat), irritation of the lower respiratory tract (bronchi and lungs) or
+may even lead to the chemical being absorbed into the body causing general illness or clouding of
+consciousness.
+                     A4-3208-PRO-018
+                     Rev. 00
+                     OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+Any personnel complaining of illness, acting strangely, or appearing ill in the area of the chemical should be
+taken immediately to obtain medical assistance.
+Suggested first actions for personnel who has inhaled chemical vapors, are:
+    1. Shout for assistance
+    2. Protect yourself. Use suitable respiratory protection
+    3. Move victim to non-contaminated area
+    4. Remove, tear off, or cut off contaminated clothing
+    5. If the victim stops breathing, immediately begin artificial respiration and continue until medical
+       assistance arrives.
+    6. If victim is vomiting, place victim in the recovery position to prevent the victim choking on the vomit.
+Chemicals in the eyes
+Many chemicals are capable of injuring the eyes. Any vapor, solid, or liquid chemical contamination of the eyes
+should be treated rapidly. Clean the ayes with copious amount of water (only shall be used water).
+Never use any neutralizing agent or solution in eyes.
+Suggested first actions for personnel which chemical in their eyes, are:
+    1. Use finger to spread eyelid widely and wash eyes with water continuously for at least 15 minutes.
+    2. Move or roll eyes in all directions up, down, right, left and roll in a circle so that the irrigating water can
+       wash out all crevices and corners of the eyes.
+    3. Seek medical assistance
+Chemical on the skin
+Many chemicals are capable of injuring the skin; some injure immediately, and some have a delayed action.
+Some chemicals may also penetrate the skin in amounts sufficient to cause systemic illness. Any chemical on
+the skin should be removed as possible.
+The severity of chemical injury to the skin is usually determined by the concentration and length of contact. In
+most cases, the more concentrated the chemical and the longer the exposure, the more severe the skin injury.
+The irritant action of any chemical is greatly increased when the chemical is held in contact with the skin, for
+instance from clothing impregnated with the chemical. Do not overlook contaminated shoes.
+Suggested first aid procedures for personnel with chemicals on their skin are as follows:
+    1. Small chemical exposures to the skin should be promptly flooded with water followed by thorough,
+       gentle scrubbing with soap and water.
+    2. Contaminated clothing should be removed, and the underlying skin washed with running water
+       followed by soap and water.
+    3. If large skin or clothing contact occurs, the person should hurry to the nearest safety shower and
+       remove clothing while standing in the shower. The skin should be thoroughly washed with water in the
+       shower followed by gentle scrubbing with soap and water.
+    4. Seek medical assistance
+Ingested Chemicals
+It is unlikely that personnel would swallow any chemical, but in an accident a forceful stream or spray may
+strike a person’s face resulting in nose or mouth contamination which may subsequently be swallowed.
+No suggested first aid is given for this scenario as the actions depend very much on the chemicals ingested.
+Any garments contaminated with the chemicals should be removed and medical assistance sought
+immediately.
+Equipment noise
+                     A4-3208-PRO-018
+                     Rev. 00
+                     OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+Al the equipment of the plant is designed for a maximum noise level of 85 dBA measured 1 meter from the
+device. If there is any area of high noise, it should be identified during plant operation and suitable precautions
+taken in these areas.
+Heat stress
+Some equipment and pipes of the H2 Unit operate at high temperature and therefore there may be areas on
+the plant where personnel are exposed to high heat concentration. One of such areas is on top of the Reformer
+and personnel working here for any period of time should be monitored for heat stress.
+Other areas (if any) that may be subject to high heat concentrations should be identified during plant operation
+and suitable precautions taken to prevent personnel succumbing to heat stress in these are. As the plant is
+located outside high ambient temperature should also be considered as a potential cause of heat stress.
+If it suspected that person is suffering from heat stress remove them to a cool environment and seek medical
+assistance.
+
+
+
+12.3 Hazardous area classification
+The H2 unit, including the PSA is classified as a Class 1 Division 2 Group C hazardous area.
+
+
+
+12.4 General Properties of Gases and Catalyst used on site
+In this section some background information on gases and catalyst materials found on site is provided.
+
+12.4.1 Catalyst
+Catalyst handling technicians should be aware of the hazards associated with the handling and operation of
+catalyst. The hazard associated with the catalyst, depend on the composition of the catalyst, and it should
+always be consulted the Material Safety Data Sheet (MSDS) provided by the catalyst supplier. The potential
+short and long terms health effects are described in those data sheets. Refer to “Catalyst: Safety Datasheets”
+(Doc: V-1033002100-X-1370-0054)
+When it becomes necessary to enter any vessel in the plant, certain precautions must be taken in order to
+prevent damage to the catalyst and to avoid hazardous conditions. Vessel entries should consider
+requirements for:
+    •   Work permit, vessel entry permit and risk assessment
+    •   Gas monitoring
+    •   Powered ventilation
+    •   Temperature inside vessel
+    •   Safe lighting
+    •   Three-way communication system: inside vessel, vessel manway and ground
+    •   Appropriate breathing apparatus
+    •   Safety harness, life line and recue/hoisting equipment
+    •   Appropriate entry means – fixed ladder, rope ladder, hoist, etc.
+    •   Fully trained standby/safety person
+    •   Rescue plan
+    •   Appropriate respirators/breathing apparatus
+                     A4-3208-PRO-018
+                     Rev. 00
+                     OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+    •   Other PPE
+
+
+Some of the catalyst used are in the reduced state during plant operation. Exposure to air when the catalyst is
+hot can cause damage to the catalyst by rapid oxidation. HTS catalyst is self-heating in a reduced state, and
+exposure to large amount of air may cause them to ignite, thereby causing hazardous conditions that may
+damage catalyst and equipment.
+Handling of fresh catalysts
+See the MSDS of the catalyst
+Catalyst dust contains compounds that may irritate skin, eyes or respiratory system. Therefore, catalyst should
+be handled in such a manner as to minimize dust formation.
+For any work inside the reactor, personnel should wear a self-contained breathing apparatus or fresh air masks
+and follow all aspects of the plant owners confined space entry procedure. The type of respiratory protection
+to be worn depends on the dust levels generated, and the exposure limits for the materials involved.
+Experience suggests that personnel involved in charging and discharging operations inside a vessel, should
+wear approved full face air supplied breathing apparatus (e.g.:EN 14594 or MSHA/NIOSH approved) if concern
+with asphyxiation then should use inert entry protocols. Suitable approved half mask respirators (e.g. EN 140)
+with high efficiency filters (e.g. EN 143) should be worn by personnel involved in other activities such as the
+screening of catalysts, filling socks and cleaning up spillages.
+All personnel entering the roped-off area during catalyst handling activities, should also wear approved half
+mask respirators. Similar considerations indicate that personnel involved with the maintenance of equipment
+which has contained catalyst should wear suitable dust respirators.
+To prevent the ingestion of catalyst dust, no eating, drinking or smoking should be allowed in the catalyst
+handling area. Personnel working with catalyst should practice good personal hygiene and wash their hands
+and faces prior to eating, drinking or smoking, and washing hands before using toilet facilities.
+Do not wash catalyst spill or catalyst dust into the local drain or sewer system. Collect catalyst spills or dust by
+vacuuming and placing the material in a sealed labeled container. Disposal of spilled catalyst and catalyst dust
+must be made in accordance with the applicable federal, state, and local regulations.
+Handling of Spent catalysts
+Desulfurization catalyst. Spent ZnO is non-pyrophoric. However, deposited carbon on the surface of the ZnO
+catalyst can ignite in contact with air if the ZnO is discharged hot.
+Reformer catalyst. If air comes in contact with the reformer catalyst at temperatures above 200ºC, oxidation
+of the Ni occurs. During oxidation, the quantity of heat that will be released may possibly result in fusion of the
+catalyst. To avoid this condition, the catalyst must be reoxidized and cooled down before it is contacted with
+air.
+HTS catalyst. It is a self-heating catalyst in its reduced state. For this reason, special care is required for this
+discharge, as in contact with air the catalyst can be overheated and become agglomerated. During the
+discharge bed temperature should be monitored for any signs of overheating. If the temperatures start to rise
+too much, the discharging should be stopped and the ingress air restricted. If necessary, a flow of nitrogen
+should be established until the catalyst has cooled to a safe level. During the discharged process, water hoses
+should be available to quench the discharged catalyst if excessive overheating occurs outside the vessel.
+
+12.4.2 PSA Adsorbents
+PSA adsorbents are: activated carbon, zeolite 5A, activated alumina and silica gel. The general characteristics
+of PSA adsorbents are given in the Material Safety Data Sheets (MSDS). Refer to “PSA: Adsorbent Safety
+Datasheets” (Doc: V-1033002100-F-1371A0-0002)
+
+12.4.3 Hydrogen
+Hydrogen is colorless, odorless, and possesses no properties that might warn of its presence. It is much lighter
+than air and will migrate upward if released in air. Hydrogen is a flammable gas, which forms explosive mixtures
+                    A4-3208-PRO-018
+                    Rev. 00
+                    OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+with air in concentrations between 4 and 75% vol. Explosive air-hydrogen mixtures will be ignited by low energy
+sources such as invisible sparks and static electric discharges. Hydrogen will also ignite in contact with hot
+surfaces at or above 538ºC.
+Hydrogen flames are invisible during daylight hours. Ignition of a small hydrogen leak usually will make a loud
+pop. Larger leaks or ignitions may form a fireball with the rapid expansion of hot gases producing a pressure
+wave similar to a low-grade explosion. A confined, or partly confined mixture that has been ignited can
+detonate, producing a violent explosion.
+To avoid flammable or explosive mixtures, of the component, air or hydrogen, must be positively eliminated
+from such equipment or area. This is accomplished by purging the air or hydrogen from the system with
+nitrogen gas.
+In case of fire, determine its extent and origin as quickly as possible, then take steps to shut off the supply of
+hydrogen or other fuels. Do not put out the flame unless the flow of fuel has been stopped first, because of the
+danger or re-ignition. Large quantities of water should be sprayed on adjacent surfaces to cool the equipment
+and prevent involvement in the fire. Combination fog and solid-stream nozzles are preferred to permit widest
+adaptability in fire control. Small hydrogen fires have been successfully extinguished using dry chemical
+extinguishers or with carbon dioxide, nitrogen and steam. Re-ignition may occur if a metal surface adjacent to
+the flame is not cooled with water or other means.
+
+12.4.4 Carbon monoxide
+Carbon monoxide is colorless, odorless, and possesses no properties that might warm of its presence. It is
+neutrally buoyant in air and can form an explosive mixture with air. CO has an affinity for hemoglobin at least
+200 times greater than the oxygen. For this reason, it is a strong asphyxiant. The recommended maximum
+concentration to personnel exposure is 50 ppm by volume in air. No person should work in are that contains
+more than 75 ppm of CO without adequate breathing protection.
+CO is a poison when inhaled and inhalation is the only way it can enter the body. At high CO concentrations,
+a person may become unconscious in seconds and without warning. Symptoms of CO poisoning are
+headache, nausea, dizziness, impairment of vision and hearing, mental confusion, collapse, and
+unconsciousness. Sometimes muscular weakness develops so rapidly that escape by physical means
+becomes impossible.
+Preventing CO poisoning is best accomplished by providing good ventilation where contamination may be a
+problem. If good ventilation is not possible in the work area, then CO poisoning can be prevented by use of
+suitable respiratory protective equipment.
+
+12.4.5 Natural gas
+Natural gas (main component is typically methane) is colorless and odorless in its raw state, however, it is
+usually odorized to enable the gas to be detected by smell. It is lighter than air and will migrate upwards if
+released in air. Natural gas can form an explosive mixture with air. A natural gas atmosphere will cause
+asphyxia.
+
+12.4.6 Nitrogen
+Nitrogen is colorless, odorless and possesses no properties that might warm of its presence. It is neutrally
+buoyant in air and is nontoxic. Nitrogen does not form an explosive mixture with air. A nitrogen atmosphere
+will cause asphyxia.
+                  A4-3208-PRO-018
+                  Rev. 00
+                  OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+13 ANNEX 1. IOM MANUAL REFERENCES
+
+
+TABLE 13-1. LIST OF EQUIOMENTS, VALVES AND INSTRUMENTS IOM MANUALS
+
+                       TITLE                                    CLIENT COLDE
+     BURNERS: INSTALLATION, OPERATION AND
+                                                           V-1033002100-X-1370-0031
+            MAINTENANCE MANUAL
+
+    WHB: INSTALLATION AND OPERATION MANUAL                 V-1033002100-E-1372-0022
+
+              PSA: OPERATION MANUAL                        V-1033002100-F-1371A-0016
+
+    FANS: MOTOR INSTALLATION, OPERATION AND
+                                                           V-1033002100-C-1372A-0015
+             MAINTENANCE MANUAL
+  ANALYZERS: INST, OPERATION AND MAINTENANCE
+                                                           V-1033002100-X-1370-0187
+                     MANUAL
+  UV FLAME SCANNERS: INSTALLATION, OPERATION
+                                                           V-1033002100-X-1370-0091
+           AND MAINTENANCE MANUAL
+      TRANSMITTERS: VORTEX FLOWMETERS
+   INSTALLATION, OPERATION AND MAINTENANCE                 V-1033002100-X-1370-0042
+                    MANUAL
+   MANOMETERS: INSTALLATION, OPERATION AND
+                                                           V-1033002100-X-1370-0062
+           MAINTENANCE MANUAL
+      THERMAL INSTRUMENTS: INSTALLATION,
+                                                           V-1033002100-X-1370-0157
+      OPERATION, AND MAINTENANCE MANUAL
+   LEVEL GAUGES: INSTALLATION, OPERATION AND
+                                                           V-1033002100-X-1370-0063
+             MAINTENANCE MANUAL
+ CONTROL VALVES: INSTALLATION, OPERATION AND
+                                                           V-1033002100-X-1370-0073
+            MAINTENANCE MANUAL
+  PANELS AND JUNCTION BOXES: INST, OPERATION
+                                                           V-1033002100-X-1370-0252
+           AND MAINTENANCE MANUAL
+  FLOW ELEMENTS: INSTALLATION, OPERATION, AND
+                                                           V-1033002100-X-1370-0221
+            MAINTENANCE MANUAL
+  ON-OFF VALVES: INSTALLATION, OPERATION AND
+                                                           V-1033002100-X-1370-0050
+             MAINTENANCE MANUAL
+
+         BFW PUMPS: INSTRUCTION MANUAL                     V-1033002100-G-1371A-0003
+
+  QUENCH PUMPS: INSTALLATION, OPERATION AND
+                                                           V-1033002100-G-1372A-0002
+            MAINTENANCE MANUAL
+   COMPRESSOR: INSTALLATION, OPERATION AND
+                                                           V-1033002100-C-1371A-0024
+           MAINTENANCE MANUAL
+     CATALYST: INSTALLATION, OPERATION AND
+                                                           V-1033002100-X-1370-0058
+             MAINTENANCE MANUAL
+        FANS: INSTALLATION, OPERATION AND
+                                                           V-1033002100-C-1372A-0020
+               MAINTENANCE MANUAL
+    BACK PRESSURE REGULATOR: INSTALLATION,
+                                                           V-1033002100-X-1370-0075
+      OPERATION AND MAINTENANCE MANUAL
+               A4-3208-PRO-018
+               Rev. 00
+               OPERATION AND MAINTENANCE MANUAL FOR H2 UNIT
+
+
+
+ SAFETY VALVES: INSTALLATION, OPERATION AND
+                                               V-1033002100-X-1370-0078
+            MAINTENANCE MANUAL
+CHANGE-OVER VALVES: INSTALLATION, OPERATION
+                                               V-1033002100-X-1370-0109
+         AND MAINTENANCE MANUAL
+QUENCH LANCES: INSTALLATION, OPERATION AND
+                                               V-1033002100-X-1370-0119
+          MAINTENANCE MANUAL
+ TRANSMITTERS: INSTALLATION, OPERATION AND
+                                               V-1033002100-X-1370-0125
+           MAINTENANCE MANUAL
+      GWR: INSTALLATION, OPERATION AND
+                                               V-1033002100-X-1370-0140
+            MAINTENANCE MANUAL
+DESUPERHEATERS: INSTALLATION , OPERATING AND
+                                               V-1033002100-X-1370-0149
+           MAINTENANCE MANUAL
+ CHEMICAL INJECTION PACKAGES: INSTALLATION,
+                                               V-1033002100-X-1371-0010
+    OPERATION AND MAINTENANCE MANUAL
+ DEAEREATOR DOME: INSTALLATION, OPERATION,
+                                               V-1033002100-X-1370-0163
+         AND MAINTENANCE MANUAL
+  CONTROL CABINETS (DCS+ESD):INSTALLATION,
+                                               V-1033002100-X-1370-0195
+    OPERATION AND MAINTENANCE MANUAL
+MANUAL VALVES: INSTALLATION, OPERATION, AND
+                                               V-1033002100-X-1370-0213
+           MAINTENANCE MANUAL
+    TEMPERATURE GAUGES: INSTALLATION,
+                                               V-1033002100-X-1370-0232
+    OPERATION, AND MAINTENANCE MANUAL
+   PIPING SUPPORTS: ERECTION MANUAL FOR
+                                               V-1033002100-X-1370-0235
+             VARIABLE SPRINGS
+ PIPING SUPPORTS: ERECTION MANUAL FOR RIGID
+                                               V-1033002100-X-1370-0236
+                   HANGER
+
+   INSTRUMENT CABLE: INSTALLATION MANUAL       V-1033002100-X-1370-0248
+
+    PSA: H2 ANALYZER INSTALLATION MANUAL       V-1033002100-F-1371A-0025
+

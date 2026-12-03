@@ -1,0 +1,34 @@
+kpi_id,birim,ref,ref_ad,L,H,LL,HH,ref_tol,egim_yon,egim_sari,egim_kirmizi,kaynak,gosterim
+K01,%,43,saha kayıtları ortalaması,30,105,,,,0,,,Kontrol narratifi §3.1 (kapasite bandı),
+K02,mol/mol,5.1,H&MB normal vaka,2.7,,2.5,,,0,,,Alarm Rev02 FFZI-90232B; değer FY-90232A (OPC),S/C oranı FY-90232A
+K03,°C,850,SP (Not 7),800,875,,900,5,0,,,Alarm Rev02 TZI-90042,Reformer çıkışı TZI-90042 (2oo3)
+K04,°C,50,O&M normal vaka (900−850),,,,,,1,2,4,O&M Tablo 3-5/3-6,
+K05,Mcal/kg,12.0,Burner DS normal vaka,,,,,,1,2,4,Burner API DS Rev B,
+K06,%,64,Burner DS normal vaka,,,,,,0,,,Burner API DS Rev B,
+K07,%vol kuru,6.2,,1.7,,,,,0,,,Alarm Rev02 AI-90072,Radyant çıkış O2 AI-90072
+K08,mmH2O,-11,O&M normal vaka,-35,-8.5,,,,0,,,Alarm Rev02 PIC-90071,Radyant çekiş PT-90071
+K09,kW/(Gcal/h),16,,,,,,,1,2,4,—,
+K10,°C,550,SP TIC-90034,,570,,,5,0,,,Alarm Rev02 TIC-90034,Reformer giriş sıcaklığı TIC-90034
+K11,°C,149,E-1375 DS tasarım (999→850),,,,,,-1,2,4,E-1375 DS Rev B,
+K12,bar,1.0,O&M tasarım ΔP (normalize),,,,,,1,2,4,O&M Tablo 3-4,
+K13,°C,360,SP TIC-90029,340,380,,,,0,,,Alarm Rev02 TI-90031,Desülfürizer sıcaklığı TI-90031
+K15,°C,44.9,H&MB normal vaka,,,,,,-1,3,6,H&MB Rev C,
+K16,°C,170,H&MB normal vaka (hesaplanan),30,,,,,0,,,O&M §3.1.3,
+K22,%,75.0,H&MB normal vaka,,,,,,-1,1,2,H&MB Rev C,
+K23,%,99.93,,99.8,,,,,0,,,Alarm Rev02 AI-90178,H2 saflığı AT-90178 (online)
+K25,kg/h,41.83,H&MB normal vaka,16,82,,,,0,,,Alarm Rev02 FIC-90180,H2 ürün debisi FT-90180
+K26,%,0,,,,,,,0,,,Narratif §3.4.3 (vent açıklığı),Offgas vent açıklığı PIC-90062B
+K27,%,0,,-5,5,,,,0,,,Spesifikasyon önerisi (Q6),
+K28,bar,0.1,,,,,,,1,5,10,PSA manuel §2.4,
+K31,kg/kg,2.58,H&MB normal vaka,,,,,,0,,,H&MB Rev C,
+K32,kg/kg,4.41,H&MB tasarım vaka,,,,,,1,2,4,H&MB Rev C,
+K33,kg/kg,4.21,O&M normal vaka (176/41.8),,,,,,0,,,O&M Tablo 3-2,
+K35,%,1.6,H&MB normal vaka,,,,,,0,,,H&MB Rev C,
+K36,µS/cm,100,SP AIC-90009,,250,,,,0,,,Alarm Rev02 AIC-90009,WHB blöf iletkenliği AIC-90009
+K37,°C,41,O&M normal vaka (241−Tsat),,85,,,,1,3,6,Alarm Rev02 TI-90069 H 285 − Tsat,
+K38,°C,248,O&M normal vaka,220,290,,,,0,,,Alarm Rev02 TI-90049,
+K39,%,65,SP LIC-90002,33,67,,,,0,,,Alarm Rev02 LIC-90002,Deaeratör seviyesi LIC-90002
+K41,%,60,,30,,,,,0,,,Alarm Rev02 LI-90340,O2 tutucu tank seviyesi LI-90340
+K42,mm/s,2.1,,,4.6,,5.1,,1,5,10,Alarm Rev02 VZA-90324 (Not 1),C-1371 kompresör titreşimi (maks.)
+K43,kWh/kg,0.32,,,,,,,1,2,4,—,
+K44,°C,360,SP (<%60 yük),330,430,200,430,5,0,,,Alarm Rev02 TZI-90036 Not 5,Quench pot çıkışı TZI-90036

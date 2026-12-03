@@ -1,0 +1,2593 @@
+                                               New PTA Complex Project
+
+
+          CONTRACTOR PROJECT No.                   10330              UNIT
+
+
+PURCHASE ORDER No.            1033002100                              EQUIPMENT: COMMON
+
+
+REVIEW RESPONSE BY CONTRACTOR:
+
+CONTRACTOR review and comments do not indicate either responsibility or liability for accuracy and completeness of this document or
+alter any contractual terms and conditions:
+
+
+
+
+         REJECTED                                  REVIEWED WITH MINOR COMMENTS                        REVIEW WITHOUT COMMENTS
+
+
+
+         FOR INFORMATION                           REVIEWED WITH MAJOR COMMENTS
+
+
+         VOID                                      REVIEWED AS BUILT
+
+
+                                                                                             DATE: 19-may-2022
+
+
+VENDOR IDENTIFICATION:          TECNICAS REUNIDAS, S.A.
+
+
+DOCUMENT TITLE: PSA: OPERATION MANUAL - F-1371A/B/C/D
+
+
+VENDOR DOCUMENT No: V-3320802010-0033                                        REV:     D    VDDR CODE: MAN-0001
+
+
+TR DOCUMENT No.:        V-1033002100-F-1371A-0016                            REV: C
+
+
+
+
+                                              This document is property of Técnicas Reunidas.
+
+                               Its reproduction without previous permission in writing is strictly forbidden.
+                                                                        项目编号
+                                                                                                   TC2115
+                                                                        Project No.
+                                                                        文件编号
+                                                                                           TC2115-10-0002~01
+                                                                        Doc. No.
+
+
+
+
+                                              PSA UNIT
+                                             变压吸附装置
+
+
+
+                       INSTALLATION INSTRUCTION
+                                安装说明
+
+
+
+
+ Rev.          Date              DESCRIPTION                     PREP.                CHKD.                 APPR.
+This document, including the information contained herein, is intellectual property of Chengdu TCWY New Energy
+Technology Co., Ltd. and is not allowed to be duplicated or present to the third party unless with TCWY’s permission.
+1. General 工程概况
+
+Project 工程名称: PSA UNIT for New PTA Complex Project
+Location 建设地点: Adana, Turkey
+
+
+2. Installation Instructions 安装说明
+
+1)   The PSA UNIT will be delivered as 2 skids to the installation field. For the
+     detailed requirements of installation for each skid, refer to the design documents
+     of civil work and structure. 装置分为两个组装撬块运至安装现场，每个撬块
+     在现场的安装要求，见土建、结构设计。
+
+2) The pipe connection between the 2 skids shall be assembled according to the
+     PIPE LAYOUT drawing (NOTE: The pipe between the skids shall be aligned by
+     adjusting the elevation and horizontal position between the skids, and it is
+     forbidden to use external force to force alignment).   两个撬块之间的管道连接
+     按照管道布置图进行组装（特别说明：撬块之间的管道应通过调整撬块之间
+     的标高及水平位置使之对齐，禁止使用外力强制对齐）。
+
+3) The boundary point of the instrument is the junction box, and the connection of
+     the cables must be carried out according to the requirements of instrument and
+     control design.   仪器仪表的分界点为接线箱，线缆的连接按照自控设计要求
+     进行。
+操作手册                                                     成都同创伟业新能源科技有限公司
+Operation Manual                            Chengdu TCWY New Energy Technology Co., Ltd.
+
+
+
+
+                        SASA Polyester Sanayi A.Ş.
+New PTA Complex Project – H2 PRODUCTION UNIT
+
+
+
+                          PSA-H2 UNIT
+
+                        操作手册
+                     Operation Manual
+                              （工程号：TC2115）
+                              (Project No.: TC2115)
+
+
+
+
+                   编制：
+                   Prepared by:
+                   校核：
+                   Checked by:
+                   审核：
+                   Reviewed by:
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+
+
+                                   序言
+                               Introduction
+      本 技 术 操 作 手 册 是 为 土 耳 其 SASA Polyester Sanayi A.S. 的 New PTA
+Complex 项目的 H2 PRODUCTION UNIT 配套的 PSA -H2 UNIT 编制的。该手册
+为操作人员提供正确的操作方法、步骤和安全生产规则。
+      This Technical Operation Manual is prepared for the PSA UNIT of H2
+PRODUCTION UNIT for New PTA Complex Project of SASA Polyester Sanayi A.S. in
+TURKEY. The Manual provides operators with proper operation methods, procedures
+and work safety rules.
+      本装置运行前，操作人员及有关维护保全人员应先熟悉本装置相关图纸及技术
+文件，全面熟悉和掌握装置性能，必须全面熟悉和掌握本技术操作手册。如果有不
+适当或错误的操作，将会导致本装置运行不平稳，产品气不合格，甚至吸附剂损坏
+或造成安全事故！切忌违章操作！
+      Prior to operation of the Plant, operators and relevant maintenance personnel
+shall be familiar with relevant drawings and technical documents of the Plant and fully
+acquainted with the Plant’s performance and the Technical Operation Manual.
+Improper or incorrect operation will cause unstable operation of the Plant,
+unacceptable product gas and even damage to adsorbents or safety accident.
+Operation against rules is not allowed!
+      本技术操作手册不可能对装置的所有操作及安全防护措施作全面描述。如有疑
+问，成都同创伟业新能源科技有限公司技术服务人员将在操作人员培训期间和今后
+的生产中给予解答。同时，在任何情况下，装置操作人员均应遵守相关行业和工厂
+的其它有关安全、劳动保护、事故预防及生产管理的规定。
+      It is impossible for the Technical Operation Manual to comprehensively describe
+all operation and safety protection measures of the Plant. If there is any question, the
+technical service personnel of Chengdu TCWY New Energy Technology Co., Ltd.
+would give answers in the operation training and future work. Under any
+circumstances, the Plant operators shall comply with other industrial and plant
+regulations related to safety, labor protection, accident prevention and work
+management.
+      成都同创伟业新能源科技有限公司有保留试车和生产阶段所测数据对本技术操
+
+                                          - 2 -
+操作手册                                                        成都同创伟业新能源科技有限公司
+Operation Manual                               Chengdu TCWY New Energy Technology Co., Ltd.
+作手册进行修改、补充、完善的权利。
+      Chengdu TCWY New Energy Technology Co., Ltd. reserves the right to modify,
+supplement and perfect the Technical Operation Manual based on measured data at
+the stage of test run and work.
+      本技术操作手册中所含盖的内容及技术数据属成都同创伟业新能源科技有限公
+司机密，未经成都同创伟业新能源科技有限公司许可，厂方不得对外扩散，有义务
+保证本技术操作手册仅向内部操作人员及维护人员提供。
+      The contents and technical data contained in the Technical Operation Manual
+are confidentiality of Chengdu TCWY New Energy Technology Co., Ltd. The
+manufacturer shall not send them out without permission of Chengdu TCWY New
+Energy Technology Co., Ltd. and has obligation to guarantee that the Technical
+Operation Manual is only available to internal operators and maintenance personnel.
+
+
+
+
+                                       - 3 -
+操作手册                                                                                        成都同创伟业新能源科技有限公司
+Operation Manual                                                               Chengdu TCWY New Energy Technology Co., Ltd.
+
+                                                                 目 录
+                                                             Contents
+第一章         装置概况 ............................................................................................................................... - 2 -
+CHAPTER I             PLANT OVERVIEW ................................................................................................. - 2 -
+  第一节 前 言 ................................................................................................................................. - 2 -
+  SECTION I INTRODUCTION ............................................................................................................... - 2 -
+  第二节 装置概貌 ........................................................................................................................... - 2 -
+  SECTION II    PLANT OVERVIEW ....................................................................................................... - 2 -
+    2.1    装置规模 ........................................................................................................................... - 2 -
+    2.1    Plant Scale ....................................................................................................................... - 2 -
+    2.2    装置组成 ........................................................................................................................... - 3 -
+    2.2    Plant Composition ............................................................................................................ - 3 -
+    2.3    工艺流程 ........................................................................................................................... - 3 -
+    2.3    Process Flow .................................................................................................................... - 3 -
+    2.4    非标设备一览表 ................................................................................................................ - 3 -
+    2.4    Schedule of Non-standard Equipment ............................................................................. - 3 -
+  第三节 设计基础 ............................................................................................................................... - 3 -
+  SECTION III DESIGN BASIS ................................................................................................................. - 3 -
+    3.1    原料气规格........................................................................................................................ - 3 -
+    3.1    Feed gas specification ...................................................................................................... - 3 -
+    3.2    产品规格 ........................................................................................................................... - 4 -
+    3.2    Product Specifications ...................................................................................................... - 4 -
+第二章         工艺过程说明 ........................................................................................................................ - 6 -
+CHAPTER II            DESCRIPTION OF PROCESS FLOW ..................................................................... - 6 -
+  第一节 吸附工艺原理 .................................................................................................................... - 6 -
+  SECTION I PRINCIPLE OF ADSORPTION PROCESS ............................................................................. - 6 -
+    1.1    基本原理 ........................................................................................................................... - 6 -
+    1.1    Basic Principle .................................................................................................................. - 6 -
+    1.2    吸附剂及吸附力 ................................................................................................................ - 7 -
+    1.2    Adsorbent and Adsorption Force ...................................................................................... - 7 -
+    1.2.1    本装置所用吸附剂的特性如下： ................................................................................... - 8 -
+    1.2.1    Properties of the adsorbent used for the Plant are as follows: ..................................... - 8 -
+    1.2.2    吸附剂的处理 ................................................................................................................ - 9 -
+    1.2.2    Adsorbent Treatment .................................................................................................... - 9 -
+    1.2.3    吸附力 ......................................................................................................................... - 10 -
+    1.2.3    Adsorption Capacity ................................................................................................... - 10 -
+    1.3 吸附平衡 ............................................................................................................................... - 13 -
+    1.3 Adsorption Equilibrium ......................................................................................................... - 13 -
+    1.4    工业吸附分离流程及其相关参数 ..................................................................................... - 15 -
+    1.4    Industrial Adsorption Separation Process and Relevant Parameters ............................ - 15 -
+    1.4.1    工业吸附分离流程的确定 ............................................................................................ - 15 -
+    1.4.1    Determination of industrial adsorption separation process ........................................ - 15 -
+    1.4.2    工艺条件与装置处理能力的关系 ................................................................................. - 17 -
+    1.4.2    Relationship between Process Conditions and Plant Treatment Capacity ................ - 17 -
+    1.4.3    氢气回收率 .................................................................................................................. - 18 -
+    1.4.3    Hydrogen Recovery Ratio .......................................................................................... - 18 -
+    1.4.4    变压吸附提氢流程的主要步序 ..................................................................................... - 19 -
+    1.4.4    Main Steps of PSA-H2 ................................................................................................ - 19 -
+  第二节 工艺流程说明 .................................................................................................................. - 20 -
+  SECTION II    DESCRIPTION OF PROCESS FLOW .............................................................................. - 20 -
+    2.1    流程简述 ......................................................................................................................... - 20 -
+    2.1    Flow Introduction ............................................................................................................ - 20 -
+                                                                      - 2 -
+操作手册                                                                                        成都同创伟业新能源科技有限公司
+Operation Manual                                                               Chengdu TCWY New Energy Technology Co., Ltd.
+     2.2 工艺步序说明 ....................................................................................................................... - 24 -
+     2.2 Description of Process Steps............................................................................................... - 24 -
+     2.3   控制功能说明 .................................................................................................................. - 28 -
+     2.3   Description of Control Function ...................................................................................... - 28 -
+     2.3.1    程控阀开关控制功能 ................................................................................................... - 29 -
+     2.3.1    Sequencing Valve Open/Close Control ...................................................................... - 29 -
+     2.3.2    模拟量检测与调节功能 ................................................................................................ - 30 -
+     2.3.2    Analog Quantity Detection and Regulation ................................................................ - 30 -
+     2.4   工艺参数的设定 .............................................................................................................. - 32 -
+     2.4   Process Parameter Setting ............................................................................................ - 32 -
+     2.4.1    吸附时间参数的设定 ................................................................................................... - 32 -
+     2.4.1    Adsorption time parameter setting ............................................................................. - 32 -
+     2.4.2    压力参数的设定........................................................................................................... - 35 -
+     2.4.2    Pressure Parameter Setting ....................................................................................... - 35 -
+第三章         装置的操作 ......................................................................................................................... - 37 -
+CHAPTER III           PLANT OPERATION .............................................................................................. - 37 -
+  第一节 装置的开车...................................................................................................................... - 37 -
+  SECTION I PLANT STARTUP............................................................................................................ - 37 -
+    1.1    首次开车准备 .................................................................................................................. - 37 -
+    1.1    Preparations for Initial Startup ........................................................................................ - 37 -
+    1.2    首次开车 ......................................................................................................................... - 37 -
+    1.2    Initial startup ................................................................................................................... - 37 -
+    1.3    正常开车步骤 .................................................................................................................. - 39 -
+    1.3    Steps of Normal Startup ................................................................................................. - 39 -
+    1.4    开车阶段的调整 .............................................................................................................. - 39 -
+    1.4    Adjustment During Startup ............................................................................................. - 39 -
+  第二节 装置的运行...................................................................................................................... - 40 -
+  SECTION II     PLANT OPERATION .................................................................................................... - 40 -
+    2.1    产品纯度的调整 .............................................................................................................. - 40 -
+    2.1    Adjustment of Product Purity .......................................................................................... - 40 -
+    2.2    装置参数的调节 .............................................................................................................. - 41 -
+    2.2    Regulation of Plant Parameters ..................................................................................... - 41 -
+    2.2.1     调整吸附时间 .............................................................................................................. - 41 -
+    2.2.1     Adjustment of adsorption time .................................................................................... - 41 -
+    2.2.2     产品气升压控制........................................................................................................... - 41 -
+    2.2.2     Product Gas Final Repressurization Control .............................................................. - 41 -
+    2.3    操作注意事项 .................................................................................................................. - 42 -
+    2.4    Operation Precautions .................................................................................................... - 42 -
+  第三节 装置的停车...................................................................................................................... - 43 -
+  SECTION III    PLANT SHUTDOWN .................................................................................................... - 43 -
+    3.1    正常停车 ......................................................................................................................... - 43 -
+    3.1    Normal Shutdown ........................................................................................................... - 43 -
+    3.2    紧急停车 ......................................................................................................................... - 45 -
+    3.2    Emergency Shutdown .................................................................................................... - 45 -
+    3.3    临时停车 ......................................................................................................................... - 45 -
+    3.3    Temporary Shutdown ..................................................................................................... - 45 -
+第四章         维修与故障处理 .................................................................................................................. - 47 -
+CHAPTER IV            MAINTENANCE AND TROUBLESHOOTING ....................................................... - 47 -
+  第一节 故障查找指南 ..................................................................................................................... - 47 -
+  SECTION I GUIDELINES FOR TROUBLESHOOTING ............................................................................... - 47 -
+    1.1    概述 ................................................................................................................................ - 47 -
+    1.1    General ........................................................................................................................... - 47 -
+    1.2    查找指南 ......................................................................................................................... - 47 -
+    1.2    Guidelines for Troubleshooting ....................................................................................... - 47 -
+  第二节 故障处理 ......................................................................................................................... - 49 -
+                                                                      - 3 -
+操作手册                                                                                       成都同创伟业新能源科技有限公司
+Operation Manual                                                              Chengdu TCWY New Energy Technology Co., Ltd.
+  SECTION II        TROUBLESHOOTING .................................................................................................. - 49 -
+第五章       安全规程 ............................................................................................................................. - 50 -
+CHAPTER IV          SAFETY REGULATIONS ....................................................................................... - 50 -
+    1.1      概要 ................................................................................................................................ - 50 -
+    1.1      Summary ........................................................................................................................ - 50 -
+    1.2      超压保护 ......................................................................................................................... - 51 -
+    1.2      Overpressure protection ................................................................................................. - 51 -
+    1.3      安全阀 ............................................................................................................................. - 52 -
+    1.3      Safety valve .................................................................................................................... - 52 -
+    1.4      火灾防护 ......................................................................................................................... - 53 -
+    1.4      Fire Protection ................................................................................................................ - 53 -
+    1.5      进入容器前的安全准备工作 ............................................................................................ - 58 -
+    1.5      Safety Preparations Before Entering the Vessel ............................................................ - 58 -
+    1.6      其它安全措施 .................................................................................................................. - 58 -
+    1.6      Other Safety Measures .................................................................................................. - 58 -
+
+
+
+
+                                                                     - 4 -
+操作手册                                                         成都同创伟业新能源科技有限公司
+Operation Manual                                Chengdu TCWY New Energy Technology Co., Ltd.
+
+                               第一章 装置概况
+
+                       Chapter I Plant Overview
+                                  第一节 前 言
+                            Section I Introduction
+     本装置是采用变压吸附工艺分离原料气中的杂质得到 99.8%氢气的成套装置。
+     This PSA-H2 PLANT is a complete set to obtain 99.8% hydrogen through
+separating impurities in feed gas by the pressure swing adsorption process.
+     本装置采用成都同创伟业新能源科技有限公司自主研发，具有自主知识产权的变
+压吸附提氢工艺技术。装置采用优良的吸附剂，并配置可靠的程控阀门、稳定的控制
+系统等硬件，采用成熟的变压吸附工艺，吸附塔采用单塔进料、多次均压，使吸附剂
+利用率得以提高，能耗得以降低，有效气体的收率也明显提高。这种变压吸附提氢工
+艺，其流程合理，操作方便，有效气体损失小，能耗低，操作费用少，投资和成本更
+具竞争力。
+     The pressure swing adsorption hydrogen extraction technology with proprietary
+intellectual property rights independently researched and developed by Chengdu
+TCWY New Energy Technology Co., Ltd. is adopted for the Plant. The Plant is
+provided with good adsorbent, reliable and stable hardware such as sequencing
+valve and control system and mature pressure swing adsorption process. The
+adsorption tower is characterized by single tower feeding and repeated pressure
+equalization to improve adsorbent utilization ratio, reduce energy consumption and
+significantly improve yield of effective gases. The pressure swing adsorption
+hydrogen extraction process is of reasonable flow, easy operation, low effective gas
+loss, low energy consumption, low operation cost and more competitive investment
+and cost.
+
+                              第二节          装置概貌
+                          Section II Plant Overview
+2.1 装置规模
+2.1 Plant Scale
+     装置公称处理原料气能力：                                                        1386.2Nm3/h
+     Nominal feed gas treatment capacity of the Plant:                   1386.2Nm3/h
+                                        - 2 -
+操作手册                                                              成都同创伟业新能源科技有限公司
+Operation Manual                                     Chengdu TCWY New Energy Technology Co., Ltd.
+     原料气进装置压力:                                                                 9.5barg
+     Pressure at the inlet for the Plant of feed gas:                          9.5barg
+
+     原料气进装置温度:                                                                 40℃
+
+     Temperature at the inlet for the Plant of feed gas:                       40℃
+
+     装置设计操作弹性：                                                                 25～100%
+     Design operating flexibility of the Plant:                                25～100%
+
+2.2 装置组成
+2.2 Plant Composition
+     本装置包括 4 台吸附塔、2 台解吸气缓冲罐。
+     The Plant is comprised of 4 adsorption towers and 2 tail gas buffer tank.
+
+2.3 工艺流程
+2.3 Process Flow
+见工艺流程图
+See the process flow diagram
+
+2.4 非标设备一览表
+2.4 Schedule of Non-standard Equipment
+                                                                   填料种类        操 作介 质
+序号         名称             位号                  操作条件                                          数量(台)
+                                                                   Adsorbent   Operation
+SN       Description    ITEM No.          Operation condition                               Qty. (set)
+                                                                     Type       medium
+                                    操作温度：40℃
+                                                                     TC-101
+                                    Operating Temperature: 40℃                 H2 CO2 等
+           吸附塔                                                       TC-201
+ 1                     20-F-1371A~D 操作压力：                                       H2 CO2          4
+      Adsorption Tower                                               TC-901
+                                    Operating Pressure:                        and others
+                                                                     TC-401
+                                    0.3~9.5 barg
+                                    操作温度：40℃
+        解吸气缓冲罐                      Operating Temperature: 40℃                 H2 CO2 等
+ 6     Tail Gas Buffer 20-F-1371A/B 操作压力：                             N/A       H2 CO2          2
+             Tank                   Operating Pressure:                        and others
+                                    0.3 barg
+
+
+
+
+                                   第三节 设计基础
+                              Section III Design Basis
+3.1 原料气规格
+3.1 Feed gas specification
+     本装置设计的原料气详细规格如下：
+
+                                             - 3 -
+操作手册                                                             成都同创伟业新能源科技有限公司
+Operation Manual                                    Chengdu TCWY New Energy Technology Co., Ltd.
+
+     The design feed gas specification of the Plant is as follows:
+     公称流量:               1386.2Nm3/h
+     Nominal Flow: 1386.2Nm3/h
+     压     力:            9.5 barg
+     Pressure:           9.5 barg
+     温     度: 40℃
+     Temperature        : 40℃
+     原料气的基本组成如下：
+     Basic composition of Feed Gas is as follows:
+
+
+
+
+3.2 产品规格
+3.2 Product Specifications
+     3.2.1         氢气产品指标
+     3.2.1         Product Hydrogen Specifications
+
+                                            - 4 -
+操作手册                                                          成都同创伟业新能源科技有限公司
+Operation Manual                                 Chengdu TCWY New Energy Technology Co., Ltd.
+                              项目                       产品氢气
+                              Item                 Product Hydrogen
+                   流量
+                                                     833.3 (Case 2)
+                   Flowrate          Nm3/h
+                   温度
+                                                            ≤40
+                   Temperature         °C
+                   出口压力
+                                                            8.8
+                   Outlet Pressure    barg
+                   组成
+                   Composition       mol%
+                   H2                                     ≥99.8%
+
+
+
+
+                                         - 5 -
+操作手册                                                            成都同创伟业新能源科技有限公司
+Operation Manual                                   Chengdu TCWY New Energy Technology Co., Ltd.
+
+
+                             第二章 工艺过程说明
+
+                   Chapter II Description of Process Flow
+                              第一节 吸附工艺原理
+                   Section I Principle of Adsorption Process
+1.1 基本原理
+
+1.1 Basic Principle
+     吸附是指：当两种相态不同的物质接触时，其中密度较低物质的分子在密度较高
+的物质表面被富集的现象和过程。
+     Adsorption refers to: the phenomenon and flow that molecules of the substance
+with lower density are enriched on the surface of the substance with higher density
+when two substances with different phase states contact with each other.
+     具有吸附作用的物质（一般为密度相对较大的多孔固体）被称为吸附剂，被吸附
+的物质（一般为密度相对较小的气体或液体）称为吸附质。
+     The substance with adsorptive effect (generally is porous solid with higher
+density) is called adsorbent and the adsorbed substance (generally is gas or liquid
+with lower density) is called adsorbate.
+     吸附按其性质的不同可分为四大类，即：化学吸着、活性吸附、毛细管凝缩、物
+理吸附。
+     Adsorption can be classified as four categories according to its properties,
+including chemical adsorption, activated adsorption, capillary condensation and
+physical adsorption.
+     化学吸附是指吸附剂与吸附质间发生有化学反应，并在吸附剂表面生成化合物的
+吸附过程。其吸附过程一般进行的很慢，且解吸过程非常困难。
+     The chemical adsorption refers to the adsorption process that chemical reaction
+occurs between the adsorbent and the adsorbate and the compound is generated on
+the surface of the adsorbent. Generally the adsorption process is slow and the
+desorption process is very difficult.
+     活性吸附是指吸附剂与吸附质间生成有表面络合物的吸附过程。其解吸过程一般
+也较困难。
+                                           - 6 -
+操作手册                                                          成都同创伟业新能源科技有限公司
+Operation Manual                                 Chengdu TCWY New Energy Technology Co., Ltd.
+
+     The activated adsorption refers to the adsorption process that surface
+complexes generate between the adsorbent and the adsorbate. Generally its
+desorption process is difficult.
+     毛细管凝缩是指固体吸附剂在吸附蒸气时，在吸附剂孔隙内发生的凝结现象。一
+般需加热才能完全再生。
+     The capillary condensation refers to the coagulation phenomena occurring in
+pores of the adsorbent when the steam is adsorbed by the solid adsorbent. Generally
+heating is required for complete regeneration.
+     物理吸附是指依靠吸附剂与吸附质分子间的分子力（即范德华力）进行的吸附。
+其特点是：吸附过程中没有化学反应，吸附过程进行的极快，参与吸附的各相物质间
+的平衡在瞬间即可完成，并且这种吸附是完全可逆的。变压吸附脱碳和变压吸附提氢
+装置中的吸附主要为物理吸附。
+     The physical adsorption refers to the adsorption completed by molecular force
+(that is Van der Waals’ force) between molecules of the adsorbent and the adsorbate.
+Its characteristics include: no chemical reaction during adsorption; extremely fast
+adsorption process; the equilibrium between substances with various phase states in
+adsorption can be achieved instantly and such adsorption is reversible. Adsorption in
+the pressure swing adsorption decarbonization plant and the pressure swing
+adsorption hydrogen extraction plant is mainly physical adsorption.
+
+1.2 吸附剂及吸附力
+1.2 Adsorbent and Adsorption Force
+
+     变压吸附脱碳装置所用的吸附剂都是具有较大比表面积的固体颗粒，主要有：活
+性氧化铝类、硅胶类；变压吸附提氢所用的吸附剂主要有：活性氧化铝类、活性炭类、
+硅胶类和分子筛类。不同的吸附剂由于有不同的孔隙大小分布、不同的比表面积和不
+同的表面性质，因而对混合气体中的各组分具有不同的吸附能力和吸附容量。
+     The adsorbent used for the pressure swing adsorption decarbonization plant has
+solid particles with large specific surface area, mainly including: activated aluminum
+oxide and silicone; the adsorbents used for the pressure swing adsorption hydrogen
+extraction plant mainly include: activated aluminum oxide, activated carbon, silicone
+and molecular sieve. Due to different pore size distribution, specific surface area and
+surface properties, different adsorbents have different adsorption capacities for
+
+                                         - 7 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+
+components in the mixed gas.
+
+1.2.1     本装置所用吸附剂的特性如下：
+
+1.2.1     Properties of the adsorbent used for the Plant are as follows:
+
+1). TC-101 吸附剂
+1). TC-101 Adsorbent
+     TC-101 吸附剂对 H2O 有很高的吸附能力，同时再生非常容易，并且该吸附剂还
+具有很高的强度和稳定性，因而适合于装填在吸附塔的底部脱除水分和保护上层吸附
+剂。
+     The TC-101 adsorbent has high adsorption capacity for H2O and is easy to
+regenerate. The adsorbent is of high strength and stability, thus it can be filled at the
+bottom of the adsorption tower to remove water and protect the adsorbent in upper
+layer.
+2). TC-201 吸附剂
+2). TC-201 Adsorbent
+     本装置变压吸附提氢所用活性炭是以煤为原料，经特别的化学和热处理得到的孔
+隙特别发达的专用活性炭。属于耐水型无极性吸附剂，对原料气中几乎所有的有机化
+合物都有良好的亲和力。本装置所用活性炭规格为 Φ1.5~2 条状，装填于吸附塔中部主
+要用于脱除各种烃类组分。
+     Coal is the raw material of the activated carbon used for pressure swing
+adsorption hydrogen extraction of the Plant. The special activated carbon with
+developed pores is obtained through special chemical and thermal treatment. It is
+water-resistant non-polarized adsorbent having good affinity to almost all organic
+compounds in the feed gas. The specification of the activated carbon used for the
+Plant is Φ1.5~2 columnar shape and the activated carbon is filled in middle of the
+adsorption tower to remove various hydrocarbon components.
+3). TC-901 吸附剂
+3). TC-901 Adsorbent
+     本装置采用细孔硅胶，无毒，无腐蚀性，主要装填在吸附塔中上部，吸附 CO2 和
+水等组分，规格为 Φ1~3 白色球状.
+     Non-toxic, non-corrosive fine pored silica gel with sizeΦ1~3 is loaded in the
+middle-upper part of the adsorption tower to adsorb CO2, H2O, etc.
+
+                                          - 8 -
+操作手册                                                          成都同创伟业新能源科技有限公司
+Operation Manual                                 Chengdu TCWY New Energy Technology Co., Ltd.
+
+4). TC-401 吸附剂
+4). TC-401 Adsorbent
+       本装置变压吸附提氢所用的分子筛为一种具有立方体骨架结构的硅铝酸盐，型号
+为 5A，规格为 Φ1.6~2.5 球状，无毒，无腐蚀性。5A 分子筛不仅有着发达的比表面积，
+而且有着非常均匀的空隙分布，其有效孔径为 0.5nm。5A 分子筛是一种吸附量较高且
+吸附选择性极佳的优良吸附剂，装填于吸附塔的上部，用于脱除甲烷、乙烷以及一氧
+化碳等。
+       The molecular sieve used for pressure swing adsorption hydrogen extraction of
+the Plant is a kind of aluminosilicate with cubic frame structure, model of 5A and
+specification of Φ1.6~2.5 ball shape, which is non-toxic and non-corrosive. The 5A
+molecular sieve has not only developed specific surface area, but also very even void
+distribution, with effective pore diameter of 0.5nm. The 5A molecular sieve is a good
+adsorbent with good adsorption capacity and adsorptive selectivity. It is filled in the
+upper part of the adsorption tower to remove methane, ethane, carbon monoxide,
+etc.
+
+
+
+1.2.2      吸附剂的处理
+
+1.2.2      Adsorbent Treatment
+
+几乎所有的吸附剂都是吸水的，因而在吸附剂的保管和运输过程中应特别注意防潮和
+包装的完整性。
+Almost all adsorbents are water-absorbed, thus special attention shall be paid to
+moisture resistance and integrity of the package during storage and transportation of
+the adsorbent.
+       对于废弃的吸附剂，一般采用深埋或回收处理。但应注意：在卸取吸附剂时，必
+须先用氮气进行置换以确保塔内无有毒或爆炸性气体。在正常使用情况下，变压吸附
+装置吸附塔内装填的吸附剂一般是和装置同寿命的。
+       The waste adsorbent is usually buried deep or recycled. However, it shall be
+noted that before the adsorbent is unloaded, the nitrogen must be used for
+replacement to ensure that there is no toxic or explosive gas in the tower. Under
+normal service conditions, the adsorbent filled in the adsorption tower of the pressure
+swing adsorption plant has same service life as the Plant.
+
+                                         - 9 -
+操作手册                                                               成都同创伟业新能源科技有限公司
+Operation Manual                                      Chengdu TCWY New Energy Technology Co., Ltd.
+
+1.2.3     吸附力
+
+1.2.3     Adsorption Capacity
+
+     在物理吸附中，各种吸附剂对气体分子之所以有吸附能力是由于处于气、固相分
+界面上的气体分子的特殊形态。一般来说，只处于气相中的气体分子所受的来自各方
+向的分子吸引力是相同的，气体分子处于自由运动状态；而当气体分子运动到气、固
+相分界面时(即撞击到吸附剂表面时)，气体分子将同时受到固相、和气相中分子的引力，
+其中来自固相分子的引力更大，当气体分子的分子动能不足以克服这种分子引力时，
+气体分子就会被吸附在固体吸附剂的表面。被吸附在固体吸附剂表面的气体分子又被
+称为吸附相，其分子密度远大于气相，一般可接近于液态的密度。
+     In the physical adsorption, the adsorption capacity of various adsorbents to gas
+molecules results from the special form of the gas molecules on the interface
+between gas phase and solid phase. In general, the gas molecules in the gas phase
+are subject to same molecular attraction from each direction and the gas molecules
+are in a state of free movement; when the gas molecules move to the interface
+between gas phase and solid phase (i.e., when the gas molecules impact surface of
+the adsorbents), the gas molecules are subject to attraction of the molecules in solid
+and gas phases and the attraction of the molecules in the solid phase is higher.
+When the molecular energy of the gas molecules is not enough to overcome such
+molecular attraction, the gas molecules will be adsorbed on the surfaces of the
+adsorbents. The gas molecule adsorbed on the surface of the solid adsorbent is also
+called as adsorbed phase. Its molecular density is largely higher than gas phase,
+which is close to liquid density.
+     固体吸附剂表面分子对吸附相中气体分子的吸引力可由以下的公式来描述：
+     The attraction of the molecule on the surface of the solid adsorbent to the gas
+molecule in the adsorbed phase can be described by the following formula:
+     分子引力 F=C1/rm-C2/rn (m>n)
+     Molecular attraction F=C1/rm-C2/rn (m>n)
+     其中： C1 表示引力常数，与分子的大小、结构有关
+     Where: C1 refers to gravitation constant related to size and structure of
+molecules
+                   C2 表示电磁力常数，主要与分子的极性和瞬时偶极矩有关
+                   C2 refers to electromagnetic force constant, which is mainly related to
+                                             - 10 -
+操作手册                                                                成都同创伟业新能源科技有限公司
+Operation Manual                                       Chengdu TCWY New Energy Technology Co., Ltd.
+
+polarity and instantaneous dipole moment of molecules
+                   r 表示分子间距离
+                   r refers to intermolecular distance
+     因而对于不同的气体组分，由于其分子的大小、结构、极性等性质各不相同，吸
+附剂对其吸附的能力和吸附容量也就各不相同。变压吸附装置所利用的就是吸附剂的
+这一特性。由于吸附剂对混合气体中的氢等组分吸附能力很弱，而对 CO2、CO、N2、
+CH4 组分吸附能力较强，因而通过装有不同吸附剂的混合吸附床层，就可将杂质吸附
+下来，得到提纯的氢气。
+     Thus for different gas components, due to different sizes, structures, polarities
+and other properties of molecules, the adsorption capacity of adsorbents varies. This
+characteristic of the adsorbent is utilized by the pressure swing adsorption plant. As
+the adsorption capacity of the adsorbent to components such as hydrogen in the
+mixed gas is poor, but the capacity to components such as CO 2, CO, N2 and CH4 is
+good, the mixed adsorption bed filled with various adsorbents can adsorb impurities
+and obtain purified hydrogen.
+
+
+
+
+                                              - 11 -
+操作手册                                                         成都同创伟业新能源科技有限公司
+Operation Manual                                Chengdu TCWY New Energy Technology Co., Ltd.
+
+
+下图为不同组分在分子筛上的吸附强弱顺序示意图
+The Schematic Diagram of Adsorption Strength Sequence for Different Components
+on the Molecular Sieve is as follows:
+
+组分                            吸附能力
+Component                     Adsorption Capacity
+氦气                                       ☆                               弱
+Helium                                   ☆                               Weak
+净化气                                      ☆
+Purified gas                             ☆
+氧气                                    ☆☆
+Oxygen                                ☆☆
+氩气                                    ☆☆
+Argon                                 ☆☆
+氮气                                   ☆☆☆
+Nitrogen                             ☆☆☆
+一氧化碳                                 ☆☆☆
+Carbon monoxide                      ☆☆☆
+甲烷                                  ☆ ☆ ☆☆
+Methane                             ☆ ☆ ☆☆
+二氧化碳                                ☆ ☆☆ ☆ ☆ ☆
+Carbon dioxide                      ☆ ☆☆ ☆ ☆ ☆
+乙烷                                  ☆ ☆☆ ☆ ☆ ☆
+Ethane                              ☆ ☆☆ ☆ ☆ ☆
+乙烯                              ☆☆ ☆ ☆ ☆☆ ☆
+Ethylene                        ☆☆ ☆ ☆ ☆☆ ☆
+丙烷                              ☆☆ ☆ ☆ ☆☆ ☆
+Propane                         ☆☆ ☆ ☆ ☆☆ ☆
+异丁烷                             ☆ ☆ ☆ ☆☆ ☆ ☆ ☆
+Iso-butane                      ☆☆ ☆ ☆ ☆☆ ☆ ☆
+丙烯                              ☆ ☆ ☆ ☆☆ ☆ ☆ ☆
+Propylene                       ☆☆ ☆ ☆ ☆ ☆ ☆ ☆
+戊烷                              ☆☆ ☆ ☆ ☆☆ ☆ ☆
+Pentane                         ☆☆ ☆ ☆ ☆☆ ☆ ☆
+丁烯                             ☆ ☆ ☆☆ ☆ ☆ ☆ ☆ ☆
+Butene                         ☆ ☆ ☆☆ ☆ ☆ ☆ ☆ ☆
+硫化氢                           ☆ ☆☆ ☆ ☆ ☆ ☆ ☆☆ ☆
+Hydrogen sulfide              ☆ ☆☆ ☆ ☆ ☆ ☆ ☆☆ ☆
+硫醇                            ☆ ☆☆ ☆ ☆ ☆ ☆ ☆☆ ☆
+Mercaptan                     ☆ ☆☆ ☆ ☆ ☆ ☆ ☆☆ ☆
+戊烯                         ☆☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆☆
+Amylene                    ☆☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆☆
+苯                         ☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆☆ ☆ ☆
+Benzene                   ☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆☆ ☆ ☆
+甲苯                        ☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆☆ ☆ ☆
+Methylbenzene             ☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆☆ ☆ ☆
+乙基苯                      ☆ ☆☆ ☆ ☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆☆
+Ethylbenzene             ☆ ☆☆ ☆ ☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆☆
+苯乙烯                  ☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆ ☆☆ ☆
+Styrene              ☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆ ☆☆ ☆
+水                   ☆ ☆☆ ☆ ☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆☆ ☆ ☆☆ ☆ ☆ ☆ ☆ ☆              强
+Water               ☆ ☆☆ ☆ ☆ ☆ ☆ ☆☆ ☆ ☆ ☆ ☆☆ ☆ ☆☆ ☆ ☆ ☆ ☆ ☆              Strong
+
+
+
+
+                                       - 12 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+
+
+1.3 吸附平衡
+1.3 Adsorption Equilibrium
+     吸附平衡是指在一定的温度和压力下，吸附剂与吸附质充分接触，最后吸附质在
+两相中的分布达到平衡的过程。
+     The adsorption equilibrium refers to a process that the adsorbent and the
+adsorbate fully contact with each other at certain temperature and pressure and
+finally distribution of the adsorbate in two phases achieves equilibrium.
+     在实际的吸附过程中，吸附质分子会不断地碰撞吸附剂表面并被吸附剂表面的分
+子引力束缚在吸附相中；同时吸附相中的吸附质分子又会不断地从吸附剂分子或其它
+吸附质分子得到能量，从而克服分子引力离开吸附相；当一定时间内进入吸附相的分
+子数和离开吸附相的分子数相等时，吸附过程就达到了平衡。对于物理吸附而言，动
+态吸附平衡很快就能完成，并且在一定的温度和压力下，对于相同的吸附剂和吸附质，
+平衡吸附量是一个定值。
+     In the actual adsorption process, the adsorbate molecule will continuously
+impact the surface of the adsorbent and be bounded in the adsorbed phase by the
+molecular attraction on the surface of the adsorbent; also, the adsorbate molecule in
+the adsorbed phase will continuously obtain energy from the adsorbent molecule or
+other adsorbate molecules to overcome the attraction and leave the adsorbed phase;
+when the quantity of molecules entering the adsorbed phase is equal to that of
+molecules leaving the adsorbed phase within a certain period, the equilibrium of the
+adsorption process is achieved. For physical adsorption, the dynamic adsorption
+equilibrium can be achieved quickly. For same adsorbent and adsorbate, the
+equilibrium adsorption capacity is a constant value at certain temperature and
+pressure.
+     由于压力越高单位时间内撞击到吸附剂表面的气体分子数越多，因而压力越高平
+衡吸附容量也就越大；由于温度越高气体分子的动能越大，能被吸附剂表面分子引力
+束缚的分子就越少，因而温度越高平衡吸附容量也就越小。
+     As the higher pressure indicates that there will be more gas molecules impacting
+the surface of the adsorbent, the higher pressure will result in larger adsorption
+capacity; as the higher temperature indicates that the energy of the gas molecule is
+greater and less molecules will be bounded by the molecular attraction on the
+adsorbent surface, the higher temperature will lead to smaller adsorption capacity.
+
+                                         - 13 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+     我们用不同温度下的吸附等温线来描述这一关系，如下图：
+     The adsorption isotherm at different temperatures is used to describe this
+relationship, as shown in the figure below.
+
+
+
+              吸附容量 Adsorption capacity
+                                                            A
+               V4
+                                                                  常温
+                                                                  Room
+               V3                                                 temperature
+                                                        D
+                                                                  高温
+                    B                                             High
+              V2
+                                                                  temperature
+
+
+              V1           C
+
+
+
+                    P1 解吸压力点                        P2 吸附压力点        杂质分压
+                    P1 desorption                   P2 adsorption Impurity partial
+                    pressure point                  pressure point   pressure
+
+
+     从上图的 B→A 和 C→D 可以看出：在温度一定时，随着压力的升高吸附容量逐渐
+增大；从上图的 B→C 和 A→D 可以看出：在压力一定时，随着温度的升高吸附容量逐
+渐减小。
+     It can be seen from B→A and C→D in above figure that at a certain temperature,
+the adsorption capacity will increase with increasing pressure; it can be seen from
+B→C and A→D in above figure that at a certain pressure, the adsorption capacity will
+decrease with increasing temperature.
+     本脱碳装置的工作原理利用的是上图中吸附剂在 A-B 段的特性来实现气体的吸附
+与解吸的。吸附剂在常温高压(即 A 点)下大量吸附原料气中 CO2 组分，然后降低压力
+(到 B 点)使 CO2 得以解吸。
+     The operating principle of the decarbonization plant is to achieve gas adsorption
+and desorption by using the characteristic of the adsorbent at A-B section in above
+figure. The adsorbent adsorbs a lot of CO2 component in the feed gas at a normal
+temperature and high pressure (point A) and desorbs CO2 by reducing pressure (to
+point B).
+
+
+                                         - 14 -
+操作手册                                                             成都同创伟业新能源科技有限公司
+Operation Manual                                    Chengdu TCWY New Energy Technology Co., Ltd.
+
+1.4 工业吸附分离流程及其相关参数
+1.4 Industrial Adsorption Separation Process and Relevant Parameters
+1.4.1     工业吸附分离流程的确定
+
+1.4.1     Determination of industrial adsorption separation process
+     在实际工业应用中，吸附分离一般分为变压吸附和变温吸附两大类。从吸附剂的
+吸附等温线可以看出，吸附剂在高压下对杂质的吸附容量大，低压下吸附容量小。同
+时从吸附剂的吸附等压线我们也可以看到，在同一压力下吸附剂在低温下吸附容量大，
+高温下吸附容量小。利用吸附剂的前一性质进行的吸附分离称为变压吸附(PSA)，利用
+吸附剂的后一性质进行的吸附分离就称为变温吸附(TSA)。
+     In actual industrial application, adsorption separation can be classified as
+pressure swing adsorption and temperature swing adsorption. It can be seen from
+the adsorption isotherm of the adsorbent that the adsorption capacity of the
+adsorbent to impurities is large under high pressure and is small under low pressure.
+It can be seen from the adsorption isobaric line of the adsorbent that under a same
+pressure, the adsorption capacity of the adsorbent is large at a low pressure and is
+small at a high temperature. The adsorption separation made by the former property
+of the adsorbent is called as pressure swing adsorption (PSA) and the adsorption
+separation made by the latter property of the adsorbent is called as temperature
+swing adsorption (TSA).
+  在实际工业应用中一般依据气源的组成、压力及产品要求的不同来选择 TSA、PSA
+或 TSA+PSA 工艺。
+  In actual industrial application, TSA, PSA or TSA+PSA processes will be selected
+according to composition of gas source, pressure and product requirements.
+     变温吸附工艺由于需要升温，因而循环周期长、投资较大，但再生彻底，通常用
+于微量杂质或难解吸杂质的净化；变压吸附工艺的循环周期短，吸附剂利用率高，吸
+附剂用量相对较少，不需要外加换热设备，被广泛用于大气量多组分气体的分离与纯
+化。
+     The temperature swing adsorption process requires temperature rise, thus it is of
+long cycle period, large investment and thorough regeneration and usually used for
+purification of trace impurities or impurities that is difficult to desorb; with short cycle
+period, high utilization ratio of the adsorbent and less dosage of the adsorbent, the
+pressure swing adsorption does not need any heat-exchange equipment and is
+                                           - 15 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+widely used separation and purification of large-capacity multicomponent gases.
+  本装置的流程为变压吸附流程
+  The flow of the Plant is that of the pressure swing adsorption.
+      在工业变压吸附工艺中，吸附剂通常都是在常温和较高压力下，将混合气体中的
+易吸附组分吸附，不易吸附的组分从床层的一端流出，然后降低吸附剂床层的压力，
+使被吸附的组分脱附出来，从床层的另一端排出，从而实现了气体的分离与净化，同
+时也使吸附剂得到了再生。
+      In the industrial pressure swing adsorption process, the adsorbent usually
+adsorbs components that are easy to adsorb in the mixed gas at a normal
+temperature and a higher pressure; the components that are not easy to adsorb flow
+out from one end of the bed; then the pressure of the adsorbent bed is reduced to
+desorb components adsorbed, which will flow out from the other end of the bed, so
+as to achieve separation and purification of gases as well as regeneration of the
+adsorbent.
+  但在通常的变压吸附工艺中，吸附床层压力即使降至常压，被吸附的杂质也不能完
+全解吸，这时可采用两种方法使吸附剂完全再生：一种是用产品气对床层进行―冲洗‖以
+降低被吸附杂质的分压,将较难解吸的杂质置换出来，其优点是常压下即可完成，但缺
+点是会多损失部分产品气；另一种是利用抽真空的办法进行再生，使较难解吸的杂质
+在负压下强行解吸下来，这就是通常所说的真空变压吸附。真空变压吸附工艺的优点
+是再生效果好，产品收率高，但缺点是需要增加真空泵,装置能耗相对较高。在实际应
+用过程中，究竟采用以上何种工艺，主要视原料气的组成条件、流量、产品纯度及收
+率要求以及工厂的资金和场地等情况而决定。
+  However, in the common pressure swing adsorption process, even the pressure of
+the adsorption bed is reduced to the normal pressure, the adsorbed impurities cannot
+be desorbed completely. For this, two methods can be adopted to completely
+regenerate the adsorbent: one is to ―flush‖ the bed with product gas to reduce partial
+pressure of the adsorbed impurities to replace impurities that are difficult to desorb;
+the advantage is that this operation can be done under normal pressure, but the
+disadvantage is the loss of product gas; the other is to vacuumize for regeneration to
+desorb impurities that are difficult to desorb under a negative pressure by force; it is
+also known as vacuum pressure swing adsorption. The advantages of the vacuum
+pressure swing adsorption include good regeneration effect and high product yield,
+
+                                         - 16 -
+操作手册                                                             成都同创伟业新能源科技有限公司
+Operation Manual                                    Chengdu TCWY New Energy Technology Co., Ltd.
+but the disadvantages include the demand for the vacuum pump and higher plant
+energy consumption. In the actual application, which process to be used mainly
+depends on the composition conditions of the feed gas, flow, product purity and yield
+requirements as well as capital and site of the Plant and other conditions.
+  本装置采用冲洗方式对吸附剂进行再生
+  Purging is used for the Plant to regenerate adsorbents
+
+
+
+
+1.4.2      工艺条件与装置处理能力的关系
+
+1.4.2      Relationship between Process Conditions and Plant Treatment Capacity
+
+     原料气组成:
+     Composition of Feed Gas:
+        吸附塔的处理能力与原料气组成的关系很大。原料气中氢气含量越高、杂质含量
+越低时，吸附塔的处理能力越大；原料气杂质含量越高，特别是净化要求高的有害杂
+质含量越高时，吸附塔的处理能力越小。
+        The treatment capacity of the adsorption tower is largely related to composition
+of the feed gas. The higher the hydrogen content in the feed gas is and the lower the
+impurity content is, the larger the treatment capacity of the adsorption tower is; the
+higher the impurity content in the feed gas is, especially the higher the content of the
+detrimental impurity with high purification requirement is, the smaller the treatment
+capacity of the adsorption tower is.
+     原料气温度:
+     Feed Gas Temperature:
+        原料气温度越高，吸附剂的吸附量越小，吸附塔的处理能力越低。
+        The higher the temperature of the feed gas is, the smaller the adsorption
+ capacity of the adsorbent is, and the lower the treatment capacity of the adsorption
+ tower is.
+     吸附压力:
+     Adsorption Pressure:
+        原料气的压力越高，吸附剂的吸附量越大，吸附塔的处理能力越高。
+        The higher the pressure of the feed gas is, the larger the adsorption capacity of
+                                           - 17 -
+操作手册                                                               成都同创伟业新能源科技有限公司
+Operation Manual                                      Chengdu TCWY New Energy Technology Co., Ltd.
+ the adsorbent is, and the higher the treatment capacity of the adsorption tower is.
+     解吸压力:
+     Desorption pressure:
+        解吸压力越低，吸附剂再生越彻底，吸附剂的动态吸附量越大，吸附塔的处理能
+力越高。
+        The lower the desorption pressure is, the more thorough the adsorbent will be
+regenerated, and the larger the dynamic adsorption capacity of the adsorbent is, the
+higher the treatment capacity of the adsorption tower is.
+     产品纯度:
+     Product purity:
+        要求的产品纯度越高，吸附剂的有效利用率就越低，吸附塔的处理能力越低。
+        The higher of required product purity is, the lower the effective utilization ratio of
+the adsorbent is and the lower the treatment capacity of the adsorption tower is.
+
+1.4.3      氢气回收率
+
+1.4.3      Hydrogen Recovery Ratio
+     由于变压吸附装置的氢气的损失来源于吸附剂的再生阶段，因而吸附塔的处理能
+力越高，则再生的周期就可以越长，单位时间内的再生次数就越少，氢气的损失就越
+少，氢气回收率就越高。
+     As the loss of the hydrogen in the pressure swing adsorption plant occurs in the
+regeneration phase of the adsorbent, the higher the treatment capacity of the
+adsorption tower is, the longer the regeneration period is, and the lower the
+regeneration frequency within the unit time is, the less the hydrogen loss is and the
+higher the hydrogen recovery ratio is.
+     在原料气组成、流量以及温度一定的情况下应尽量提高吸附压力、降低解吸压力、
+延长吸附时间、降低产品纯度（在允许范围内）；在原料气流量发生变化时，应适当调
+整吸附时间以保证产品氢气要求。
+     Under a certain feed gas composition, flow and temperature, maximum
+adsorption pressure, reduce desorption pressure, extent adsorption time and reduce
+product purity (within permissible range); in case of any change of the feed gas flow,
+appropriately adjust the adsorption time to ensure conforming to requirements of
+product hydrogen.
+
+                                             - 18 -
+操作手册                                                              成都同创伟业新能源科技有限公司
+Operation Manual                                     Chengdu TCWY New Energy Technology Co., Ltd.
+
+1.4.4     变压吸附提氢流程的主要步序
+
+1.4.4     Main Steps of PSA-H2
+     吸附步序——在常温、高压下吸附杂质，出产品。
+     Adsorption step - adsorb impurities at normal temperature and high pressure to
+output products.
+     降压步序——通过一次或多次的均压降压过程，将床层死空间净化气回收。
+     Depressurization step - recycle purified gas in dead space of the bed through
+                   one or multiple Equal Depressurization processes.
+     顺放步序——通过顺向减压，降低杂质组分分压。
+     Pathwise Pressure Release step - reduce pressure forward to reduce partial
+                   pressure of impurity components.
+     逆放步序——逆着吸附方向减压使吸附剂获得部分再生。
+     Reverse Pressure Release (Desorption) step - reduce pressure in reverse
+                   adsorption direction to regenerate some adsorbents.
+     冲洗步序—利用变压吸附的顺放气自吸附塔顶逆着吸附的方向对吸附剂床程进行
+                   冲洗，即降低杂质分压，使吸附剂完成最终的再生，冲洗的时间越长
+                   越好。
+     Purging step — flush the bed of the adsorbent with the Pathwise Pressure
+                   Release gas of pressure swing adsorption from the adsorption tower
+                   top to the reverse adsorption direction, i.e., reduce partial pressure of
+                   the impurities and complete final regeneration of the adsorbent; the
+                   purging duration should be as long as possible.
+
+
+     升压步序——通过一次或多次的均压升压和产品气升压过程使吸附塔压力升至吸
+                      附压力，为下一次吸附作好准备
+     Pressurization step - increase the adsorption tower pressure to the adsorption
+                      pressure through one or multiple equal repressurization and final
+                      repressurization by product gas processes for preparation of the
+                      next adsorption.
+     本装置变压吸附包括:吸附、2 次均压降、顺放、逆放、冲洗、2 次均压升、终升
+等工艺步序。
+     The pressure swing adsorption of the Plant includes Adsorption, 2 times of Equal
+
+                                            - 19 -
+操作手册                                                              成都同创伟业新能源科技有限公司
+Operation Manual                                     Chengdu TCWY New Energy Technology Co., Ltd.
+Depressurization,        Pathwise   Pressure   Release,        Reverse     Pressure     Release
+(Desorption), Purging, 2 times of Equal Repressurization and Final Repressurization,
+etc.
+
+
+
+                                 第二节 工艺流程说明
+                      Section II Description of Process Flow
+2.1 流程简述
+
+2.1 Flow Introduction
+        本装置主要包括变压吸附单元和缓冲罐区单元。
+        The Plant mainly comprises pressure swing adsorption unit and buffer tank field
+unit.
+        2.1.1      变压吸附单元
+        2.1.1      Pressure swing adsorption unit
+        本单元采用 4-1-2 冲洗流程，即装置的 4 个吸附塔中有 1 个吸附塔始终处于进料
+吸附的状态。其吸附和再生工艺过程由吸附、2 次均压降压、顺放、逆放、冲洗、2 次
+均压升压和产品最终升压等步骤组成。
+        The unit adopts 4-1-2 purging process, i.e., one of four adsorption towers of the
+plant is always in the feed adsorption state. The adsorption and regeneration process
+consists of Adsorption, 2 times of Equal Depressurization, Pathwise Pressure
+Release, Reverse Pressure Release (Desorption), Purging, 2 times of Equal
+Repressurization, etc.
+        具体过程简述如下：
+        Specific processes are described briefly as below:
+        a. 吸附过程
+        a. Adsorption Process
+        来自界外的原料气经计量后进入吸附塔，压力下其中的 CO、CO2、O2、N2 等杂
+质被多种吸附剂吸附，未被吸附 H2 从塔顶排出，计量后送出界区。
+        The feed gas from OSBL enters the adsorption tower, with impurities like CO,
+CO2, O2, N2 adsorbed by multiple adsorbents, and the un-adsorbed H2 is discharged
+from the top and sent out of the battery limit after metering.
+        当被吸附的 CO、CO2、O2、N2 杂质的传质区前沿(称为吸附前沿)到达床层出口
+
+                                            - 20 -
+操作手册                                                            成都同创伟业新能源科技有限公司
+Operation Manual                                   Chengdu TCWY New Energy Technology Co., Ltd.
+预留段某一位置时，关掉该吸附塔的原料气进料阀和产品气出口阀，停止吸附。吸附
+床开始转入再生过程。
+      When the front edge (called front adsorption edge) of the mass transfer zone of
+the adsorbed CO, CO2, O2, N2 reaches in a position of the reserved section at the
+outlet of the bed, the feed gas inlet valve and the product gas outlet valve of the
+adsorption tower are closed to stop adsorption. The adsorption bed turns to the
+regeneration process.
+      b. 均压降压过程
+      b. Equal Depressurization Process
+      这是在吸附过程结束后，顺着吸附方向将塔内的较高压力的 H2 放入其它已完成再
+生的较低压力吸附塔的过程，该过程不仅是降压过程，更是回收床层死空间产品气的
+过程，本流程共包括了 2 次均压降压过程，因而可保证产品气的充分回收。
+      It is a process of, after the adsorption process is ended, deflating H 2 with higher
+pressure in the tower into other regenerated adsorption tower with lower pressure
+along the adsorption direction, and this process is not only a depressurization
+process, even a process of recycling the product gas in the bed dead space. This
+flow includes 2 Equal Depressurization processes, thus the product gas can be fully
+recycled.
+      c. 顺放过程
+      c. Pathwise Pressure Release Process
+     顺放是顺着吸附方向将塔内死空间残余的 H2 放出的过程。本装置顺放步序设置在
+第一次均压降以后，利用顺放气体对另外一个处于再生过程的吸附塔进行冲洗再生。
+      Pathwise Pressure Release is a process of residual H2 release from the dead
+space in the adsorption tower along the direction of adsorption. The Pathwise
+Pressure Release process of this plant is after the 1st Equal Depressurization
+process. The Pathwise Pressure Release gas is used for the purging of another
+adsorption tower in purging regeneration stage.
+      d. 逆放过程
+      d. Reverse Pressure Release (Desorption) Process
+      本装置在第二次均压降以后，吸附前沿已达到床层出口。这时，逆着吸附方向将
+吸附塔压力降至接近常压，此时被吸附的 CO、CO2、O2、N2 等杂质开始从吸附剂中
+大量解吸出来，逆放解吸气经解吸气缓冲罐缓冲后送出界区外。
+      After the 2nd Equal Depressurization process is ended, the front adsorption edge
+                                          - 21 -
+操作手册                                                             成都同创伟业新能源科技有限公司
+Operation Manual                                    Chengdu TCWY New Energy Technology Co., Ltd.
+has reached the bed outlet. Thus, the adsorption tower pressure is reduced to
+approximate normal pressure along the reverse direction of adsorption, and the
+adsorbed impurities like CO, CO2, O2, N2, etc. are much desorbed from adsorbents.
+The desorbed gas released reversely is sent out of the battery limit upon buffering by
+the Tail Gas Buffer Tanks.
+      e. 冲洗过程
+      e. Purging process
+      逆放结束后，为使吸附剂得到彻底的再生，用顺放气逆着吸附方向对吸附床层进
+行冲洗，进一步降低杂质气体组分的分压，使吸附剂得以彻底再生，冲洗气经解吸气
+缓冲罐缓冲后送至界区外。
+      After the Reverse Pressure Release (Desorption) process is ended, to
+thoroughly regenerate adsorbent, the adsorption bed is purged with Pathwise
+Pressure Release gas against the adsorption direction, to further reduce the partial
+pressure of the gas component, and the purging gas is sent out of the battery limit
+upon buffering by Tail Gas Buffer Tanks.
+      f.   均压升压过程
+      f.   Equal Repressurization Process
+      在冲洗再生过程完成后，用来自其它吸附塔的较高压力产品气对该吸附塔进行升
+压，这一过程与均压降压过程相对应，不仅是升压过程，而且更是回收其它塔的床层
+死空间产品气的过程，本流程共包括了连续 2 次连续均压升压过程。
+      After completion of purging and regeneration process, the adsorption tower is
+boosted with the higher pressure product gas from other adsorption towers, and this
+process is corresponding to the Equal Depressurization process. It is not only a
+repressurization process, but also a process of recycling the product gas in the dead
+space of other tower beds. This stage includes 2 times of consecutive Equal
+Repressurization process.
+      g. 产品气升压过程
+      g. Final Repressurization by Product Gas
+      在 2 次均压升压过程完成后，为了使吸附塔可以平稳地切换至下一次吸附并保证
+产品纯度在这一过程中不发生波动，需要通过升压调节阀缓慢而平稳地用产品气将吸
+附塔压力升至吸附压力。
+      After completion of 2 times of Equal Repressurization processes, to stably
+switch the adsorption tower to the next adsorption and ensure the product purity free
+                                           - 22 -
+操作手册                                                              成都同创伟业新能源科技有限公司
+Operation Manual                                     Chengdu TCWY New Energy Technology Co., Ltd.
+from fluctuation in this process, it is necessary to increase the adsorption tower
+pressure to the adsorption pressure with product gas slowly and stably by the
+repressurization control valve.
+     经这一过程后吸附塔便完成了一个完整的―吸附-再生‖循环，又为下一次吸附做好
+了准备。
+     Upon this process, the adsorption tower completes a complete ―adsorption-
+regeneration‖ cycle, and makes good preparations for the next adsorption.
+     4 个吸附塔交替进行以上的吸附、再生操作（始终有 1 个吸附塔处于吸附状态）
+即可实现原料气的连续净化。
+     4 adsorption towers alternate the above adsorption and regeneration operation
+(one adsorption tower is always in the adsorption state), in order to realize
+continuous purification of the feed gas.
+     2.1.2         缓冲罐区单元
+     2.1.2         Buffer Tank Field Unit
+     本单元主要是两台解吸气缓冲罐组成。
+     The unit is mainly composed of 2 Tail Gas Buffer Tanks.
+      PSA 单元提纯后的产品氢气，经计量后送出界区；解吸气经解吸气缓冲罐的缓冲
+后送出界区。
+      The product hydrogen purified by PSA unit is sent out of the battery limit after
+buffering; the desorbed gas is sent out of the battery limit upon buffering by the Tail
+Gas Buffer Tank.
+
+
+
+
+                                            - 23 -
+操作手册                                                              成都同创伟业新能源科技有限公司
+Operation Manual                                     Chengdu TCWY New Energy Technology Co., Ltd.
+
+
+2.2 工艺步序说明
+2.2 Description of Process Steps
+本装置变压吸附单元由 4 台吸附塔组成，其中 1 台始终处于吸附状态，其余 3 台处于
+再生的不同阶段。吸附塔的整个吸附与再生过程都是通过程控阀门按一定的工艺步序
+和顺序进行开关来实现的。为便于识别这些程控阀门和表述整个工艺过程，我们首先
+按一定的规律对程控阀进行编号：
+The pressure swing adsorption unit of the Plant consists of 4 adsorption towers, with
+1 adsorption tower always in adsorption state and the other 3 adsorption towers in
+different regeneration phases. The whole adsorption and regeneration process of the
+adsorption towers is completed by opening and closing sequencing valves according
+to the certain process steps and sequence. To identify these sequencing valves and
+describe the whole process, first number the sequencing valves according to a
+certain rule:
+   20    XV        9018□      □
+                                       吸附塔号 Adsorption Tower No.: A~D
+                           20-XV-90182 吸附塔进口阀 Adsorption Tower Inlet Valve
+                           20-XV-90183 逆放气、冲洗气出口阀 Desorbed/Purging Gas Outlet Valve
+                           20-XV-90184 吸附塔出口阀 Adsorption Tower Outlet Valve
+                           20-XV-90185 顺放、2 均阀门 PP/2nd Pressure Equalization Valve
+                           20-XV-90186 终升、一均阀门 FR/1st Pressure Equalization Valve
+                           表示程序控制阀 Sequencing Valve
+
+
+
+
+步序描述：
+Step Description:
+
+     现以吸附塔 20-F-1371A(简称 A 塔)为例描述主流程的整个工艺步序过程，20-F-
+1371B~D 的工艺过程与 20-F-1371A 完全相同(主流程时序图及阀态表详见附表)。
+     The process steps of the main flow are described by taking the adsorption tower
+20-F-1371A (referred to as tower A) as an example. The process flow of 20-F-
+1371B~D is same as 20-F-1371A (see Schedule for Main Flow Sequence Diagram
+and Valve Status Table).
+☆ 步序 1：吸附(A)
+☆ Step 1: Adsorption (A)
+                                            - 24 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+
+     来自界外的原料气经程控阀 20-XV-90182A 进入吸附塔 A 塔，其中除 H2 以外杂质
+组份被吸附塔中装填的多种吸附剂依次吸附，得到 H2 浓度为 99.8%的产品氢气经程控
+阀 20-XV-90184A 排出。氢气经压力调节阀 20-PV-90054A 稳压经计量后送出界区。
+随着吸附的进行，当杂质的前沿(即：吸附前沿)上升至接近吸附床一定高度时，关闭
+20-XV-90182A、20-XV-90184A，停止吸附。这时，吸附前沿与吸附床出口间还留有
+一段未吸附饱和的吸附剂，称为预留段。
+     The feed gas from the outside enters the adsorption tower 20-F-1371A through
+the sequencing valve 20-XV-90182A. The impurity components other than H2 are
+successively adsorbed by various adsorbents filled in the adsorption tower and the
+obtained product purified gas with H2 concentration of 99.8% is exhausted through
+the sequencing valve 20-XV-90184A. After being subject to pressure stabilization
+through the pressure control valve 20-PV-90054A, the hydrogen will be sent to the
+outside of battery limit after metering. With the adsorption going on, when the front
+edge (i.e. front edge of adsorption) of the impurity goes up to a certain height close to
+the adsorption bed, close 20-XV-90182A and 20-XV-90184A, and stop adsorption.
+There is a section of unsaturated adsorbents left between the adsorption front edge
+and the adsorption bed outlet called as reserved section.
+☆ 步序 2：一均降压 (E1D)
+☆ Step 2: 1st Equal Depressurization (E1D)
+     在吸附过程完成后，打开程控阀 20-XV-90186A 和 20-XV-90186B，将 A 塔内较
+高压力的氢气放入刚完成了二均升的 B 塔，直到 A、B 两塔的压力基本相等为止，关闭
+20-XV-90186A 和 20-XV-90186B。这一过程不仅是降压过程，而且也回收了 A 塔床层
+死空间内的氢气。在这一过程中 A 塔的吸附前沿将继续向前推移，但仍未达到出口。
+     After the adsorption, open sequencing valves 20-XV-90186A and 20-XV-90186B
+and discharge the hydrogen with higher pressure in the tower A to the tower B with
+second Equal Repressurization completed until pressures of towers A and B are
+almost equal, and then close 20-XV-90186A and 20-XV-90186B. The process can not
+only reduce pressure but also recycle the hydrogen in the dead space of the bed in
+the tower A. In this process, the adsorption front edge of the tower A will continuously
+move forward but will not reach the outlet.
+☆ 步序 3：顺放 (PP)
+                                         - 25 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+
+☆ Step 3: Pathwise Pressure Release (PP)
+     在一均降过程完成后，打开程控阀 20-XV-90185A 和 20-XV-90185D，将 A 塔内
+较高压力的氢气放入刚完成逆放的 D 塔，逆着吸附方向对 D 塔的吸附剂进行冲洗再生，
+直至设定步序时间完成冲洗。这一过程中 A 塔吸附前沿继续向前推移，但仍未达到出
+口。
+     After the 1st Equal Depressurization, open sequencing valves 20-XV-90185A and
+20-XV-90185D and discharge the hydrogen with higher pressure in the tower A to the
+tower D with Reverse Pressure Release (Desorption) completed to purge and
+regenerate the adsorbents in the tower D along the reverse direction of adsorption
+until the set step time is complete. In this process, the adsorption front edge of the
+tower A will continuously move forward but will not reach the outlet.
+☆ 步序 4：二均降压 (E2D)
+☆ Step 4: 2nd Equal Depressurization (E2D)
+     在顺放过程完成后，打开程控阀 20-XV-90185A 和 20-XV-90185D，将 A 塔内较
+高压力的氢气放入 D 塔，直到 A 塔和 D 塔的压力基本相等为止，关闭 20-XV-90185A
+和 20-XV-90185D。这一过程继续回收 A 塔床层死空间内的氢气，同时 A 塔的吸附前
+沿也将继续向前推移，但仍未达到出口。
+     After the Pathwise Pressure Release process complete, open the sequencing
+valve 20-XV-90185A and 20-XV-90185D and discharge the hydrogen with higher
+pressure in the tower A to the tower D until pressures of the tower A and tower D are
+almost equal, and then close 20-XV-90185A and 20-XV-90185D. In this process,
+continuously recover the hydrogen in the dead space in the bed of tower A; the
+adsorption front edge of the tower A will continuously move forward but will not reach
+the outlet.
+☆ 步序 5：逆放 (D)
+☆ Step 5: Reverse Pressure Release (Desorption) (D)
+     在完成二均降压过程后，这时打开 20-XV-90183A 逆着吸附方向将 A 塔压力降至
+接近于常压，逆放结束，关闭 20-XV-90183A。此时被吸附的杂质开始从吸附剂中解
+吸出来。逆放解吸气送至 20-F-1372A 解吸气缓冲罐。
+     After the 2nd Equal Depressurization, open 20-XV-90183A to reduce the
+pressure of the tower A to the normal pressure along the reverse adsorption direction;
+                                         - 26 -
+操作手册                                                         成都同创伟业新能源科技有限公司
+Operation Manual                                Chengdu TCWY New Energy Technology Co., Ltd.
+
+after Reverse Pressure Release (Desorption) complete, close 20-XV-90183A. The
+adsorbed impurities will start to be desorbed from adsorbents. Send the Reverse
+Pressure Release (Desorption) desorbed gas to the 20-F-1372A Tail Gas Buffer
+Tank.
+☆ 步序 6：冲洗 (P)
+☆ Step 6: Purging (P)
+     在完成逆放过程后，打开 20-XV-90185A 和 20-XV-90185C，用来自 C 塔的顺放
+气对吸附塔 A 的吸附剂进行冲洗再生,。冲洗后的气体进入 20-F-1372A 解吸气缓冲罐。
+     After the Reverse Pressure Release (Desorption), open 20-XV-90185A and 20-
+XV-90185C; purge and regenerate the adsorption tower A with the Pathwise
+Pressure Release gas from the tower C. The purging gas enters the 20-F-1372A Tail
+Gas Buffer Tank.
+☆ 步序 7：二均升压 (E2R)
+☆ Step 7: 2nd Equal Repressurization (E2R)
+     在冲洗过程完成后，继续开启程控阀 20-XV-90185A 和 20-XV-90185C，利用 C
+塔内较高压力的氢气回收进刚完成了冲洗的 A 塔。均升完毕，关闭 20-XV-90185A 和
+20-XV-90185C。
+     After the Purging process, open the sequencing valve 20-XV-90185A and 20-
+XV-90185C to recover the hydrogen with higher pressure in the tower C to the tower
+A which just completes the purging process. After equal repressurization, close 20-
+XV-90185A and 20-XV-90185C.
+☆ 步序 8：一均升压(E1R)
+☆ Step 8: 1st Equal Repressurization (E1R)
+     在二均升压过程完成后，打开程控阀 20-XV-90186A 和 20-XV-90186B，利用 B
+塔内较高压力的氢气回收进 A 塔，继续对 A 塔升压，直至 A 塔和 B 塔压力相等，均升
+完毕，关闭程控阀 20-XV-90186B。
+     After the 2nd Equal Repressurization, open sequencing valves 20-XV-90186A
+and 20-XV-90186B to recover the hydrogen with higher pressure in the tower B to
+the tower A and further pressurize the tower A until the pressures of the two towers
+are equal. After equal repressurization, close 20-XV-90186B.
+
+
+                                       - 27 -
+操作手册                                                            成都同创伟业新能源科技有限公司
+Operation Manual                                   Chengdu TCWY New Energy Technology Co., Ltd.
+
+☆ 步序 9：终升 (FR)
+☆ Step 9: Final Repressurization (FR)
+     一均压升压过程后，吸附塔压力仍然未达到吸附压力。这时打开程控阀 20-XV-
+90186A 用产品氢气对 A 塔进行缓慢升压，直至 A 塔压力升至吸附压力为止。
+     After the 1st Equal Repressurization, the pressure of the adsorption tower still
+doesn’t reach the adsorption pressure. Open sequencing valves 20-XV-90186A and
+slowly increase the pressure of tower A with the product hydrogen until the pressure
+of the tower A increases to the adsorption pressure.
+     经过上述一系列降压及升压过程后，吸附塔便完成了整个再生过程，为下一次吸
+附做好了准备并由此进入下一吸附循环。
+     Upon a series of depressurization and repressurization processes, the
+adsorption tower completes the regeneration process, makes good preparations for
+the next adsorption and enters the next adsorption cycle.
+
+2.3 控制功能说明
+
+2.3 Description of Control Function
+     依据变压吸附的控制要求，本装置采用 PLC 系统控制。该 PLC 控制系统由用户
+统一提供，详见用户 PLC 操作说明书。
+     According to control requirements of pressure swing adsorption, this Plant
+adopts PLC system for control. The PLC control system is provided by the customer.
+For details, see the user’s manual of the customer’s PLC.
+     本装置的基本控制与管理功能包括：程控阀开关控制、模拟量检测与调节、质量
+联锁、故障报警与记录、历史数据记录、流量累计等功能。
+     Basic control and management functions of the Plant include: open/close control
+of sequencing valve, test and regulation of analog quantity, quality interlocking, failure
+warning and recording, historical data recording, flow accumulation and other
+functions.
+     分别介绍如下：
+     Description for above functions is as follows:
+
+
+
+
+                                          - 28 -
+操作手册                                                                  成都同创伟业新能源科技有限公司
+Operation Manual                                         Chengdu TCWY New Energy Technology Co., Ltd.
+
+2.3.1     程控阀开关控制功能
+
+2.3.1     Sequencing Valve Open/Close Control
+     本装置的吸附与分离过程都是依赖于程控阀门的开关来实现切换的，因而程控阀
+门的开关控制是本装置最重要的控制部分。
+     Adsorption and separation of the Plant are switched by opening or closing the
+sequencing valve, thus the open/close control is the most important control part of
+the Plant.
+     本装置的程控阀开关控制过程示意图如下：
+     The schematic diagram for the open/close control process of the sequencing
+valve of the Plant is as follows:
+
+
+                   运行参数
+               Operation parameters
+                   程序控制 Procedure control                 程控阀         程序控制
+        PLC                                              Sequencing                工艺装置
+                   运行监控 Operation monitoring                          Procedure
+                                                           valve       control    Process plant
+
+                      阀位检测 Valve position test
+                                      工艺参数
+                               Process parameters
+
+
+     程控阀开关控制过程说明：
+     Description of the open/close control process of the sequencing valve:
+     PLC 系统根据工艺要求制订出程序，然后按一定的时间顺序将 DC24V 开关信号
+送至电磁阀，电磁阀将该开关电信号转换成驱动仪表空气的高、低压信号，送至程控
+阀的气缸，驱动程控阀门按程序开、关。
+     The PLC system develops the procedures based on process requirements and
+sends the DC24V switching signal to the solenoid valve according to a certain time
+sequence. The solenoid valve converts the switching electrical signal to the high and
+low pressure signal driving the instrument air and send the signal to the air cylinder of
+the sequencing valve to make the sequencing valve opened/closed according to the
+procedure.
+     同时，程控阀门将其开、关状态通过传感器反馈给 PLC 系统，用于状态显示和监
+控，并通过与输出信号的对比实现阀门故障的判断与报警。
+     In addition, the sequencing valve feeds back the open/close state to the PLC
+
+                                                - 29 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+system through a sensor for state display and monitoring; detection and warning for
+the valve fault are achieved through comparison of output signals.
+
+2.3.2     模拟量检测与调节功能
+
+2.3.2     Analog Quantity Detection and Regulation
+
+     本装置模拟量调节均由 PLC 完成，各检测及调节信号的功能与控制方式简述如下：
+     Analog quantity regulation of the Plant is made by the PLC. The description for
+functions and control modes of detection and regulation signals is as follows:
+
+
+  1) 原料气进装置压力指示 20-PI-90172
+  1) Pressure indication 20-PI-90172 at the feed gas inlet of the Plant
+  安装于原料气入口总管 P-900603 上，用于指示原料气进装置的压力。
+  Be installed on the feed gas inlet main pipe P-900603 to indicate the pressure of
+  the feed gas entering the plant.
+  2) 吸附塔压力指示记录 20-PI-90177A~D
+  2) Adsorption tower pressure indication and recording 20-PI-90177A~D
+分别安装于吸附塔 20-F-1371A~D 的出口管 P-901115、P-901116、P-901117、P-
+901118 上，用于指示记录各吸附塔的压力。
+Be installed on the outlet pipes P-901115, P-901116, P-901117 and P-901118 of
+adsorption tower 20-F-1371A~D separately to indicate and record pressure of each
+adsorption tower.
+  3) 吸附压力调节 PI-90181
+  3) Adsorption pressure regulation PI-90181
+     本调节回路由安装于变压吸附出口总管 H-901129 上的压力变送器 20-PT-90181
+和调节阀 20-PV-90054A 以及安装于管线 H-901202 上的 20-PV-90054B 构成，用于
+稳定吸附压力及产品氢气压力。
+     The regulating circuit consists of the pressure transmitter 20-PT-90181 installed
+on the outlet header H-901129, control valve 20-PV-90054A and 20-PV-90054B
+installed on the pipe H-901202 to stabilize the adsorption pressure and product
+hydrogen pressure.
+  4) 产品氢气升压调节 20-HV-90188
+
+                                         - 30 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+
+  4) Final Repressurization Control by Product Gas 20-HV-90188
+  调节阀 20-HV-90188 安装于产品氢气升压总管 P-901124 上，用于调节吸附塔产品
+气升压的速度。本调节回路的设定值也是随终升过程的吸附塔压力变化而变化,调节方
+式为随动 PID 调节。
+     The control valve 20-HV-9018 is installed on the pipe P-901124 for final
+repressurization by product hydrogen to regulate the repressurization speed of the
+adsorption tower by product gas. The set value of the regulating circuit varies with the
+pressure change of the adsorption tower during the final boosting. The regulating
+mode is servo PID regulation.
+    应注意：①升压速度严禁过快。②必须保证最终升到的压力基本等于吸附压力。
+    Note: ①The repressurization speed shall not be too fast.② The final pressure
+must be basically equal to the adsorption pressure.
+  5) 原料气流量指示记录积算 20-FT-90171
+  5) Feed gas flowrate indication, recording and integration 20-FT-90171
+    原料气流量计 20-FT-90171 安装于原料气入口总管 P-900603 上，用于指示和记录
+装置的原料气流量,并在 PLC 中积算其累积值。
+    The feed gas flowmeter 20-FT-90171 is installed on the header pipe P-900603 of
+the feed gas inlet to indicate and record the feed gas flowrate entering the plant, and
+integrate the accumulated value in the PLC.
+  6) 产品氢气流量指示记录积算 20-FT-90180
+  7) Product hydrogen flowrate indication, recording and integration 20-FT-90180
+     产品氢气流量计 20-FT-90180 安装于产品氢气总管 P-901129 上，用于指示和记
+录装置的产品氢气流量。
+     The product hydrogen flowmeter 20-FT-90180 is installed on the header pipe P-
+901129 of the product hydrogen to indicate and record the product hydrogen flowrate.
+  9) 冲洗气量调节 20-HV-90187
+  9) Purge gas flowrate regulation 20-HV-90187
+  调节阀 20-HV-90187 安装在 20-901119 管线上，用于调节顺放气冲洗的速度。本调
+  节回路的设定值也是随冲洗过程的压力变化而变化,调节方式为随动 PID 调节。
+  The control valve 20-HV-90187 is installed on the pipe 20-901119 to regulate the
+  speed of purging by pathwise pressure release gas. The set value of the regulating
+                                         - 31 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+
+  circuit varies with the pressure change during purging. The regulating mode is
+  servo PID regulation.
+  11)     产品氢气中 H2 含量在线分析指示 20-AI-90178
+  11)     On-line analysis, indication of H2 content in product hydrogen 20-AI-90178
+     本装置 H2 在线分析仪的取样点，位于产品氢气管线 H-901129 上，用于在线指示
+产品氢气中 H2 含量，为变压吸附操作参数的设定和修改提供依据。
+     The sampling point of H2 on-line analyzer of this Plant is located on the product
+hydrogen pipe H-901129. It is used for online indication of H2 content in the product
+hydrogen and provide basis for setting and modifying operation parameters of
+pressure swing adsorption.
+  12)     原料气入口温度指示 20-TI-90170
+  12)     Feed Gas Temperature indication at inlet 20-TI-90170
+        安装于原料气入口总管 P-900603 上，用于指示原料气进装置的温度。
+        Be installed on the feed gas inlet header pipe P-900603 to indicate the
+  temperature of the feed gas entering the plant.
+  13)     产品气出装置温度指示 20-TI-90179
+  13)     Product gas temperature indication at outlet of the plant 20-TI-90179
+    安装于产品气出口总管 H-901129 上，用于指示产品氢气出装置的温度。
+    Be installed on the product gas outlet header pipe H-901129 to indicate the
+    temperature of product gas output from the plant.
+
+2.4 工艺参数的设定
+2.4 Process Parameter Setting
+
+变压吸附的工艺参数主要包括吸附时间、压力和处理量。其设定的原则与方法如下：
+Process parameters of pressure swing adsorption mainly include adsorption time,
+pressure and treatment capacity. The principles and methods are as follows:
+
+2.4.1     吸附时间参数的设定
+
+2.4.1     Adsorption time parameter setting
+
+吸附时间参数是变压吸附的最主要参数，其设定值将直接决定装置产品氢的纯度和氢
+气回收率。
+
+                                         - 32 -
+操作手册                                                               成都同创伟业新能源科技有限公司
+Operation Manual                                      Chengdu TCWY New Energy Technology Co., Ltd.
+
+The adsorption time parameter is the most important one in pressure swing
+adsorption and its set value will directly determine product hydrogen purity and
+hydrogen recovery ratio of the Plant.
+因而，变压吸附部分的吸附时间参数应尽量准确，以保证产品纯度合格，且氢气回收
+率最高。
+Therefore, the PSA adsorption time parameter shall be as accurate as possible to
+ensure acceptable product purity and the highest hydrogen recovery rate.
+吸附时间参数设定表：
+Adsorption Time Parameter Setting Table:
+4 塔（4-1-2 流程）时间参数
+4 Towers (4-1-2 Process) Time Parameter
+
+   时间序号           预设值                                    设定原则
+   Time S/N    Preset Value                            Setting Principle
+                                一均（E1R）、逆放（D）时间，保证两塔的压力能均至相等。
+      T1           30s         Time of 1st Equal Repressurization (E1R) and Desorption (D) to
+                               ensure pressures of two towers can be equalized to the same.
+                                       顺放（PP）      、冲洗（P）时间，保证冲洗再生。
+      T2           120s          Time of Pathwise Pressure Release (PP) and Purging (P) to
+                                             ensure the purging and regeneration
+                                     二均（E2R）时间，保证两塔的压力能均至相等。
+      T3           30s        Time of 2nd Equal Repressurization (E2R) to ensure the pressure
+                                         of two towers can be equalized to the same.
+ 注：单塔总吸附时间=T1+T2+T3
+ Note: Total adsorption time of single tower = T1+T2+T3
+     在吸附时间不变且能保证均压时压力相等的情况下，应尽可能延长 T2、T3，以保
+证终升过程尽量平稳。
+     When the adsorption time is constant and the pressure is equal after pressure
+equalization, T2 and T3 shall be extended as much as possible to ensure smooth
+and steady final repressurization process.
+     以上的预设值为满负荷预设值，且与最终开车后的整定值可能有差异。
+     The above preset values are full load preset values, and may differ from the final
+set values after start-up.
+     由于吸附塔的大小和装填的吸附剂量是固定的，因而在原料气组成和吸附压力一
+定的情况下，吸附塔每一次所能吸附的杂质总量就是一定的。所以随着吸附过程的进
+行，杂质就会慢慢穿透吸附床，起初是痕量，渐渐就会超过允许值，这时就必须切换
+至其它塔吸附。因而，当原料气的流量发生变化时，杂质的穿透时间也就会随之变化，
+                                             - 33 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+吸附时间参数就应随之进行调整。
+     As the size of the adsorption tower and the dosage of the adsorbent filled are
+fixed, the total amount of impurities adsorbed by the adsorption tower at each time is
+certain under the condition of the fixed feed gas composition and the adsorption
+pressure. Therefore, as the adsorption process proceeds, impurities will slowly
+penetrate the adsorption bed. Initially there will be trace of impurities, and then the
+impurities will gradually exceed the allowable value. At this time, it is necessary to
+switch to other towers for adsorption. Therefore, when the feed gas flow changes, the
+penetration time of the impurities will change as well, and the adsorption time
+parameter shall be adjusted accordingly.
+     在保证氢气纯度的前提下，为尽可能提高氢气回收率：流量越大则吸附时间就应
+越短，流量越小则吸附时间就应越长。这样才能保证在各种操作负荷下均能充分地利
+用吸附剂的吸附能力，获得最高的氢气回收率。
+     On the premise of ensuring the hydrogen purity, in order to maximize the
+hydrogen recovery ratio, the larger the flow is, the shorter the adsorption time is, and
+the smaller the flow is, the longer the adsorption time is. In this way the adsorption
+capacity of the adsorbent can be fully used under various service loads, and the
+highest hydrogen recovery ratio can be obtained.
+     在 PLC 画面上变压吸附部分设有―时间 T1‖, ―时间 T2‖等时间，可以由手动直接输
+入。
+     The PSA on the PLC screen has ―Time T1‖ and ―Time T2‖, etc., which can be
+input directly by hand.
+     请注意： 在手动设定吸附时间参数时应参照吸附时间表内的原则。
+     Please note that the principle in the Adsorption Time Table shall be consulted
+during setting the parameters of adsorption time manually.
+     吸附时间对变压吸附装置运行的影响：
+     The influence of the adsorption time on the operation of pressure swing
+adsorption plant:
+    ☆ 吸附时间延长→产品纯度下降→氢气回收率提高
+
+    ☆ Adsorption time extended → product purity reduced → hydrogen recovery
+        ratio improved
+    ☆ 吸附时间缩短→产品纯度上升→氢气回收率降低
+
+    ☆ Adsorption time shortened → product purity increased → hydrogen recovery
+                                         - 34 -
+操作手册                                                            成都同创伟业新能源科技有限公司
+Operation Manual                                   Chengdu TCWY New Energy Technology Co., Ltd.
+        ratio reduced
+    吸附时间的长短，对本装置的运行状况起着至关重要的影响，所以调整时应特别精
+心。
+    The adsorption time has crucial impacts on the operation of the Plant. Be careful
+during adjustment.
+
+2.4.2       压力参数的设定
+
+2.4.2       Pressure Parameter Setting
+
+     由于变压吸附气体分离工艺的核心就是利用压力的变化来实现吸附剂对混合气体
+中的杂质组分的吸附与分离，因而压力也是变压吸附的关键参数。
+     As the core of the pressure swing adsorption gas separation process is to use
+pressure changes to achieve adsorption and separation of impurity components in
+mixed gases through the adsorbent, the pressure is also a key parameter for
+pressure swing adsorption.
+  1) 变压吸附吸附压力
+  1) Pressure Swing Adsorption Pressure
+  变压吸附吸附压力的设定是通过改变吸附压力调节阀 20-PV-90054A 的设定值来实
+现的，其设定值一般比原料气压力小 0.5barg。
+  The pressure swing adsorption pressure is set by changing the setting value of the
+control valve 20-PV-90054A, which is generally 0.5barg less than the pressure of the
+feed gas.
+  2) 吸附各阶段的压力
+  2) Pressure of Each Step
+    吸附塔在吸附、再生各阶段的压力，当工艺流程和吸附压力一定时，各阶段的理想
+压力曲线也就自动确定了。所有的调节均由计算机自动完成，无须操作人员操作。
+    When the pressure of the adsorption tower at the adsorption and regeneration
+stages is certain, then the ideal pressure curves of all stages are determined
+automatically. All regulations are completed by the computer automatically without
+operator.
+
+
+各阶段压力值（满负荷时）
+Pressure values at all stages (at full load)
+
+
+                                          - 35 -
+操作手册                                                             成都同创伟业新能源科技有限公司
+Operation Manual                                    Chengdu TCWY New Energy Technology Co., Ltd.
+  序号                        步 骤                                压力                  温度
+  SN                         Step                         Pressure (barg)        Temp.(°C)
+                           吸附 (A)                                                  常温
+   1                                                         9.0 ~ 9.5
+                         Adsorption (A)                                           Ambient
+                          一均降(E1D)                                                 常温
+   2                                                          9.5→5.7
+               1st Equal Depressurization (E1D)                                   Ambient
+                           顺放 (PP)                                                 常温
+   3                                                          5.7→3.5
+               Pathwise Pressure Release (PP)                                     Ambient
+                          二均降(E2D)                                                 常温
+   4                                                          3.5→1.8
+               2nd Equal Depressurization (E2D)                                   Ambient
+                            逆放(D)                                                  常温
+   5                                                          1.8→0.3
+           Reverse Pressure Release (Desorption) (D)                              Ambient
+                           冲洗 (P)                                                  常温
+   6                                                          0.3→0.3
+                          Purging (P)                                             Ambient
+                         二均升 (E2R)                                                 常温
+   7            nd                                            0.3→1.8
+               2 Equal Repressurization (E4R)                                     Ambient
+                         一均升 (E1R)                                                 常温
+   8                                                          1.8→5.7
+               1st Equal Repressurization (E1R)                                   Ambient
+                           终升 (FR)                                                 常温
+   9                                                          5.7→9.5
+                  Final Repressurization (FR)                                     Ambient
+
+
+
+
+                                           - 36 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+
+                              第三章 装置的操作
+
+                        Chapter III Plant Operation
+                             第一节           装置的开车
+                            Section I Plant Startup
+
+1.1 首次开车准备
+1.1 Preparations for Initial Startup
+    工程建设竣工后即进入首次开车。在首次开车前必须先进行管路系统和工艺设备的
+开车准备，然后进行机器的单体试车，待一切准备就绪后才能进行联动试车。
+    The initial startup begins once the project construction is completed. Preparations
+shall be made for the piping system and process equipment prior to the initial startup,
+followed by the single unit trial run of the machine. Linkage trial run can be started
+only after all preparations have been made.
+    在投产后，如进行了管路或设备改动及大修，则再次开车时也应参照首次开车的要
+求进行开车前的准备。
+    In case of pipeline or equipment changes and overhaul after the operation,
+preparations shall also be made before the restart according to requirements for the
+initial startup.
+
+1.2 首次开车
+1.2 Initial startup
+    在所有设备、仪表、微机都已准备完毕并经过了严格检查，系统也已完成置换后，
+即可进入装置的首次投料、开车过程。
+    The initial feeding and startup of the Plant can be started after all the equipment,
+instruments and computers have been prepared and subject to strict inspection.
+    其步骤如下：
+    Steps are as follows:
+  1) 确认系统已氮气置换合格。
+  1) Confirm that nitrogen replacement of the system is conforming.
+  2) 确认原料气组成已合格，不带液态水和液态油。
+  2) Confirm that the composition of the feed gas is conforming, without aqueous
+
+                                         - 37 -
+操作手册                                                              成都同创伟业新能源科技有限公司
+Operation Manual                                     Chengdu TCWY New Energy Technology Co., Ltd.
+      water and fluid oil.
+  3) 拆除进出界区的所有工艺气管线盲板，并作记录。
+  3) Remove the blind plates of all process gas pipelines in and out of the battery
+      limit and make records.
+  4) 控制系统及所有仪表通电，并投入操作状态。
+  4) Power on the control system and all instruments and put them into operation.
+  5) 在 PLC 操作画面上，设定好所有调节系统的操作参数。(具体见第二章)
+  5) Set the operation parameters of all regulating systems on the PLC operation
+      interface. (Refer to Chapter II for details)
+  6) 在 PLC 操作画面上，将变压吸附系统运行按钮置为―运行‖状态，使程控阀开始投
+      入运行。
+  6) Set the run button of the pressure swing adsorption system to "Run" on the PLC
+      operation screen, to put the sequencing valve into operation.
+  7) 缓慢打开原料气进口阀，逐渐向系统内投料，投料速度不宜过快，初期应保持原
+      料气处理能力的 30%~50%进料，循环一个周期之后可将原料气处理能力增加到
+      100%。升压过程为全系统升压。此时 20-PV-90054A 出口阀门处于手动关闭状
+      态，不合格气体通过 20-PV-20054B 进行放空。
+  7) Open the inlet valve of the feed gas slowly, to feed gas to the system. The feed
+      rate should not be too fast. Initially feed 30%~50% of the design feed gas
+      capacity into the PSA Unit. After a complete operation cycle, the feed gas
+      capacity can be increased to 100%. Pressurization occurs to the whole system.
+      At this moment, the outlet valve of 20-PV-90054A control valve is closed under
+      the manual mode. Unqualified gas is vented via 20-PV-20054B.
+  8) 当吸附塔压力升至 9.0 barg，经确认产品氢气满足要求后，将 20-PV-90054A 压
+      力设定值设定 9.0 barg， 20-PV-90054B 压力设定值调整为 9.5barg（比 PV-
+      90054A 设定压力高 0.5 barg），此时 20-PV-90054A 开启产品氢气送出界区，
+      20-PV-90054B 关闭，装置转入正常运行。
+  8) After the pressure of the adsorption tower rises to 9.0 barg and the product
+      hydrogen meets the requirement, set the set pressure of 20-PV-90054A to be
+      9.0 barg and set the set pressure of 20-PV-90054B to be 9.5 barg (0.5 barg
+      higher than 20-PV-90054A). At this moment, 20-PV-90054A opens and product
+      gas flows out of the battery limit, and 20-PV-90054B is closed. The plant goes
+      into normal operation.
+                                           - 38 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+至此，整个装置即转入正常运行状态。
+At this point, the whole Plant enters normal operation.
+
+1.3 正常开车步骤
+1.3 Steps of Normal Startup
+     由于正常停车后装置处于正压封闭状态，因而再次开车时无须再置换开车过程将
+比首次开车简单。具体步骤如下：
+     The plant is in a positive pressure closure state after normal shutdown. Restart is
+simpler than the initial startup as replacement is not needed. Specific steps are as
+follows:
+  1) 控制系统及所有仪表通电，并投入运行。
+  1) Power on the control system and all instruments and put them into operation.
+  2) 逐渐向系统缓慢投料，当吸附塔压力升至正常工作压力后，20-PV-90054A 处于
+      关闭状态，打开 20-PV-90054B 将不合格的产品气送出界区。
+  2) Feed gas to the system slowly. After the pressure of the adsorption tower rises
+      to the normal operating pressure, keep 20-PV-90054A closed and open 20-PV-
+      90054B to send the unqualified product gas out of the battery limit.
+
+  3) 相应产品气体纯度达到要求后，开启20-PV-90054A，关闭20-PV-90054B将产品
+      气停止放空送出界区。系统转入正常运行。
+
+  3) When the purity of the product gas meets the requirements, open 20-PV-
+      90054A and close 20-PV-90054B to stop vent and make the qualified product
+      gas flow out of the battery limit. The system goes into normal operation.
+
+     其余步骤与前相同。
+
+     Remaining steps are the same as the former.
+至此，整个装置即转入正常运行状态。
+At this point, the whole Plant enters normal operation.
+
+1.4 开车阶段的调整
+1.4 Adjustment During Startup
+     由于开车阶段系统的正常压力系统尚未建立起来，因而在开车的初期应用 30～
+50%的负荷缓慢加量。
+     The normal pressure of the system has not been established during the startup.
+
+                                         - 39 -
+操作手册                                                            成都同创伟业新能源科技有限公司
+Operation Manual                                   Chengdu TCWY New Energy Technology Co., Ltd.
+Therefore, 30~50% load shall be slowly loaded at the initial stage of startup.
+     当系统压力逐渐建立起来后，应调整装置的时间参数，通常将均压和逆放时间保
+证在能完成相应步序所需最小时间，通过改变时间参数使装置的产品气流量和纯度达
+到要求为止。
+     When the system pressure builds up gradually, time parameter of the Plant shall
+be adjusted. The equalizing pressure and Reverse Pressure Release (Desorption)
+time are often set to the minimum time required to complete the corresponding
+sequence. The time parameter is changed to make the flow and purity of the product
+gas of the Plant meet the requirements.
+
+
+
+                             第二节            装置的运行
+                          Section II Plant Operation
+
+     变压吸附装置在正常运行过程中的操作是非常少的，几乎所有的调节均由计算机
+自动完成，操作人员只需注意产品纯度是否在最佳范围，和装置是否有报警即可。
+Operation of the pressure swing adsorption plant during normal operation is rare.
+Almost all regulations are performed automatically by the computer. Operators are
+only required to pay attention to whether the product purity is within the optimal range
+and whether the Plant has an alarm.
+
+2.1 产品纯度的调整
+2.1 Adjustment of Product Purity
+     变压吸附工艺具有产品纯度范围宽、且易于调整的特点。由于产品纯度与产品回
+收率是成反比关系的，即：在原料气条件不变和吸附、解吸压力一定的情况下，产品
+纯度越高、氢气回收率越低；产品纯度越低、氢气回收率越高。
+     The pressure swing adsorption process is featured by a wide range of product
+purities and easy adjustment. The product purity is inversely proportional to the
+product recovery rate. In other words, under the condition of constant feed gas
+condition and constant adsorption and desorption pressure, the higher the product
+purity, the lower the hydrogen recovery ratio; on the contrary, the lower the product
+purity, the higher the hydrogen recovery ratio.
+     因而，要保证装置运行于最佳状态，就必须将产品纯度控制在既能满足生产需要，
+
+                                          - 40 -
+操作手册                                                            成都同创伟业新能源科技有限公司
+Operation Manual                                   Chengdu TCWY New Energy Technology Co., Ltd.
+又尽可能低的范围内。
+     Therefore, to ensure that the Plant is in the optimal condition, the product purity
+shall be kept within a range which can meet the production needs and can be kept as
+low as possible.
+     调整产品净化气纯度的方法就是：修改吸附时间
+     The method for adjusting the purity of the product purification gas: change the
+adsorption time.
+     延长吸附时间，则降低产品纯度
+     Extending the adsorption time will reduce the product purity
+     缩短吸附时间，则提高产品纯度
+     Shortening the adsorption time will improve the product purity
+     具体的修改办法见第二章第二节的 2.4
+     Specific methods of change are provided in 2.4 under Section II of Chapter II.
+
+2.2 装置参数的调节
+
+2.2 Regulation of Plant Parameters
+2.2.1     调整吸附时间
+
+2.2.1     Adjustment of adsorption time
+当装置的处理量改变之后(或原料气组成改变后)，将有可能影响产品的纯度，这时可调
+整 T1、T2、T3 等时间以调整吸附时间，使产品纯度重新运行于最佳范围。
+Change in the handling capacity of the Plant (or change in the composition of the
+feed gas) may affect the purity of the product. Then T1, T2, T3, etc., can be adjusted,
+so as to adjust the adsorption time, to make the product purity return to the optimal
+range.
+
+2.2.2     产品气升压控制
+
+2.2.2     Product Gas Final Repressurization Control
+     终充升压的速度的控制是通过升压调节阀的随动 PID 调节来实现的，其设定值由
+计算机自动计算产生，无需操作工进行修改。需要调节的只是终升阀的最大、最小开
+度和 PID 参数。
+     The rate of final repressurization of the product gas is controlled by regulation of
+the follow-up PID of the boosting control valve, the setting value of which is
+generated by automatic computation of the computer, without modification by the
+                                          - 41 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+operator. Only the maximum opening, minimum opening and PID parameter of the
+Final Repressurization valve need to be adjusted.
+
+2.3 操作注意事项
+2.4 Operation Precautions
+  1)   系统严禁将水带入变压吸附单元，否则将损坏吸附剂。
+  1)   It is strictly prohibited to carry water into the pressure swing adsorption unit,
+       otherwise, it will damage the adsorbent.
+  2)   在生产过程中，如须检修与工艺气接触的任何设备均应先进行置换。
+  2)   During the production, replacement shall be performed for any equipment that
+       will be maintained and will be in contact with the process gas.
+  3)   在作切塔、放空等会影响后工段的处理前，应确定故障的真实性，并通知后工
+       段。
+  3)   Prior to tower removal, venting and other treatments that will affect subsequent
+       sections; the authenticity of the fault should be determined and reported to
+       subsequent sections.
+  4)   逆放、均压、产品气升压的速度均不宜太快，应坚持这样的原则：在保证能达
+       到压力要求的条件下应尽量缓慢进行。否则可能影响再生效果和吸附剂使用寿
+       命。
+  4)   The rate of reverse pressure release (Desorption), pressure equalization and
+       product gas final repressurization should not be too fast, which shall adhere to
+       the following principle: it should be carried out as slowly as possible under the
+       condition that the pressure can be met. Otherwise, it will affect the
+       regeneration effect and service life of the adsorbent.
+  5)   在吸附时间一定时，冲洗的时间应尽量长且应缓慢均匀进行。
+  5)   When the adsorption time is certain, the purging shall last as long as possible
+       and shall be performed in a slow and uniform way.
+
+
+
+
+                                         - 42 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+
+                               第三节         装置的停车
+                             Section III Plant Shutdown
+    装置停车一般可分为三种情况即：正常计划停车、紧急停车和临时停车。
+    The plant shutdown can be classified into three types: normal scheduled
+shutdown, emergency shutdown and temporary shutdown.
+
+3.1 正常停车
+3.1 Normal Shutdown
+按长时间停车，且需要停车置换的方式停车 。
+Long period shutdown, and nitrogen replacement is required.
+在接到生产调度的停车通知后即可进行正常停车操作。
+Normal shutdown can be performed after the shutdown notice is received from the
+production scheduling department.
+正常停车步骤：
+Steps of normal shutdown:
+  1) 首先通知前后工段做相应的调整
+  1) First, notify the front and rear section to make appropriate adjustment
+  2）关闭原料气进口阀和产品气出口阀，保持系统程序运行，解吸气管线能正常外排，
+     运行一段时间后系统压力降到 1barg 以下。
+  2) Close the feed gas inlet valve and product gas outlet valve, keep the system
+     running and the tail gas pipeline can discharge normally for a while until the
+     system drop to less than 1 barg.
+  3) 然后在 PLC 上点停止按钮，保持原料气进气阀、产品气出口阀关闭使系统与界区
+     外隔断。
+  3) Then click the STOP button in the PLC system. Keep the feed gas inlet valve
+     and product gas outlet valve closed and isolate the PSA system from the outside
+     of the battery limit.
+  4) 对系统进行泄压：本系统泄压过程需通过解吸气管线进行，仍需要保证解吸气管
+     线 能 正 常 外 排 。 当 确 定 解 吸 气 管 线 能 正 常 外 排 后 ， 手 动 开 启 20-XV-
+     90183A/B/C/D 等各阀门将吸附塔内气体通过解析气管线排出，当吸附压力达到
+     0.5barg 后（或者泄放到需要的压力），即可关闭 20-XV-90183A/B/C/D 和解吸气
+     管线上的阀门。
+                                         - 43 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+  4) Pressure relief of the system: pressure relief of the system needs to be done
+     through the tail gas pipeline. It shall ensure that the tail gas pipeline can
+     discharge normally. After it is confirmed that the tail gas pipeline can discharge
+     normally, open the valves 20-XV-90183A/B/C/D manually to discharge the gas in
+     the adsorption tower through the tail gas pipeline. When the pressure of the
+     adsorption tower drop to 0.5 barg (or the required pressure), close 20-XV-
+     90183A/B/C/D and the valve on the tail gas pipeline.
+  5) 全系统氮气置换，并保压约 0.5barg。
+     全系统氮气置换方法：关闭原料气和产品氢气阀门，保持系统与界外隔断的状态。
+     运 行 系 统 程 序 ， 开启 20-PV-90054B， 开 启 置 换 用 氮 气 管线 A3-33208-PRO-
+     022H 氮气阀门，将氮气从吸附塔进口总管引入系统，置换气体通过解析气管线和
+     20-PV-90054B 排出，直至置换达到要求。
+  5) Carry out nitrogen replacement for the whole system and keep the pressure of
+     about 0.5barg.
+    Method of nitrogen replacement for the whole system:
+    Keep the feed gas inlet valve and product gas outlet valve closed and the PSA
+     system is isolated from the outside of the battery limit. Run the PSA program,
+     open the 20-PV-90054B valve, and open the nitrogen valve on the nitrogen
+     replacement pipeline A3-33208-PRO-022H to input nitrogen into the PSA system
+     through the inlet header pipeline of the adsorption towers. The gas replaced from
+     the system discharges from the tail gas pipeline and 20-PV-90054B until the
+     replacement completes.
+至此，就完成了整个正常停车过程。停车后，系统处于正压状态，且与界区隔断。因
+而，系统可较长时间地处于安全停车状态。
+At this point, the entire normal shutdown process is completed. The system is in a
+positive pressure state and separated from the battery limit after shutdown.
+Therefore, the system can be in a safe shutdown state in a long period of time.
+     上述停车方式，由于系统经过泄压置换，因而再次开车时应按正常开车步骤操作。
+     After the above normal shutdown, because pressure relief and system
+replacement has been performed, the re-startup shall strictly be performed according
+to the normal startup steps.
+
+
+
+
+                                         - 44 -
+操作手册                                                          成都同创伟业新能源科技有限公司
+Operation Manual                                 Chengdu TCWY New Energy Technology Co., Ltd.
+
+3.2 紧急停车
+3.2 Emergency Shutdown
+     当本装置出现事故或前后装置出现事故时，需紧急停车其停车步骤如下：
+     Emergency shutdown is required when accidents occur to the Plant or the front
+and rear plant, which shall be performed according to the following steps:
+     在 PLC 上点停止按钮，关闭全部程控阀门，手动关闭原料气进口阀和产品气出口
+     阀使系统与界区外隔断。同时，程序将自动记住停车时的状态。
+     Press the STOP button on the PLC, close all sequencing valves and manually
+     close the feed gas inlet valve and product gas outlet valve to isolate the PSA
+     system out from the outside of the battery limit. Meanwhile, the program will
+     remember the shutdown state automatically.
+     这时系统即已处于紧急停车状态。
+     The system is in an emergency shutdown state at this moment.
+     根据实际情况及停车时间的长短，如需对系统进行泄压及置换，具体操作步骤参
+考“3.1 正常停车”中相关描述。
+     According to the actual situation and the time of the shutdown, if system
+pressure relief and nitrogen replacement are necessary, refer to the related operation
+steps in ―3.1 Normal Shutdown‖
+
+3.3 临时停车
+
+3.3 Temporary Shutdown
+     如因工作需要做短时间的停车(不超过 1 小时)，则可进行临时停车，其步骤与紧急
+停车相同。
+     In case of short shutdown (not more than 1h) due to the requirement of work,
+temporary shutdown can be done with the steps the same as that of emergency
+shutdown.
+     紧急停车或临时停车后的重新投运
+     Put into operation again after emergency shutdown or temporary shutdown
+由于程序仍记录着停车时的状态且各吸附塔的压力也与停车时一样，所以这时可从停
+车时的状态直接投运，让系统无扰动地恢复到正常工作状态。对产品纯度影响很小。
+步骤如下：
+As the program still records the state at the time of shutdown and the pressure of all
+
+                                        - 45 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+the adsorption towers is the same as that during the shutdown, the system can be
+put into operation from the shutdown state, to make the system recover to the normal
+operation state in an undisturbed way. It has little impact on the product purity. Steps
+are as follows:
+  1) 确认各吸附塔的压力与 PLC 上显示的暂停状态相符。
+  1) Confirm that pressure of all the adsorption towers matches the temporary
+     shutdown state indicated on the PLC.
+  2) 看吸附塔压力历史记录，确认压力未发生大的变化。
+  2) Check the pressure records of the adsorption tower, to confirm that there is no
+     great change in pressure.
+  3) 在 PLC 上点运行按钮，系统即转入正常运行。
+  3) Press the run button on the PLC and the system enters normal operation.
+     千万注意：采用这种方法恢复运行前，必须确认各吸附塔的压力与停车锁存的状
+态是一致的。否则，一旦启动将可能使高压塔的气体串入低压的解吸气系统造成事故！
+     Be sure that: the pressure of all adsorption towers must be consistent with the
+latched shutdown state before recovery with this method. Otherwise, the startup will
+make gases in the HP tower enter the LP desorbed gas, which will cause accidents!
+     如果吸附塔压力与显示的状态不符，则须先将吸附塔压力逐渐放掉（可开启吸附
+塔出口程控阀，经产品氢气总管自 20-PV-90054B 控制后排放速度后排出）或用原料
+气补压到要求压力，然后重新启动系统
+     If the pressure of the adsorption tower is not consistent with the displayed state,
+first gradually release the pressure of the adsorption tower (It can be done by
+opening the outlet valve of the adsorption tower and discharge the gas in the
+adsorption tower through product gas vent pipeline after vent flowrate control by 20-
+PV-90054B), or supplement the pressure to the required value with the feed gas, and
+then restart the system.
+
+
+
+
+                                         - 46 -
+操作手册                                                                   成都同创伟业新能源科技有限公司
+Operation Manual                                          Chengdu TCWY New Energy Technology Co., Ltd.
+
+
+                              第四章 维修与故障处理
+
+           Chapter IV Maintenance and Troubleshooting
+                                 第一节 故障查找指南
+                   Section I Guidelines for Troubleshooting
+1.1 概述
+
+1.1 General
+     本装置 PLC 系统的各项报警是查找故障重要依据，其报警含义与处理见第二章第
+二节 2.5 的内容。
+     Each alarm of the PLC system of the Plant is important basis for troubleshooting.
+The alarm meaning and troubleshooting are provided in 2.5 under Section II of
+Chapter II.
+
+1.2 查找指南
+1.2 Guidelines for Troubleshooting
+序       现象与问题
+                               可能的原因                                    检查与处理
+号     Phenomena and
+                             Possible causes                      Inspection and treatment
+SN       problems
+                                                      1.请电、仪人员检查。
+                          1.停电
+                                                      1. Request for power, inspection by instrument
+                          1. Power failure
+      装置自动停车                                          personnel.
+      Automatic                                       1.紧急停车。仪表人员检查，恢复控制系统运
+ 1
+      shutdown of         2.控制系统故障                    行。
+      plant               2. Fault of control         1. Emergency shutdown. Inspection by
+                          system                      instrument personnel, resume operation of the
+                                                      control system.
+                                                      1.样气未正常进气，调整样气流量。
+                                                      1. Sample gas is not fed normally; adjust the
+                                                      flow of the sample gas.
+                                                      2. 分析仪测量值发生漂移，定期标定。
+                          1.分析仪故障
+                                                      2. Measurement value of the analyzer drifts;
+                          1. Fault of           the   calibrate periodically.
+                          analyzer
+      产品气纯度低                                          3. 分析仪内部故障，检修分析仪，进行人工
+ 1    Low purity of the                               分析。
+      product gas                                     3. Internal fault of the analyzer; maintain the
+                                                      analyzer and perform manual analysis.
+                                                      1.减小原料气流量。
+                          2.原料气流量太大                   1. Reduce the flow of feed gas.
+                          2. Too large flow of        2. 原料气流量计指示有误，检修流量计。
+                          feed gas                    2. Indication of the feed gas flowmeter is
+                                                      wrong; maintain the flowmeter.
+                                                 - 47 -
+操作手册                                                                成都同创伟业新能源科技有限公司
+Operation Manual                                       Chengdu TCWY New Energy Technology Co., Ltd.
+                                                  3.     减少吸附时间。
+                                                  3.     Reduce the adsorption time.
+                         3.原料气温度太高
+                                                  1.降低原料气温度。
+                         3. Too high feed gas
+                                                  1. Reduce the feed gas temperature.
+                         temperature
+                                                  1.提高吸附压力。
+                         4.吸附压力太低
+                                                  1. Improve the adsorption pressure.
+                         4. Too low adsorption
+                                                  2. 减少吸附时间。
+                         pressure
+                                                  2. Reduce the adsorption time.
+                         5.吸附时间太长
+                                                  1.减少吸附时间。
+                         5.      Too     long
+                                                  1. Reduce the adsorption time.
+                         adsorption time
+                                                  1.有程控阀关闭不严，检查程控阀。
+                         6.吸附剂再生差
+                                                  1. Certain sequencing valve is not tightly
+                         6. Poor regeneration     closed; check the sequencing valve.
+                         performance        of
+                                                  2. 降低原料气处理量。
+                         adsorbent
+                                                  2. Reduce the handling capacity of feed gas.
+                         7.原 料 气 中 杂 质 含 量
+                                                  1.减少吸附时间。
+                         太高                       1. Reduce the adsorption time.
+                         7. High content of
+                                                  2. 降低原料气处理量。
+                         impurities in the feed
+                                                  2. Reduce the handling capacity of feed gas.
+                         gas
+                         1.程 控 阀 动 作 不 正 常
+                                                  检查电磁阀是否通电或卡死
+                         （有阀门故障报警）                Check whether the solenoid valve is powered
+                         1. The sequencing        on or jammed
+                         valve acts abnormally
+                                                  检查阀门驱动装置是否卡住
+                         (there is valve fault
+                                                  Check whether the valve actuator is jammed.
+                         alarm)
+                         2.程控阀内漏
+                                                  检修程控阀
+                         2. Internal leakage of
+                                                  Maintain the sequencing valve.
+      吸附塔的压力发            the sequencing valve
+      生异常变化，压            3.仪 表 空 气 压 力 低 于
+                                                  到现场检查实际仪表空气，要求其压力在
+      力曲线无规律。            低限
+                                                  0.4~0.7MPa。
+      Pressure of the    3. The pressure of
+ 3                                                Check the actual instrument air on the site, the
+      adsorption tower   the instrument air
+                                                  pressure of which is required to be
+      changes            less than the lower
+                                                  0.4~0.7MPa.
+      abnormally; the    limit
+      pressure curve     4.产品气升压不正常
+                                                  调整调节阀 20-HV-90188 或 20-PV-90054A
+      is irregular.      4. Repressurization
+                                                  Adjust the control valve HV0101 or 20-PV-
+                         by product gas is
+                                                  90054A
+                         abnormal
+                         5.解吸压力过高                 检查解吸气出口阀门是否被关闭
+                         5.       Too      high   Check whether the outlet valve of the desorbed
+                         desorption pressure      gas is closed
+                         6.吸附压力过高
+                                                  检查原料气压力
+                         6.       Too      high
+                                                  Check the pressure of the feed gas.
+                         adsorption pressure
+
+
+
+
+                                             - 48 -
+操作手册                                                               成都同创伟业新能源科技有限公司
+Operation Manual                                      Chengdu TCWY New Energy Technology Co., Ltd.
+
+                                   第二节          故障处理
+                              Section II Troubleshooting
+
+     变压吸附装置中的运转设备主要为控制仪表、程控阀门。控制仪表的故障处理请
+参考生产厂家说明书；由于变压吸附装置的程控阀门开关频率非常高，因而是变压吸
+附装置中最容易出故障的部分，其处理方法如下：
+     Running equipment in the pressure swing adsorption plant mainly includes the
+control instrument and sequencing valve. Refer to the manufacturer's manual for the
+troubleshooting of the control instrument; the switching frequency of the sequencing
+valve of the pressure swing adsorption plant is very high. Therefore, it is the part the
+most vulnerable to faults. Troubleshooting is as follows:
+     1) 程控阀门故障处理
+     1) Troubleshooting of sequencing valve
+
+              故        障                   产 生 原 因                            排 除方法
+                   Fault                     Causes                       Eliminating methods
+                                   主密封圈划伤                           更换密封圈
+             阀门内漏
+                                   Scratches on the main seal       Replace the seal ring
+     Internal leakage of valve
+                                   ring
+                                   轴密封松、损坏或老化                      压紧或更换密封填料
+             阀门外漏
+                                   Looseness, damage or            Tighten or replace the sealing
+     External leakage of valve
+                                   aging of shaft seal               filler
+                                   阀门驱动机构磨损                         更换相应部件机构
+                                   Abrasion of valve actuator       Replace corresponding
+         阀门开关不灵活
+                                                                    component and mechanism
+    Valve switch is not flexible
+                                   轴密封损坏                            更换密封填料
+                                   Damage of shaft seal             Replace the sealing filler
+                                   阀门驱动机构被卡                         清洗驱动机构
+            阀门不动作                  Valve actuator jammed            Clean valve actuator
+      Valve failure to actuate     阀门轴被卡                            清洗阀门轴
+                                   Valve shaft jammed               Clean valve shaft
+
+
+
+
+                                             - 49 -
+操作手册                                                          成都同创伟业新能源科技有限公司
+Operation Manual                                 Chengdu TCWY New Energy Technology Co., Ltd.
+
+                               第五章 安全规程
+
+                     Chapter IV Safety Regulations
+1.1 概要
+1.1 Summary
+变压吸附装置最大的危险来自爆炸性气体和有毒气体(如 H2、CH4、CO 及烃类)的泄漏、
+火灾与爆炸。因此，该装置中各部件的密封性是装置设计和运行中的最重要的问题。
+The biggest danger with the pressure swing adsorption plant comes from leakage of
+explosive gases and poisonous gases (such as H2, CH4, CO and hydrocarbons), fire
+and explosion. Therefore, sealing performance of all components of the Plant is the
+most important problem in the design and operation of the Plant.
+如果设备承受压力过大或对设备进行粗心大意的操作及维修都能使密封性能遭到破坏。
+如果设备遇到不利的因素，设备将承受过大的压力。这类因素包括：压力、温度、腐
+蚀或磨损，还有机械力、振动或热膨胀等。
+Excessive pressure on the equipment or careless operation and maintenance of the
+equipment can damage the sealing performance of the equipment. If the equipment
+encounters adverse factors, it will be under excessive pressure. These factors
+include: pressure, temperature, corrosion or abrasion, mechanical force, vibration, or
+thermal expansion.
+只要像压力、温度和流量这样的过程参数稳定在规定的范围内，操作过程才是安全的，
+也不会对环境造成危害。应严密的监视、记录和调整超出正常工况的较大误差。
+As long as the pressure, temperature, flow and other process parameters keep stable
+within the prescribed range, the operation process is safe, and will not do harm to the
+environment. Large errors beyond the normal operating condition shall be strictly
+monitored, recorded and adjusted.
+操作人员应记住，各种故障都可能导致操作失常，所以在可能发生严重后果的地方，
+应安装自动报警和联锁系统。
+Operators should keep in mind that all kinds of faults can lead to abnormal operation.
+Therefore, automatic alarming and interlocking systems shall be installed at the place
+where there may be serious consequences.
+全体操作人员必须经受良好的培训，已判明报警，并及时采取必要措施以免发生危险。
+All operators must be well trained. Necessary measures shall be taken in time after
+                                        - 50 -
+操作手册                                                          成都同创伟业新能源科技有限公司
+Operation Manual                                 Chengdu TCWY New Energy Technology Co., Ltd.
+an alarm is ascertained, to prevent danger.
+
+1.2 超压保护
+1.2 Overpressure protection
+装置内的所有设备通均常在一定压力下运行。这个压力通常由自动控制系统来保证。
+All equipment in the Plant often operates under a certain pressure. This pressure is
+usually guaranteed by an automatic control system.
+然而，一旦过程计算机、控制回路及公用设施故障，装置所不能承受的高压就有可能
+产生。因此，除报警和联锁系统外，还应安装安全泄放设备，以便保护操作人员和设
+备。
+However, if faults occur to the process computer, control circuit and public utility,
+unbearable high pressure may be generated to the Plant. Therefore, besides the
+alarming and interlocking systems, safety relief equipment shall also be installed, for
+the convenience of the operator and equipment.
+☆ 安全设计基础
+
+☆ Safety Design Basis
+──《石油化工企业设计防火规范》GB50160
+── Fire Prevention Code of Petrochemical Enterprise Design (GB50160)
+──《爆炸和火灾危险环境电力装置设计规范》GB50058
+── Code for Design of Electrical Installation in Explosive Atmospheres and Fire
+Hazard (GB50058)
+──《石油化工企业职业安全卫生设计规范》SH3047
+── Design Specification for Occupational Safety and Health in Petrochemical
+Industry (SH3047)
+──《工业企业噪声控制设计规范》GBH87
+── Code for Design of Noise Control of Industrial Enterprises (GBH87)
+──《职业性接触毒物危害程度分级》GB5044
+── Classification for Hazards of Occupational Exposure to Toxicant (GB5044)
+☆ 吸附床的保护
+
+☆ Protection of Adsorption Bed
+整个变压吸附装置的吸附塔通过安全阀释放高压而得到保护。而高压一般是由上游高
+压气源或外部―火源‖导致吸附床内气体膨胀而产生的。如果某只吸附床受到附近的火源
+
+                                        - 51 -
+操作手册                                                            成都同创伟业新能源科技有限公司
+Operation Manual                                   Chengdu TCWY New Energy Technology Co., Ltd.
+的热辐射，便可产生上述情况。这时应用消防水冷却该容器的表面，以防这个容器过
+长时间地遭受热冲击。
+The adsorption tower of the entire pressure swing adsorption plant is protected by
+release of high pressure via the safety valve. High pressure is generally generated by
+expansion of gases in the adsorption bed due to the high pressure air source
+upstream or external "fire source". Above situation may be produced if a certain
+adsorption bed is subject to thermal radiation from a nearby fire source. At this
+moment, fire water shall be used to cool the surface of the adsorption bed, to prevent
+thermal shock on the adsorption bed for an extremely long period of time.
+
+1.3 安全阀
+1.3 Safety valve
+     安全阀是一种由于阀的上游静压升高而自动泄压设备。其特性是阀门能迅速开启
+到最大开度。它通常用于泄放蒸汽，气体等介质。安全阀是所谓的全行程阀，在压力
+达到其设定值后，安全阀突然开启达到要求的全行程。
+     Safety valve is a kind of device that relieves pressure automatically due to
+increase in the static pressure upstream the valve. It is characterized by rapid
+opening to the maximum opening It is often used to release steam, gas and other
+media. The safety valve is called a full stroke valve, which suddenly opens for the
+required full stroke after the pressure reaches its setting value.
+
+                   ※ ※※※※※严禁堵塞安全阀※※※※※※
+
+    ※ ※ ※ ※ ※ ※ It is strictly prohibited to block the safety valve ※ ※ ※ ※ ※ ※
+
+
+
+☆ 常规安全阀
+
+☆ Conventional safety valve
+一个常规（标准）的安全阀，有一个弹簧槽连通到阀门排放侧。阀门背压的改变直接
+影响操作性能（开启压力、关闭压力和泄放量）。排放火炬系统的常规安全阀必须密封
+良好，也就是排放口、气孔都必须堵死，阀杆必须填充密封。
+A conventional (standard) safety valve has a spring groove connected to the valve
+discharge side. Change in the back pressure of the valve directly affects its operation
+performance (opening pressure, closing pressure and relief amount). The
+conventional safety valve of the discharge flare system must be well sealed; in other
+
+                                          - 52 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+words, the discharge port and pore must be blocked, and the valve rod must be filled
+and sealed.
+☆ 安全阀的检修和维护
+
+☆ Maintenance of safety valve
+故障安全阀的拆卸要按照用户手册和制造厂家提供的说明进行。由于吸附床的安全阀
+没有备用的阀，如果这些安全阀其中之一必须更换，那么必须将上游阀和下游阀关死
+并上盲板才能拆卸。
+Failsafe valves shall be removed according to the user's manual and manufacturer's
+instructions. There is no spare valve for the safety valve of the adsorption bed. If any
+one of these safety valves must be replaced, upstream and downstream valves must
+be closed and equipped with blind plates before removing such safety valve.
+在火炬系统拆除或安装盲板时，应用塑料布封闭连接法兰面，并充入氮气。安全阀的
+具体检修详见生产厂家的安全阀操作和维护手册。
+When blind plates are removed from or installed for the flare system, plastic cloth
+shall be used to seal the surface of the connecting flange and nitrogen shall be filled.
+Details of maintenance of the safety valve are provided in the operation and
+maintenance manual provided by the manufacturer.
+
+1.4 火灾防护
+1.4 Fire Protection
+本装置处理的气体是可燃气体。只要它们贮存在密闭的容器(空气不可能进入的容器)，
+就没有发生火灾或爆炸的危险。这样的危险仅仅存在于下列情况之中：由于气体的泄
+漏、排放而导致易燃气体逸出或者有空气渗入容器之中。易燃气体只在一定浓度范围
+（燃烧极限）内燃烧。如果易燃气体在燃烧之前同空气混合，那么爆炸就会随之而来。
+氢气是最危险的气体之一，它与空气形成的爆炸混合浓度为 4～75（VOL），很低能
+量的火源，如看不见的火花和静电放电都能将空气与氢气的混合气点燃。
+Gases handled in the Plant are combustible gases. There will be no risk of fire or
+explosion as long as they are stored in airtight vessels (vessels in which air cannot
+enter). Such a risk exists only in the following cases: inflammable gases escape due
+to leakage and discharge or air seeps into the vessel. Inflammable gases only burn
+within a certain concentration range (combustion limit). If inflammable gases mix with
+air before burning, then explosion will occur. Hydrogen is one of the most dangerous
+gases. It mixes with air to form an explosive mixture concentration of 4~75 (VOL).
+                                         - 53 -
+操作手册                                                          成都同创伟业新能源科技有限公司
+Operation Manual                                 Chengdu TCWY New Energy Technology Co., Ltd.
+Even fire source with very low energy (for example, invisible sparks and electrostatic
+discharge) can ignite a mixture of air and hydrogen.
+☆ 易燃混合气的预防
+
+☆ Prevention of inflammable gas mixture
+人们已经知道易燃混合物的燃烧源是多种多样的。但是，在许多场合，燃烧的真正原
+因尚未查明。因此，不可能完全排除燃烧源的存在。预防易燃混合气的形成是防止火
+灾、爆炸的最重要的保护措施。
+It is already known that the sources of combustion of inflammable mixtures are
+varied. However, in many cases, the true cause of the combustion has not been
+ascertained. Therefore, it is impossible to rule out the source of combustion
+completely. Preventing the formation of inflammable gas mixture is the most
+important protective measure against fire and explosion.
+对于变压吸附装置的运行，下列安全预防措施是非常重要的。
+The following safety precautions are very important for the operation of the pressure
+swing adsorption plant.
+对装置区的空气应进行周期性的监测，一旦检测到泄漏应立即采取控制措施，并尽可
+能迅速地补救这些泄漏点。必须定期地检查阀的填料箱，因为那里是发生气体泄漏最
+频繁的部位之一，如果不可能立即维修，那么必须使泄漏管线及设备停止运行。考虑
+到火灾和爆炸的危险，采取时务必谨慎从事。
+Periodic monitoring shall be performed on the air in the Plant area. Control measures
+shall be taken immediately once leakage is detected. And these leakage points shall
+be remedied as quickly as possible. The stuffing box of the valve shall be checked on
+a regular basis, as it is one of the places where gas leakage happens the most
+frequently. Leaked pipelines and equipment must stop running if immediate
+maintenance is impossible. Considering the danger of fire and explosion, it shall be
+prudent to take control measures.
+在进行维修和检查时，应小心谨慎。在维修工作开始之前，容器的出入口管线或相关
+的管线必须隔断。
+Care should be taken during the maintenance and inspection. Before the
+maintenance starts, the inlet and outlet pipelines of the vessel or related pipelines
+shall be cut off.
+在安装和拆卸盲板之前，要确保所有管线泄压。对于低于常压的管线只有在特殊的情
+况下才可安装或拆除盲板。但要极其谨慎，必须安装带有明显警告标记的盲板法兰。
+                                        - 54 -
+操作手册                                                             成都同创伟业新能源科技有限公司
+Operation Manual                                    Chengdu TCWY New Energy Technology Co., Ltd.
+Prior to the installation and removal of the blind plate, it shall ensure that the pressure
+of all pipelines is relieved. Installation or removal of blind plates of pipelines below the
+normal pressure can only be performed under special circumstances. However, it
+shall be done with utmost care. Blind flanges with clear warning signs must be
+installed.
+此外，制作一张能表明已安装的全部盲板清单是十分必要的。在工作结束后，要对再
+次已经拆除的盲板作上记号，在装置再次投入运行之前，确保彻底拆除全部盲板。
+Moreover, it is absolutely necessary to make a list which can indicate all the blind
+plates installed. At the end of the work, marks shall be made on the blind plates that
+have been removed. Before the Plant is put into operation again, it shall ensure that
+all blind plates are removed completely.
+在检修前，为了置换所有的易燃气体，必须用氮气吹扫设备和管线，吹扫进行期间应
+进行气体采样。要连续吹入氮气，直到检查结果表明设备和管道中没有易燃气体为止。
+Before the maintenance, nitrogen shall be used to purge the equipment and pipeline
+to replace all inflammable gases. Gas sampling shall be performed during the
+purging. Nitrogen shall be blown in a continuous way, till the inspection result
+indicates that there is no inflammable gas in the equipment and pipe.
+☆ 预防火源
+
+☆ Prevention of source of ignition
+在装置区内动火和吸烟是绝对禁止的。如果必须在装置运行时动火，那么必须使用无
+火花工具。必须排除一切静电火源。不允许穿钉子鞋进入装置。所有电气设备和机械
+设备（如电机、变压器、照明、手提灯、电动工具、电加热器、电插座、测量仪表、
+信号系统、变送仪表等）必须符合根据预防爆炸事故发生的规则制定的要求，这些要
+求也适应于辅设管线、电缆的明沟、地沟。在这些地方气体混合物也可能形成。
+Fire work and smoking in the Plant area are absolutely prohibited. If fire work is
+required while the Plant is operating, non-sparking tools shall be used. All
+electrostatic ignition sources must be eliminated. It is not allowed to enter the Plant
+with nail shoes. All electrical and mechanical equipment (such as motor, transformer,
+lighting, portable lamp, electric tool, electric heater, electric socket, measuring
+instrument, signal system, transmitter instrument) must meet requirements
+formulated according to the rules to prevent explosion accidents. These requirements
+are also applicable to burial of pipelines, open cable trenches and ditches. Gas
+mixtures may also form at these places.
+                                           - 55 -
+操作手册                                                             成都同创伟业新能源科技有限公司
+Operation Manual                                    Chengdu TCWY New Energy Technology Co., Ltd.
+☆ 消防设施
+
+☆ Fire protection equipment
+为扑灭刚刚开始燃烧的火焰，手提式灭火器应放置在阀滑架上，灭火剂应选用化学干
+粉型灭火剂。
+To extinguish a fire that has just begun to burn, a portable extinguisher should be
+placed on the valve rack. Chemical dry powder extinguishing agent should be used.
+消防水应能使靠近火源的容器冷却。火灾报警按钮操作站必须安设在装置周围的重要
+场所，以便在操作人员离开装置时能很容易按到它们。
+Fire water shall cool down vessels close to the fire. The fire alarm button operation
+station must be set at an important place around the Plant, so that operators can
+easily press buttons when they leave the Plant.
+灭火器和报警仪表必须定期检查，以确保随时可用。
+Fire extinguishers and alarm instruments must be checked regularly, to ensure that
+they are always in a ready-to-use state.
+建议制订一个事故预防计划，这个计划应详细地明在紧急情况下，消防队和操作人员
+所采取的措施和分工。
+It is suggested making an accident prevention plan which shall specify measures to
+be taken by and division of labor of the fire brigade and operators in case of an
+emergency.
+消防队和操作人员应经常进行联合消防演习，让消防队全面了解在装置中可能遇到的
+危险是十分必要的。
+The fire bridge and operators shall often receive joint fire drill. It is quite necessary to
+make the fire bridge to be fully aware of possible dangers in the Plant.
+☆ 火灾情况下采取的措施
+
+☆ Measures to be taken in case of fire
+注意：
+Notes:
+当地消防员和每个操作人员都必须熟悉这些措施。
+Local firemen and operators must be familiar with these measures.
+在装置开车前，对本章内容必须进行讨论和实际训练。
+Prior to plant startup, contents in this chapter must be discussed and practiced.
+氢气火焰是不可见的，每次产生的可见现象是由空气中的杂质及热浪造成的。氢气燃
+
+                                           - 56 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+烧只可以通过泄漏气流的噪声觉察到。
+Hydrogen flame is invisible. Invisible flame generated each time is caused by
+impurities in the air and heat waves. Hydrogen combustion can only be perceived by
+the noise of the leakage flow.
+当发生火灾时，采取的措施顺序如下：
+In case of a fire, the following measures shall be taken successively:
+1.   立即通知消防部门并报警。
+1.   Notify the fire department and give an alarm.
+2.   向火灾现场全体人员发出警告，并立即疏散人群。
+2.   Sound a warning for all personnel at the scene of the fire and evacuate the
+crowd immediately.
+3.   让变压吸附装置停止运行。
+3.   Shut down the pressure swing adsorption plant.
+4.    如果有可能，关闭进料、产品及尾气管线的截止阀。再有可能的话，打开每个吸
+      附床的旁路阀，使气流降压进入火炬系统。
+4.    Close the globe valve on the feed, product and exhaust lines if possible. And
+      open the bypass valve of each adsorption bed if possible, to depressurize the
+      gas flow and make it enter the flare system.
+5.   不要立即扑灭（氢气）火焰！
+5.   Do not extinguish the (hydrogen) flames immediately!
+因为：流经热表面的连续气流再次被点燃的危险（即爆炸危险）更大！
+Because: re-ignition of continuous flow of air over a hot surface will bring about even
+greater danger (namely explosion)!
+或多或少控制气体燃烧，要比形成一大团性混合物安全得多。
+It is safer to control gas combustion more or less than to form a mass of mixture.
+6.   用大量水冷却靠近火源的容器和管道的表面。
+6.   Cool down the surface of the vessel and pipe close to the source of ignition with
+plenty of water.
+7.   等待易燃气体停止燃烧以及火焰被扑灭为止。
+7.   Wait till the inflammable gas stops burning and flame is extinguished.
+
+
+
+
+                                         - 57 -
+操作手册                                                            成都同创伟业新能源科技有限公司
+Operation Manual                                   Chengdu TCWY New Energy Technology Co., Ltd.
+
+1.5 进入容器前的安全准备工作
+1.5 Safety Preparations Before Entering the Vessel
+      1. 泄压：将相关容器中的介质向火炬系统排放，将容器的压力泄至常压。
+      1. Pressure relief: discharge media in related vessel to the flare system, and
+           relieve pressure of the vessel to normal pressure.
+      2. 隔离：在进入该容器前，应将该容器与仍然含有介质气体的装置隔离开来。
+           隔离时，必须将与容器连接的管件拆除或者加上盲板隔离。用双截止阀关闭
+           隔断，两阀之间的排放口打开向大气中排放进行隔离也可以。
+      2. Isolation: before entering the vessel, the vessel shall be isolated from the
+           Plant still containing gaseous media. During the isolation, fittings connected
+           to the vessel must be removed or isolated with blind plates. They can also
+           be isolated with double globe valves, by opening the discharge outlet
+           between both valves to discharge gas to the atmosphere.
+      3. 氮气置换：在该容器隔离之后，在允许打开容器之前，很有必要用氮气将容
+           器向火炬系统置换。将所有的有毒气体和可燃气体置换出去。
+      3. Nitrogen replacement: after this vessel has been isolated and before it is
+           allowed to be opened, it is quite necessary to replace the vessel with
+           nitrogen towards the flare system. All the toxic and combustible gases shall
+           be replaced.
+      4. 空气置换：氮气置换完成后必须再用空气进行彻底的二次置换直到气体取样
+           检测结果合格为止。
+      4. Air replacement: after nitrogen replacement is completed, thorough
+           secondary replacement with air must be performed, till the gas sampling
+           test result is conforming.
+
+1.6 其它安全措施
+1.6 Other Safety Measures
+为了在装置中进行检查、维护和维修工作，必须办理工作票，工作票应包括：简要的
+工作内容，有关的安全措施，要求保护的设备以及必要的气体分析结果等内容，并且
+必须经过维修负责人、责任操作人员和班组长签字。
+Work order must be obtained for the inspection, maintenance and repair of the Plant,
+which shall include brief job description, related safety measures, equipment to be
+
+                                          - 58 -
+操作手册                                                           成都同创伟业新能源科技有限公司
+Operation Manual                                  Chengdu TCWY New Energy Technology Co., Ltd.
+protected and results of necessary gas analysis, and shall be signed by the
+maintenance supervisor, responsible operator and team leader.
+☆ 安全带、安全帽
+
+☆ Safety belts and safety helmets
+为了防止进入容器内工作的人员坠落和稳妥地保护他，工作人员必须系上合适的安全
+带，安全带连接绳子，绳子必须由容器外的至少两个人把握。进入界区必须带安全帽
+To prevent personnel entering the vessel from falling and reliably protect their
+personal safety, the personnel must wear appropriate safety belts, which are
+connected to a rope held by at least two persons outside the vessel. Personnel
+entering the battery limit must wear safety helmets.
+☆ 照明措施
+
+☆ Lighting measures
+     充分的照明可以使任何工作都易于进行。尤其在恶劣的条件下，它能起到决定作
+用。所有照明设备均应防爆。
+     Sufficient lighting makes any work easier. It plays a decisive role in harsh
+conditions. All lighting equipment shall be explosion-proof.
+
+
+
+
+                                         - 59 -
+                                                                        项目编号
+                                                                                                   TC2115
+                                                                        Project No.
+                                                                        文件编号
+                                                                                           TC2115-10-0002~03
+                                                                        Doc. No.
+
+
+
+
+                                              PSA UNIT
+                                             变压吸附装置
+
+
+
+                       MAINTENANCE INSTRUCTION
+                               维护手册
+
+
+
+
+ Rev.          Date              DESCRIPTION                     PREP.                CHKD.                 APPR.
+This document, including the information contained herein, is intellectual property of Chengdu TCWY New Energy
+Technology Co., Ltd. and is not allowed to be duplicated or present to the third party unless with TCWY’s permission.
+1. General 工程概况
+
+Project 工程名称: PSA UNIT for New PTA Complex Project
+Location 建设地点: Adana, Turkey
+
+
+2. Maintenance Instructions 维护说明
+
+1) For the maintenance of single equipment and instrument, refer to the instruction
+     book of each equipment and instrument. 单体设备、仪器仪表的维护见各个设
+     备、仪器仪表的说明书；
+
+2)   During prolonged shut-down of the PSA UNIT, nitrogen with purity 99.9% must
+     be used to replace the gas in the adsorption tower. And keep the pressure of
+     nitrogen to be 0.2~0.4MPa to prevent any air entering the adsorption tower. PSA
+     吸附塔内的吸附剂，在长期停车时需要用 99.9%氮气置换，同时利用氮气保
+     持压力 0.2~0.4MPa。以免空气进行吸附塔内。
+
+3) The quality of instrument air must meet the requirement and the piping must be
+     purged and clean to avoid any damage of solenoid valve and failure. 仪表空气品
+     质必须满足使用要求，管道必须吹扫干净。否则会造成电磁阀故障；
+
+4)   The sealing part of pneumatic on/off valves should be replaced every 2~3 years.
+     气动切断阀的密封件建议 2~3 年更换一次；
+
+5)   The adsorbent should be replaced every 3 years. 吸附剂建议 3 年更换一次；
+

@@ -1,0 +1,337 @@
+                                               New PTA Complex Project
+
+
+          CONTRACTOR PROJECT No.                   10330              UNIT
+
+
+PURCHASE ORDER No.            1033002100                              EQUIPMENT: X-1370
+
+
+REVIEW RESPONSE BY CONTRACTOR:
+
+CONTRACTOR review and comments do not indicate either responsibility or liability for accuracy and completeness of this document or
+alter any contractual terms and conditions:
+
+
+
+
+         REJECTED                                  REVIEWED WITH MINOR COMMENTS                        REVIEW WITHOUT COMMENTS
+
+
+
+         FOR INFORMATION                           REVIEWED WITH MAJOR COMMENTS
+
+
+         VOID                                      REVIEWED AS BUILT
+
+
+                                                                                             DATE: 11-feb-2022
+
+
+VENDOR IDENTIFICATION:          TECNICAS REUNIDAS, S.A.
+
+
+DOCUMENT TITLE: BURNERS: API DATASHEET - X-1370
+
+
+VENDOR DOCUMENT No: A4-33208-PRO-017                                         REV:     B    VDDR CODE: HDD-0012
+
+
+TR DOCUMENT No.:        V-1033002100-X-1370-0006                             REV: B
+
+
+
+
+                                              This document is property of Técnicas Reunidas.
+
+                               Its reproduction without previous permission in writing is strictly forbidden.
+                                                                                                  DATA SHEET FOR
+                                                                                                     BURNERS
+                                                                                Job No.               Document No.               Item No.
+                                                                                 33208                33208-PRO-017           E-1371 BURNER
+1    PURCHASER/OWNER: SASA                                                           SERVICE: STEAM REFORMER FURNACE
+2    MANUFACTURER:    TR-TECNICAL                                                    LOCATION: ADANA, TURKEY
+3
+4 Type Of Heater                                                                          CIRCUNFERENCIAL CYLINDRICAL REFORMER
+5 Altitude Above Sea Level                                                 m                          NATURAL GAS
+6 Air Supply:
+7    Ambient / Preheated Air /Gas Turbine Exhaust                                                          Ambient
+8    Temperature,           (Min / Normal / Max)                          ºC                             -8 / 20 / 44
+9    Relative Humidity ,    (Min / Normal / Max)                           %                              - / 65 / 99
+10 Draft Type: Forced / Natural / Induced                                                                 NATURAL
+11 Draft Available,    At Heater Roof:                                mmWC                              20 at design
+12                     Across Plenum:                                 mmWC                                      -
+13 Required Turndown                                                                        1:5 PSA OFF GAS / 1:10 NATURAL GAS                B
+14 Burner Wall Lining Thickness                                          mm                                   250
+15 Heater Casing Thickness                                               mm                                    10
+16 Radiant Chamber Height                                                mm                                  8900
+17 Radiant Box Dimensions / Tube Circle Diameter                         mm                              2497 / 2090
+18                                                                   BURNER DATA
+19 Manufacturer                                                                         LANEMARK COMBUSTION ENGINEERING LTD                   B
+20 Type Of Burner                                                                     INDUCED DRAFT, GAS ONLY, LOW NOX BURNER
+21 Model / Size                                                                                        HC-260                                 B
+22 Direction Of Firing                                                                                UP FIRED
+23 Location ( Roof / Floor / Sidewall )                                                                FLOOR
+24 Number Required                                                                                      ONE
+25 Minimum Distance Burner Centerline:
+26    To Tube CL ( Horizontal / Vertical )                               mm                              1045 / -
+27    To
+       ToAdj.
+           Adjacent
+               Burner
+                    Burner
+                      CL ( Horizontal
+                            Center Line
+                                      / Vertical
+                                         ( Horizontal
+                                                 )    / Vertical )       mm                                N.A.
+28    To
+       ToUnshielded
+           UnshieldedRefractory
+                      Refractory(Horizontal/
+                                  ( Horizontal Vertical)
+                                                / Vertical )             mm                              - / 8900
+29 Burner Circle Diameter                                                mm                                   -
+30 Pilots:
+31    Number Required                                                                                       ONE
+32     Type                                                                                     CONTINUOUS SELF-INSPIRING
+33     Ignition Method                                                                    FIXED ELECTRIC SPARKING (IGNITION ROD)
+34     Fuel                                                                                            NATURAL GAS
+35     Fuel Pressure                                                 kg/cm2g                               0.7 (2)                            B
+36     Capacity                                                        kcal/h                    19000 min at 0.7kg/cm2g (2)
+37                                                            OPERATING DATA (7)                                                              B
+38 Fuel                                                                                                    GAS
+39 Heat Release (HR) Per Burner,(LHV)                                 Gcal/h
+40   Design                                                                                     1.052 (PSA) + 1.090 (RFG)
+41    Normal                                                                                    1.052 (PSA) + 0.908 (RFG)
+42    Minimum                                                                                   0.21 (PSA) + 0.109 (RFG)
+43 Excess Air @ Design Heat Release,                                      %          10% (DESIGN) / 10% NORMAL / 85% TURNDOWN                 B
+44 Air Temperature                                                       ºC                            -8 / 20 / 44
+45 Draft Loss,                                                        mmWC                                  (1)
+46    Design                                                                                               28.0
+47    Normal                                                                                              21 (2)                              B
+48    Minimum                                                                                              2 (2)                              B
+49 Fuel Pressure Required                                            kg/cm2g      0.15 PSA OFF GAS / 2.0 NATURAL GAS @ DESIGN HR (2)          B
+50 Flame Length/Diameter @ Design HR                                      m                          3.5 / 0.85 (6)(7)                        B
+51 Atomizing Medium / Oil Ratio                                                                            N.A.
+52 Notes:
+53
+54
+55
+56
+57
+
+
+
+
+      B     26/01/22            REVISED                       RAN                    MAS                   ABP
+      A     10/06/21          FOR APROVAL                     RAN                    MAS                   ABP
+     Rev.     Date             Description                     By                Thermal SPV.          Project SPV.     Pg.      2   of   5
+                                                                                           DATA SHEET FOR
+                                                                                              BURNERS
+                                                                       Job No.                    Document No.                    Item No.
+                                                                        33208                     33208-PRO-017                E-1371 BURNER
+1                                                   GAS FUEL CHARACTERISTIC
+                                                                    PSA TAIL GAS   PSA TAIL GAS    PSA TAIL GAS   PSA TAIL GAS       NATURAL
+2 Fuel Type
+                                                                      (DESIGN)      (NORMAL)      (TURNDOWN)        (MAX H2)           GAS
+3 Heating Value (LHV)                                     kcal/kg      1783           1747           1819            2267             11281       B
+4 Specific Gravity (Air=1.0)                                           0.771          0.733          0.675           0.647            0.602
+5 Molecular Weight                                                     22.29          21.18          19.51           18.70            17.40       B
+6 Fuel Temperature @ Burner (Min/Norm/Max)                  ºC         37.02          33.43          32.69           35.19            17.23       B
+7 Fuel Pressure: Available @ Burner at design HR       kg/cm2g       0.138 (2)      0.147 (2)       0.15 (2)       0.099 (2)          2.0 (2)     B
+8 Fuel Gas Composition                                  % mole
+9                 NITROGEN                                             1.28            12.63          1.03           8.51              2.55       B
+10                WATER                                                1.65            1.02           1.09           0.94              0.00       B
+11                HYDROGEN                                             44.68           42.90         55.87           50.37             0.00       B
+12                CARBON MONOXIDE                                      4.90            14.42          2.09           11.31             0.00       B
+13                CARBON DIOXIDE                                       41.99           28.04         39.02           26.11            0.362       B
+14                METHANE                                              5.50            0.77           0.89           2.62             92.27       B
+15                OXYGEN                                               0.00            0.01           0.00           0.01              0.00
+16                ETHANE                                               0.00            0.00           0.00           0.00              3.42
+17                PROPANE                                              0.00            0.00           0.00           0.00             1.013
+18                ISOBUTANE                                            0.00            0.00           0.00           0.00             0.192
+19                N-BUTANE                                             0.00            0.00           0.00           0.00             0.033
+20                HELIUM                                               0.00            0.00           0.00           0.00              0.00
+21                ISOPENTANE                                           0.00            0.00           0.00           0.00             0.064
+22                N-PENTANE                                            0.00            0.00           0.00           0.00             0.047
+23                HEXANE                                               0.00            0.00           0.00           0.00             0.047
+24                METHYL-AC                                            0.00            0.15           0.00           0.10              0.00
+25                P-XYLENE                                             0.00            0.02           0.00           0.01              0.00
+26                TOLUENE                                              0.00            0.01           0.00           0.00              0.00
+27                METHANOL                                             0.00            0.05           0.00           0.03              0.00       B
+28
+29
+30                                                 LIQUID FUEL CHARACTERISTIC
+31 Fuel Type
+32 Heating Value (Lhv)                                    kcal/kg
+33 Specific Gravity   @ 15ºC              ºC
+34 H / C Ratio (By Weight)
+35 Viscosity            @                 ºC                 cp
+36                      @                 ºC                 cp
+37 Vanadium                                             ppmwt
+38 Potasium                                             ppmwt
+39 Sodium                                               ppmwt
+40 Nickel                                               ppmwt
+41 Nitrogen                                             ppmwt
+42 Sulfur                                                  % wt
+43 Ash                                                  ppmwt
+44 Ccr                                                     % wt
+45 Distillation: Astm Initial Boiling Point                  ºC
+46                 Astm Mid-Point                            ºC
+47                 Astm End Point                            ºC
+48 Fuel Temperature @ Burner                                 ºC
+49 Fuel Pressure: Available @ Burner                   kg/cm2g
+50 Atomizing Medium: Air / Steam / Mechanical
+51 Notes:
+52
+53
+54
+55                   Pressure, (Min/Nor/Max)
+56
+57
+
+
+
+
+      B     26/01/22            REVISED             RAN                     MAS                        ABP
+      A     10/06/21          FOR APROVAL           RAN                     MAS                        ABP
+     Rev.     Date             Description           By                 Thermal SPV.               Project SPV.        Pg.       3    of      5
+                                                                                                DATA SHEET FOR
+                                                                                                   BURNERS
+                                                                           Job No.                  Document No.                   Item No.
+                                                                            33208                   33208-PRO-017               E-1371 BURNER
+1                                                       MISCELLANEOUS (4)
+2 Burner Plenum:          Common / Integral                                                     INTEGRAL
+3                         Material                                                      C.STEEL EN10025-2 S275JR                                   B
+ 4                        Plate Thickness                 mm                5mm PLATES & MOUNTING / 3mm BODY & DUCT (2)                            B
+ 5                        Internal Insulation                              BACK & CLOSURE PLATE - MINERAL WOOL 100 kg/m3 (2)                       B
+ 6 Inlet Air Control:     Damper Or Registers                                                  DAMPER (5)
+ 7                        Mode Of Operation                                          MANUAL, SPRING LOCKABLE TYPE
+ 8                        Leakage                             %                                     <3
+ 9 Burner Tile: Composition                                                           min 60% Al2O3 (BURNER TILE)
+10                Minimum Service Temperature                 ºC                                 min 1650
+11 Noise Specification                                                               85 dBA @ 1 m FROM EQUIPMENT                                   B
+12 Attenuation Method                                                      BACK & CLOSURE PLATE - MINERAL WOOL 100 kg/m3 (2)                       B
+13 Painting Requirements                                           SA2 1/2, 50-75 INORGANIC ZINK, 2 X 25 AIR DRY SILICON AL, GREY WHITE RAL 9002   B
+14 Ignition Port:         Size / No.                                                                2" / ONE                                       B
+15 Sight Port:            Size / No.                                                                2" / ONE                                       B
+16 Flame Detection:       Type                                                                           -
+17                        Number                                                                         -
+18 Scanner Connection:       Size / No.                                                               N.A.
+19 Safety Interlock System For Atomizing Medium & Oil                                                 N.A.
+20 Performance Test Required (Yes Or No)                                                               YES
+21                                               EMISSION REQUIREMENTS (7)                                                                         B
+22 FIREBOX BRIDGEWALL TEMPERATURE                             ºC                                1022.8 - 888.1 (7)                                 B
+23
+24 NOx                                              mg/Nm3                                           200
+25 CO                                               mg/Nm3                                           100
+26 Particulates (PM10)                              mg/Nm3                                            5
+27 SOx                                              mg/Nm3                                          35 (3)
+28 VOC / UHC                                        mg/Nm3                                         20 / 10
+29 H2S                                              mg/Nm3                                            5
+30 Dioxins and Furans                             ngTEC/Nm3                                          0.1
+31 Corrected To                                                                                3% O2 (Dry Basis)
+32
+33 Notes:
+34
+35
+36
+37
+38
+39
+40
+41
+42                 Pressure, (Min/Nor/Max)
+43                 Pressure, (Min/Nor/Max)
+44                 Pressure, (Min/Nor/Max)
+45                 Pressure, (Min/Nor/Max)
+46                 Pressure, (Min/Nor/Max)
+47                 Pressure, (Min/Nor/Max)
+48                 Pressure, (Min/Nor/Max)
+49                 Pressure, (Min/Nor/Max)
+50                 Pressure, (Min/Nor/Max)
+51                 Pressure, (Min/Nor/Max)
+52                 Pressure, (Min/Nor/Max)
+53                 Pressure, (Min/Nor/Max)
+54                 Pressure, (Min/Nor/Max)
+55                 Pressure, (Min/Nor/Max)
+56                 Pressure, (Min/Nor/Max)
+57                 Pressure, (Min/Nor/Max)
+
+
+
+
+      B     26/01/22         REVISED                    RAN                      MAS                      ABP
+      A     10/06/21       FOR APROVAL                  RAN                      MAS                      ABP
+     Rev.     Date          Description                  By                  Thermal SPV.             Project SPV.        Pg.    4    of    5
+                                                                                     DATA SHEET FOR
+                                                                                        BURNERS
+                                                                    Job No.             Document No.                      Item No.
+                                                                     33208              33208-PRO-017                  E-1371 BURNER
+1     NOTES:
+2    (1) BURNER VENDOR GUARANTEES BURNER EXCESS AIR, HEAT RELEASE, FUEL PRESSURES, AIR SIDE DRAFT LOSS ACROSS
+3        BURNER FLAME LENGHT, FLAME DIAMETER AND EMISSIONS AT BOTH DESIGN AND NORMAL HEAT RELEASE.
+4    (2) CONFIRMED BY VENDOR (LANEMARK COMBUSTION ENGINEERING LTD).                                                                    B
+5    (3) SOX EMISSION ARE OUT OF GUARANTEE SINCE THESE ARE STOICHIOMETRICALLY RELATED TO SULFUR COMPOUNDS
+6        IN THE FUELS AND THE EQUILIBRIUM CONDITION IN THE FURNACE.
+7    (4) BURNER TIPS AND RISERS SHALL BE REMOVABLE WHILE REFORMER IS IN OPERATION.
+8    (5) DAMPER ASSEMBLY, COMPLETE WITH SELF-LOCKING HANDLE & POSITION INDICATOR.
+9    (6) BURNER VENDOR PROVIDES AND GUARANTEES FLAME LENGTH AT DESIGN AND NORMAL HEAT RELEASE.
+10   (7) BURNER PERFORMANCE AND EMISSIONS SHALL BE GUARANTEED FOR THE FOLLOWING CASES AS WELL AS BURNER                                B
+11       NORMAL AND DESIGN HEAT RELEASE CASES:                                                                                         B
+12                                                                                                                                     B
+13                                                REFORMER        REFORMER     REFORMER H2 MAX NATURAL GAS ONLY                        B
+            REFORMER OPERATIONAL CASES
+14                                               NORMAL CASE   TURNDOWN CASE   PRODUCTION CASE      CASE                               B
+15                      T radiant section, ºC        901           888.2            944.6                     -                        B
+16          Heat Release Natural Gas, Gcal/h        0.339          0.521            0.161                  1.180                       B
+17          Heat Release PSA Off Gas, Gcal/h        0.598          0.354            1.051                     0                        B
+18                Total Heat Release, Gcal/h        0.937          0.875            1.213                  1.180                       B
+19                            Excess of air, %       50             50               35                    10 - 35                     B
+20                           Flame lenght, m        ≤ 2.5          ≤ 2.5            ≤ 3.0                   ≤ 4.0                      B
+21                        Flame diameter, m         ≤ 0.7          ≤ 0.7            ≤ 0.8                   ≤ 0.9                      B
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+
+
+
+
+      B     26/01/22           REVISED                  RAN              MAS                    ABP
+      A     10/06/21         FOR APROVAL                RAN              MAS                    ABP
+     Rev.     Date            Description                By          Thermal SPV.           Project SPV.         Pg.   5   of   5
+

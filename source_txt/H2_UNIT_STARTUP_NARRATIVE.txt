@@ -1,0 +1,1843 @@
+                                               New PTA Complex Project
+
+
+          CONTRACTOR PROJECT No.                   10330              UNIT
+
+
+PURCHASE ORDER No.            1033002100                              EQUIPMENT: X-1370
+
+
+REVIEW RESPONSE BY CONTRACTOR:
+
+CONTRACTOR review and comments do not indicate either responsibility or liability for accuracy and completeness of this document or
+alter any contractual terms and conditions:
+
+
+
+
+         REJECTED                                  REVIEWED WITH MINOR COMMENTS                    x REVIEW WITHOUT COMMENTS
+
+         FOR INFORMATION                           REVIEWED WITH MAJOR COMMENTS
+
+
+         VOID                                      REVIEWED AS BUILT
+
+
+                                                                                             DATE:   15-dec-2022
+VENDOR IDENTIFICATION:          TECNICAS REUNIDAS, S.A.
+
+
+DOCUMENT TITLE: H2 UNIT START-UP NARRATIVE - X-1370
+
+
+VENDOR DOCUMENT No: A4-33208-PRO-024                                         REV:     00   VDDR CODE: DES-0003
+
+
+TR DOCUMENT No.:        V-1033002100-X-1370-0277                             REV: C
+
+
+
+
+                                              This document is property of Técnicas Reunidas.
+
+                               Its reproduction without previous permission in writing is strictly forbidden.
+         A4-33208-PRO-024
+         Rev. 00
+         H2 UNIT START-UP NARRATIVE
+
+
+
+
+                                A4-33208-PRO-024
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+
+ 00   02/11/2022   AEL/RAN/        GML         EAC     Issued For      Software Fat Test
+                        DUR                          Construction    comments included
+  B     13/09/22   AEL/RAN/        GML         EAC      Issued for     Client comments
+                        DUR                              Approval               included
+ A    08/07/2022   AEL/RAN/        GML         EAC      Issued for
+                        DUR                              Approval
+Rev    Date        Done       Check’d.   Approv’d    Description           Notes
+
+
+
+                               X-1370. H2 PRODUCTION UNIT
+                              A4-33208-PRO-024
+                              Rev. 00
+                              H2 UNIT START-UP NARRATIVE
+
+
+
+CONTENTS
+1         GENERAL ................................................................................................................................3
+
+2         PREPARATION FOR START UP ............................................................................................3
+
+3         LEAK TESTING .......................................................................................................................4
+
+4         CATALYST LOADING .............................................................................................................5
+
+5         CHEMICAL LOADING .............................................................................................................5
+
+6         NITROGEN PURGING .............................................................................................................5
+    6.1      Natural gas from BL to the burner .......................................................................................5
+    6.2      Natural gas from BL to process-steam mixing tee ..............................................................7
+    6.3      Process system from the process-steam mixing tee to the PSA inlet .................................8
+    6.4      PSA offgas from double block to burners ............................................................................9
+    6.5      PSA System ......................................................................................................................10
+
+7       START-UP ..............................................................................................................................11
+    7.1    Boiler feed water and steam system preparation ..............................................................11
+    7.2    Nitrogen circulation ............................................................................................................12
+    7.3    Steam Reformer Start up...................................................................................................14
+      7.3.1     Introduction ................................................................................................................14
+      7.3.2     Lamps and Pushbutton on Reformer Local Panel .....................................................15
+      7.3.3     Preparation for Reformer start up – Manual Actions .................................................16
+      7.3.4     Preparation for Reformer start up – Logic Actions ....................................................17
+      7.3.5     Start ID Fan, C-1372A/B ............................................................................................17
+      7.3.6     Firebox Purging .........................................................................................................18
+      7.3.7     Pilot Ignition ...............................................................................................................20
+      7.3.8     Burner Lighting ..........................................................................................................21
+    7.4    Steam generation ..............................................................................................................24
+    7.5    Steam Reformer warm-up .................................................................................................24
+      7.5.1     Warm-up with Nitrogen ..............................................................................................24
+      7.5.2     Process steam introduction to Reformer ...................................................................26
+    7.6    Feedstock (Natural Gas) introduction to Reformer. ..........................................................27
+    7.7    Steam Reformer Catalyst Reduction .................................................................................30
+    7.8    HTS Catalyst reduction......................................................................................................31
+    7.9    Preparation for start-up of PSA Unit ..................................................................................32
+    7.10    Start-up of PSA Unit........................................................................................................32
+    7.11    Establishing Hydrogen Product Export ...........................................................................33
+    7.12    Placing the PSA offgas Recovery System in Service .....................................................34
+    7.13    Plant optimization at 60% load and S/C 3 ......................................................................35
+    7.14    Increasing load to 100% .................................................................................................36
+    7.15    Introduction of Hydrogen Purge stream, F-1376 ............................................................36
+
+8         ANNEX 1. MAIN PARAMETERS DURING START-UP ........................................................37
+
+9         ANNEX 2. ANALYSIS ROUTINE DURING START-UP ........................................................39
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+1 GENERAL
+
+This document provides a detailed description of the purge procedures and the start-up of the H2
+Generation Unit. The intention is to give general guidelines for initial start-up, as well as subsequent start-
+ups of the unit after a shutdown. Also, guidelines to make leak tests and the catalyst load are given in this
+document.
+The stat-up narrative shall be read in conjunction with the last revision of the following documents:
+       •    V-1033002100-X-1370-0007 H2 Unit P&IDs
+       •    V-1033002100-X-1370-0015 H2 Unit Cause and Effect Diagram
+       •    V-1033002100-X-1370-0016 H2 Unit Safeguarding Narratives
+       •    V-1033002100-X-1370-0262 H2 Unit Control Narrative
+       •    V-1033002100-X-1370-0004 Flow Diagrams with Heat and material balance – Design Case
+       •    V-1033002100-X-1370-0276 Operation and Maintenance Manual for H2 Unit
+
+
+
+2 PREPARATION FOR START UP
+
+The unit and utility services shall be fully prepared and checked before plant start-up begins. The following
+actions and verifications shall be included in the pre-commissioning and commissioning activities (See Doc.
+V-1033002100-X-1370-0276 Operation and Maintenance Manual for H2 Unit)
+       •    Pressure test of equipment (at workshop and/or at field).
+       •    Plant inspection and checkout of unit.
+       •    Cleaning of piping and equipment.
+       •    Commissioning of utility systems.
+       •    Commissioning of instruments.
+       •    Pre-commissioning of machineries (compressor, induced draft fan, pumps, motors, etc.).
+During pre-commissioning operations any defect should be disclosed and repaired. Site staff shall perform
+systematic checking during initial start-up and during subsequent start-ups and partial start-ups (i.e. after
+maintenance works). Some of the activities that shall be carried out are the following:
+       a) All parts of the plant must be mechanically tested and cleaned.
+       b) All lines must be cleaned, with filters, check valves, control valves, safety valves, flow meters,
+          and thermowells removed (to eliminate foreign material such as metal pieces, welding slag and
+          scale, which can damage valve internals and affect flow meters).
+       c) All instruments shall be available (checked and calibrated).
+       d) All control loops and interlocks shall be in checked and in service (with trip/alarms settings).
+       e) All valves must be positioned according to the direction of flow, control valves are checked
+          for stroke and pressure relief valve settings checked.
+       f)   Induced draft fan shall be tested and run for at least 24 hours continuously.
+       g) All utility services shall be available:
+                     A4-33208-PRO-024
+                     Rev. 00
+                     H2 UNIT START-UP NARRATIVE
+
+
+
+                a. Cooling water
+                b. Raw water
+                c.   Demi Water
+                d. Natural gas
+                e. Low Pressure Steam
+                f.   Instrument air
+                g. Nitrogen
+       h) Plant area must be cleaned/free from obstructions and all non-essential items like working tools,
+          ladders, scaffolding, etc. are removed.
+       i)   Process and fuel systems must be tested for leaks in valves, fuel cocks, flanges, etc. See
+            section 3.
+       j)   Before initial start-up all BFW lines, steam drum and exchangers (water side) must be cleaned
+            to remove mill scale, oil and grease and passivated.
+       k) The steam system of the steam reformer must be cleaned. The cleaning of boilers can be done
+          by boiling-out or chemical cleaning. In this case chemical cleaning is selected. Operation of
+          chemical dosing is described in “Chemical injection packages: installation, operation and
+          maintenance manual – X-1371/1373 (Doc: V-3320802020-0023).
+       l)   All lines that contain hydrocarbons must be purged free of oxygen using steam or inert gas
+            (O2 < 0.5 vol %). See section 6.
+       m) It shall be ensured that no water is present in the system. Special caution must be taken with
+          the reformer inlet line. Drain this line through the drain valves located at the inlet of the reformer
+          tubes.
+       n) Before purging with nitrogen (see section 6), it shall be ensured that no water is present in the
+          system; if water is present, it shall be drained out and the source must be found. Additionally,
+          all instrument taps, level gauges and level bridles shall be verified open.
+
+
+
+
+3 LEAK TESTING
+
+During equipment cleaning, lines have been disconnected and orifice plates and blinds removed and re-
+installed. Therefore, a leak test is required after final installation or after any system modification, to
+eliminate leakages due to damaged gaskets, not well tightened flanges and/or drains which have been left
+open.
+Leak testing shall be done by pressurizing the entire plant with dry nitrogen, check for leaks and repair as
+needed. Pressurize with nitrogen gas lines up to 2,5 barg. At this pressure value
+the leakage test is considered acceptable if a maximum loss of pressure of 2% per hour occurs, with all
+connections to instruments and equipment opened, and for a period of time of minimum 2 hours. Generally,
+leak testing is to be executed according to marked up P&ID circuits and by using proper pressure indicator
+or pressure controller installed on the circuit.
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+4 CATALYST LOADING
+
+See document “X-1370 – Catalyst loading Plan and Loading Instruction” (Doc: V-1033002100-X-1371-
+0012).
+
+
+
+
+5 CHEMICAL LOADING
+
+See document “Chemical doing package loading plant” (Doc: V-1033002100-X-1371-0014).
+
+
+
+
+6 NITROGEN PURGING
+
+Once all pre-start operations including catalyst loading have been completed together with the mechanical
+check of the unit and all piping and equipment have been leak tested and cleaned, and prior to the
+introduction of the hydrocarbons to the plant, oxygen must be purged from the plant to less than 0.5 vol%
+with nitrogen, to prevent the formation of explosive mixture and to avoid risk of catalyst oxidation during
+start-up. Nitrogen purging shall be done in the initial start-up, after any modification of the plant or after
+have been stopped during a long period of time.
+Initial purging may be made by a continuous flow of nitrogen to avoid formation of air pockets in the
+equipment and in the catalysts; the best procedure for final purging is made by pressuring and
+depressurizing cycles of the equipment in which the equipment is pressurized with an inert gas (nitrogen)
+and then vented to atmosphere. The cycle is repeated until oxygen level is less than 0.5% vol, checked
+with a portable analyzer. The detailed procedure for each part of the unit is described herein after. Purge
+of the plant is made by sections, as it is easier and more effective for doing the pressurization and
+depressurization cycles.
+After purging make sure plant is pressurized at least 0.2 barg with nitrogen to avoid air.
+NOTE: Prior to purging a system with nitrogen, ensure that all instrument taps, level gauges and level
+bridles are open. Also, verify that all PSV bypasses are closed.
+
+6.1 Natural gas from BL to the burner
+Natural gas to burner and pilot lines are purged with nitrogen from NG Battery Limit to burner inlet. The
+purging procedure for the natural gas line to the burner will be as follows:
+    1. Verify the 2” manual block on the natural gas header at battery limit and the 1” manual valve in the
+       line to the fuel skid are closed.
+    2. Verify the 3/4” manual isolation valves at the inlet of the pilot and the 1 ½” manual isolation valve
+       at the inlet of the burner are closed and open the 3/4” vent valves upstream both valves.
+    3. Open the 1” manual valve at the inlet of the fuel skid, the 1” manual valve in the natural gas line to
+       burner and the 3/4” manual valve in the natural gas line to pilot
+    4. Open 20-XVZ-90101 and 20-XZV-90102 and close 20-XZV-90103 in the pilot line. Check 20-PCV-
+       90039 is 100% open. To do that override the BMS (MOS).
+              A4-33208-PRO-024
+              Rev. 00
+              H2 UNIT START-UP NARRATIVE
+
+
+
+5. Open 20-XZV-90104 and 20-XZV-90105 and close 20-XZV-90106 in the burner line. Place NG
+   make-up control, 20-PIC-90014A/B in manual mode and open 20-PV-90014 (100%).
+6. Check manual valves of nitrogen lines to other services are closed (valves in lines LN-900109, LN-
+   900119, LN-900120, LN-900111, LN-900121, LN-900124 and LN-900125). Adjust nitrogen flow
+   with the globe valve at the battery limit. Then, open the 1 ½” valve in the Nitrogen line at battery
+   limit, and the ¾” manual valve in the line of N2 to NG to burner line and start passing nitrogen
+7. First, establish a continuous flow of nitrogen during 10 minutes (to be adjusting during testing) and
+   then pressurize up to 2 barg and depressurize to 0.2 barg for several times.
+8. When oxygen falls below 0.5% vol, close the manual ¾” vent valves on the lines to the pilot and
+   the burner. Pad the system with about 0.2 barg of nitrogen pressure and close manual valves of
+   the nitrogen line at the inlet.
+9. Close the make-up fuel flow control valve, 20-PV-90014.
+10. Close 20-XVZ-90101 and XZV-90102 and open 20-XZV-90103 in the pilot line
+11. Close 20-XZV-90104 and 20-XZV-90105 and open 20-XZV-90106 in the make-up fuel line
+                  A4-33208-PRO-024
+                  Rev. 00
+                  H2 UNIT START-UP NARRATIVE
+
+
+
+
+FIGURE 6-1. SCHEME OF MANUAL VALVES POSITION FOR PURGING NG LINE FROM BL TO BURNER
+
+
+
+
+6.2 Natural gas from BL to process-steam mixing tee
+As this system is being purged, it should be monitored for leaks. Any leaks found should be repaired. The
+purging procedure for the natural gas line to the mixing tee will be as follows:
+    1. Verify the 2” manual valve on the natural gas header at battery limit is closed.
+    2. Open 20-XZV-90111, downstream desulphurizer D-1371.
+    3. Place the natural gas feed flow controller 20-FIC-90027 in manual mode and fully open position
+       (control valve 20-FV-90027). Open the associated upstream and downstream 4” manual isolation
+       valves as well as the by-pass valve.
+    4. Open 1 ½” manual valve in LN-900109. Verify 1 ½” manual valve at the outlet of the compressor is
+       close.
+    5. Verify 1 ½” manual isolation valve in line NG-90104 just upstream the process-steam mixing tee is
+       closed.
+    6. Open ¾” bleed valve before the isolation valve mentioned in the previous point.
+    7. Open 1 ½” manual valve in the nitrogen line at the battery limit and 1 ½” manual valve in nitrogen
+       line to NG line. Check manual valves of nitrogen lines to other services are closed (valves in lines
+       LN-900125, LN-90019, LN-900120, LN-900111, LN-900121, LN-900122 and LN-900124). Adjust
+       nitrogen flow with the globe valve at the battery limit
+    8. First, establish a continuous flow of nitrogen during 10 minutes and then pressurize up to 4 barg
+       and depressurize to 0.2 barg for several times.
+    9. When oxygen falls below 0.5%vol, pad the system with about 0.2 barg of nitrogen pressure and
+       close the bleed valve upstream the process-steam mixing tee and the two 1 ½” manual valves in
+       the nitrogen line to NG line.
+                  A4-33208-PRO-024
+                  Rev. 00
+                  H2 UNIT START-UP NARRATIVE
+
+
+
+
+FIGURE 6-2. SCHEME OF MANUAL VALVES POSITION FOR PURGING NG LINE FROM BL TO PROCESS-STEAM MIXING TEE
+
+
+
+Compressor purge can be done at the same time. In this case it I necessary to open the manual valve at
+the inlet of the compressor package and the 1 ½” manual line in line LN-90125 to supply N2. For compressor
+purge see Compressor start-up sequence in Section 7.6
+
+6.3 Process system from the process-steam mixing tee to
+    the PSA inlet
+As this system is being purged, it should be monitored for leaks. Any leaks found should be repaired.
+        1. Verify 1 1/2” manual valve in natural gas line and 2” manual valve in steam line upstream the
+           process-steam mixing tee are closed. Verify 1 ½” manual valve in LP Steam from LS-90517 is
+           closed.
+        2. Verify isolation valves upstream and downstream 20-FV-90074 are closed. Place 20-FIC-
+           90074 in manual mode and fully close position (BFW to E-1378 control valve, 20-FV-90074)
+        3. Verify Condensate Separator F-1374 level controller 20-LIC-90075 is in manual mode and
+           close 20-LV-90075 as well as its manual isolation valves.
+        4. Verify PSA unit upstream isolation valve, 20-XZV-90276 is closed.
+        5. Place the PSA inlet vent pressure controller 20-PIC-90084 in manual mode and open 20-PV-
+           90084, as well as its manual isolation valves.
+        6. Open the 1 ½” nitrogen valve at battery limit and the 1 ½” manual valve in line LN-900121 at
+           the process-steam mixing tee inlet. Verify manual valves in nitrogen lines to other services are
+           closed
+        7. First, establish a continuous flow of nitrogen during 10 minutes and then pressurize up to 4
+           barg and depressurize to 0.2 barg for several times.
+        8. Monitor de oxygen content at the outlet of the PSA inlet vent pressure control vale 20-PV-
+           90084
+        9. When oxygen falls below 0.5%vol, pad the system with about 0.2 barg of nitrogen pressure
+           and close 20-PV-90084 (20-PIC-90084 MAN and 0%OP) and its isolation manual valves and
+           close the 1 ½” valve of the nitrogen line at the process steam mixing tee.
+                 A4-33208-PRO-024
+                 Rev. 00
+                 H2 UNIT START-UP NARRATIVE
+
+
+
+*H2 purge stream, F-1356, shall be purged from PTA side, venting N2 through the 20-PV-90084 (PSA inlet
+vent).
+
+
+
+
+FIGURE 6-3. SCHEME OF MANUAL VALVES POSITION FOR PURGING PROCESSS SYSTEM FROM MIXING TEE TO PSA
+INLET VENT
+
+
+6.4 PSA offgas from double block to burners
+ As this system is being purged, it should be monitored for leaks. Any leaks found should be repaired.
+       1. Verify tail gas outlet manual valve in PSA scope is closed, isolating PSA system.
+       2. Verify 4” manual valve in OG-901214 at the outlet of the offgas drum is open.
+       3. Open 20-XZV-90107, 20-XZV-90108 and close 20-XZV-90109.
+       4. Place the flow controller, 20-FIC-90064 in manual mode (20-FV-90064 MAN and 100%OP)
+          and open 20-FV-90064 as well as its isolation manual valves
+       5. Place the pressure controller, 20-PIC-90062B in manual mode (20-PIC-90062B MAN and
+          0%OP) and close 20-PV-90062 as well as its isolation manual valves
+       6. Open the 3/4” bleed valve at the end of the offgas line at burner inlet and close isolation valve
+          downstream this bleed.
+       7. Open the 3/4” valve in the nitrogen line to the offgas line, and pass N2.
+       8. First, establish a continuous flow of nitrogen for 5 minutes and then pressurize up to 2 barg
+          and depressurize to 0.2 barg for several times.
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+        9. When oxygen falls below 0.5% vol close the bleed valves. Pad the system with about 0,2 barg
+           of nitrogen pressure and close vent valve at the inlet of the burner
+        10. Close flow control valve, 20-FV-90064.
+        11. Close 20-XVZ-90107 and 20-XZV-90108 and open 20-XZV-90109.
+
+
+
+
+FIGURE 6-4. SCHEME OF MANUAL VALVES POSITION FOR PURGING OFFGAS LINE FROM PSA OUTLET TO BURNER
+
+
+6.5 PSA System
+Prior to the first start-up and after a long period shutdown PSA is under 0,5-1 barg of nitrogen, so it is not
+necessary to purge the PSA system. In case of a restart after a shutdown, PSA system is full of syngas but
+it is not required to purge before start-up.
+Before maintenance, nitrogen shall be used to puge the equipment and pipeline to replace all inflammable
+gases
+To purge the PSA system with nitrogen follow next steps:
+    1. Verify 20-XZL-90276 and the manual valve of its by-pass are closed.
+    2. Open 20-XV-90182A/B/C/D, 20-XV-90183A/B/C/D and 20-XV-90184A/B/C/D
+    3. Close 20-PV-90054A and open 20-PV-90054B
+    4. Close 20-FV-90064 and open 20-PV-90062
+    5. Open the 3/4” valve in the nitrogen line to the PSA (LN-900111), and pass N2.
+    6. Establish a continuos flow of nitrogen through the system and when oxygen falls below 0.5% vol
+       close the vent valves, 20-PV-90054B and 20-FV-90064. Pad the system with about 0,5-1 barg of
+       nitrogen pressure and close the manual valve of the nitrogen line to the PSA
+    7. Close all on-off valves
+
+
+
+6.6 Compressor
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+Compressor skid can be purge anytime before natural gas to the reformer is required. After purging the
+compressor, it will be in the state “Compressor ready to load” (20-XL-90124 lamp on), waiting for the
+operator to pushing the botton 20-HS-90125 “Load Compressor”. See section 7.6.
+
+
+7 START-UP
+
+The Initial start-up of the hydrogen plant differs from a Normal start-up in some additional steps that must
+be performed through the start-up process. These steps are steam system boil out and a complete
+reduction of the reforming and shift conversion catalyst.
+When all pre-operational testing has been completed satisfactorily for all sections (see previous sections
+on this document), the plant can be made ready for start-up. All the interlocks should have been checked
+for proper functioning and set at the correct trip points before unit start-up.
+The unit start up can be divided in the following steps:
+           1. Boiler feed water / steam system preparation
+           2. Nitrogen circulation.
+           3. Steam reformer start up:
+                      3.1. Firebox purging.
+                      3.2. Pilot ignition, burner light up and reformer warm up.
+                      3.3. Boiler feed water / steam system start-up & Boil out (initial start-up only)
+                      3.4. Process steam introduction.
+                      3.5. Feedstock (natural gas) introduction.
+                              3.5.1. Compressor star-up
+                              3.5.2. Reforming and shift conversion catalyst reduction (initial start-up only)
+                              3.5.3. Ramp up load
+                      3.6. PSA start up.
+                     3.7. Hydrogen production.
+
+7.1 Boiler feed water and steam system preparation
+Boiler Feed Water system shall be prepared before start heating-up the reformer. Steam generation starts
+once the burner has been lighted. LP import steam is only used to preheat the deaerator and the water in
+the WHB.
+Prior to start-up, verify that all manual valves on steam/feed water system are closed.
+First, the deaerator F-1377 shall be filled-up with demi water until its normal level of liquid, ensuring the
+deaerator vent is open (valves in line V-900508). Place LIC-90002 in auto. LP import steam is fed to the
+deaerator to preheat the demi water of the storage drum, and to pressurize until operation pressure, 0.3
+barg (steam rate should be approx. 1% of demi water rate). Pressure is controlled with 20-PV-90023 (PIC-
+90023 is in auto).
+Start adding chemical dosing to deaerator. An oxygen scavenger is required to eliminate any residual
+oxygen in the water, which can produce corrosion of metal, after deaeration.
+Dissolve the O2 scavenger (Eliminox or similar) in water to make a solution with a 5% v/v. Add a sufficient
+amount of this mixture into the deaerator to make up a concentration 3-4 ppm of Eliminox in the Boiler
+Feed Water:
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+       •    0,0088 liters of O2 scavenger solution per 100 kg of BFW
+Second, drain the suction lines to the BFW pumps (G-1371A/B) to verify there is clean water and free of
+any air pockets. Open the isolation valves on the suction and discharge lines of both pumps and on the
+recirculation line. Start the selected BFW pump G-1371 A or B. Prior to start BFW pumps is very important
+verify that Deaerator level is at its normal value.
+Then, open all manual valves in the line to the Waste Heat Boiler E-1372 and fill up the boiler until its normal
+liquid level using 20-FV-90092 (valve shall be in manual mode during this step and the operator shall be
+controlling the level with the percentage of aperture of the valve). LP import steam is supplied to the WHB
+to preheat the water.
+Start adding chemical dosing to WHB. Dissolve phosphate product (Nalco 77772 or similar) in water to
+make a solution with a 5% v/v. Add a sufficient amount of this mixture into the Waste Heat boiler to make
+up a concentration of 20-25 ppm of phosphate product in the BFW:
+       •    0,0585 liters of phosphate solution per 100 kg of BFW
+Finally, process condenser separator, F-1374, shall be filled up with BFW. To do this, once one BFW pump
+(G-1371A or B) is running, open the manual valve in the line to F-1374, and fill it up. After this, close the
+manual valve. Since this moment place Process gas separator level controller, 20-LIC-90075 in auto and
+open 20-LV-90075 isolation valves. As level set point shall be above liquid level, during this step the control
+valve shall be closed.
+In order to maintain the water level in the boiler, E-1372, during heating-up with nitrogen, 20-FIC-90092
+and 20-LIC-90011 shall be in AUTO mode controlling the level of the WHB. During start-up WHB level
+control strategy will be in mode “single element” not “three elements”
+Steam generation starts once the burner is lighted. See section 7.4 “Steam Generation”
+
+7.2 Nitrogen circulation
+Prior to ignition of the Steam Reformer burners, desulphurization and reforming sections are purged with
+nitrogen until oxygen content is less than 0.5 vol%, as per procedure described on section 6 of this
+document. After purging, nitrogen flow can be established to preheat the section upstream steam reformer
+and to ensure the cooling of all parts of the system exposed to high temperature (reformer radiant and
+convection sections) to protect them from overheating during warming up of the plant. Sufficient nitrogen
+should be flowing through the reformer tubes before the burner is lit. The circulation flow is approximately
+250 Nm3/h (312,5kg/h), which means 31,25 Nm3/h per tube.
+Nitrogen is directly feed from battery limit.
+Verify position of nitrogen, natural gas and process line valve, as indicated below:
+       •    1 ½” manual valve in line LN-900125 close
+       •    Manual valves in the following nitrogen services closed: N2 to fuel skid (LN-900122), N2 to E-
+            1372 (LN-90019), N2 to F-1377 (LN-900120), N2 to F-1371 (LN-90011), N2 to E-1375 (LN-
+            900121), N2 to offgas line (LN-900124)
+       •    2” manual valve in line NG-900101 close
+       •    Open 1 ½” manual valve in line LN-900109, downstream globe valve
+       •    Verify 1 ½” manual valve in line NG-900102 from C-1371 package is closed.
+       •    Place in manual NG controller, 20-FIC-90027 and open the 20-FV-90027 to a minimum position
+            of 20% (To be adjusting during testing). Open isolation valves associated to the control valve.
+            Check the by-pass valve is closed.
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+         •   Open automatic isolation valve, 20-XZV-90111, downstream D-1371. To open this valve, logic
+             must be overridden.
+         •   Open 1 ½” manual valve in line NG-900104, upstream the mixing tee, and verify upstream bleed
+             and downstream drain valves are closed
+         •   Steam control flow, 20-FC-90019 in manual mode and 0%OP. Isolation manual valves as well
+             as its by-pass valve shall be closed
+         •   BFW to E-1378 control 20-FIC-90074 in manual mode and 0% OP. Isolation manual valves as
+             well as its by-pass valve shall be closed
+         •   E-1373 by-pass valve in manual mode and 100% open. Isolation manual valves and its by-pass
+             valve open as well.
+         •   Verify 20-XZV-90276 is closed (20-GZSC-90276)
+         •   20-PIC-90084 in manual mode and 100% open. Verify isolation manual valves are open and
+             by-pass valve close.
+   Once position of all listed valves has been verified by the operator 1 ½” manual valve at nitrogen
+   battery limit can be opened. Nitrogen flow is adjusted with the globe valve at battery limit and with the
+   control valve 20-FV-90027
+         •   Adjust 20-FV-90027 position to achieve the desired flow, 250 Nm3/h. Use NG flowmeter 20-
+             FT-90027 and 20-FT-90098 to check Nitrogen flow. In table 7-1 is shown nitrogen and natural
+             gas flow equivalence.
+
+
+   TABLE 7-1. NITROGEN-NATURAL GAS FLOW EQUIVALENCE
+
+    Gas flow, Nm3/h              100         150         200         250          300
+    N2, kg/h                    122,8       184,2       245,6       307,0        368,4
+    NG, Kg/h                     76,3       114,5       152,6       190,8        228,9
+
+*If pressure is too low it is possible flowmeter is out of range Verify during first start-up
+Nitrogen is fed upstream the feed preheater (E-1374), passed through desulphurizing and reforming
+sections, and vented downstream process condenser separator, F-1374, upstream PSA Unit, F-1371,
+through 20-PV-90084. All manual valves from Feed Preheater (E-1374) inlet to PSA Unit (F-1371) inlet and
+20-XZV-90111 (downstream Desulphurizer D-1371) shall be open; 20-XZV-90276 shall be kept closed.
+Ensure all vent and drain valves in these sections of the plant are closed.
+The nitrogen circulation system is set up as follows:
+E-1374                    Feed Preheater (cold side)
+D-1371                    Desulphurizer
+E-1375A                   Feed superheated - A
+E-1378                    Feed desuperheater
+E-1375B                   Feed superheater - B
+E-1371                    Steam Reformer
+E-1377                    Syngas quench pot
+E-1374                    Feed preheater (hot side)
+                  A4-33208-PRO-024
+                  Rev. 00
+                  H2 UNIT START-UP NARRATIVE
+
+
+
+D-1372                 Water Gas Shift Reactor
+E-1372                 Waste Heat Boiler
+E-1373                 BFW preheater
+E-1376                 Process Gas Condenser
+F-1374                 Process Condenser Separator
+
+
+Once than nitrogen circulation has been established, place PSA inlet control pressure, 20-PIC-90084 in
+automatic mode controlling pressure and slowly pressurize the system until 1 barg. Adjust 20-FV-90027
+position to keep the desired Nitrogen flow.
+Once nitrogen flow and pressure are stable, Lighting Reformer burners procedure can be started.
+
+
+
+
+FIGURE 7-1. SCHEME OF MANUAL VALVES POSITION DURING WARM-UP WITH NITROGEN
+
+
+
+
+7.3 Steam Reformer Start up
+7.3.1 Introduction
+Reformer start up sequence comprises a series of logic actions followed by appropriate manual operation
+on field. It is based on reformer start-up from local panel at field combined with visual check and/or
+complementary actions performed by operators.
+                  A4-33208-PRO-024
+                  Rev. 00
+                  H2 UNIT START-UP NARRATIVE
+
+
+
+Once nitrogen is circulating through the plant and the steam system is filled with water, Steam Reformer E-
+1371 can be started up, following the steps listed below:
+           1. Start Induced Draft Fan.
+           2. Firebox purging.
+           3. Pilot ignition.
+           4. Burner lighting.
+
+7.3.2 Lamps and Pushbutton on Reformer Local Panel
+
+
+
+
+        LAMPS IN LOCAL PANEL
+
+                                   ID FAN RUNNING                  20-XZL-90250
+
+                                 PURGE PERMISSIVE                  20-XZL-90251
+
+                                 PURGE IN PROGRESS                 20-XZL-90254
+
+                                  PURGE COMPLETE                   20-XZL-90255
+
+                                   PURGE FAILED                    20-XZL-90256
+
+                         PILOT LINE OPEN PERMISSIVE                20-XZL-90258
+
+                                PILOT GAS AVAILABLE                20-XZL-90260
+
+                       BURNER LINE OPEN PERMISSIVE                 20-XZL-90261
+
+                            BURNER GAS AVAILABLE                   20-XZL-90263
+
+                                PSA OFFGAS LINE OPEN
+                                                                   20-XZL-90287
+                                     PERMISSIVE
+
+                                PSA OFFGAS AVAILABLE               20-XZL-90288
+
+                                   PILOT FLAME ON                  20-XZL-90285
+
+                                   UV SCANN. 1 ON                  20-XZL-90265
+
+                                   UV SCANN. 2 ON                  20-XZL-90266
+
+
+
+        PUSHBUTTONS ON LOCAL PANEL
+
+                            EMERGENCY SHUTDOWN                     20-HZS-90267
+
+                                    PURGE START                    20-HZS-90252
+                    A4-33208-PRO-024
+                    Rev. 00
+                    H2 UNIT START-UP NARRATIVE
+
+
+
+                                    PURGE STOP                           20-HZS-90253
+
+                           PILOT LINE OPEN / IGNITION                    20-HZS-90259
+
+                         BURNER LINE OPEN / LIGHTING                     20-HZS-90262
+
+                              PSA OFFGAS LINE OPEN                       20-HZS-90286
+
+                                    LAMP TEST OK                         20-HZS-90264
+
+
+        PUSHBUTTON AT SAFE DISTANCE (@15m)
+
+                              EMERGENCY SHUTDOWN                         20-HZS-90268
+
+
+7.3.3 Preparation for Reformer start up – Manual Actions
+The Reformer burner lighting procedure outlined on following sections considers the following activities
+have been completed:
+
+     1. All activities listed on section 2 (Preparation for start-up).
+
+     2. The Reformer flue gas oxygen analyzer 20-AI-90072 is in service.
+
+     3. All relief devices have been installed and are in service.
+
+     4. All temporary blinds have been removed.
+
+     5. All vent and drain valves are closed.
+
+     6. Start-up nitrogen flow has been established following the procedures defined in Section 6.2.
+
+     7. Fuel header systems (NG and PSA off gas) have been nitrogen purged as described on section
+         6.
+
+     8. Combustion air register (damper) on the burner is 100% open to ensure a proper firebox purging.
+
+     9. Natural gas is in service upstream fuel skid supply manual valve.
+
+     10. All controllers for the fuel system are in manual mode with zero output:
+
+              o   NG to burner pressure          20-PIC-90014A/B (20-PV-90014 in minimum position.)
+              o   PSA offgas flow                20-FIC-90064 (20-FV-90064 in closed position)
+     11. Radiant chamber controller 20-PIC-90071 in MAN mode and 0% OP.
+
+     12. Check 20-FSAL-90098 (Low Flow through reformer tubes alarm) is not active. It is important that
+         this alarm is not overridden during the heating-up period in order to ensure that there is a flow in
+         the tubes when firing in the tubular reformer. 20-FT-90098 and 20-FT-90027 are calibrated for
+         Natural gas. Table 7-1 show Nitrogen – Natural gas mass flow equivalence.
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+      13. Verify the manual fuel valves pilot gas, natural gas to burner, and PSA offgas lines are closed.
+          Verify isolation valves associated with 20-PV-90014 and its by-pass are closed.
+
+      14. Verify isolation valves associated with 20-PCV-90039 and its by-pass are closed.
+
+      15. Verify the following valves are correctly positioned and in automatic mode
+
+            o    20-XZV-90104 and 20-XZV-90105 are closed (natural gas to burner line)
+            o    20-XZV-90106 is open (bleed in make-up line)
+            o    20-XZV-90101 and 20-XZV-90102 are closed (in pilot gas line)
+            o    20-XZV-90103 is open (bleed in pilot gas line)
+            o    20-XZV-90107 and 20-XZV-90108 are closed (in PSA offgas line)
+            o    20-XZV-90109 is open (bleed in PSA offgas line)
+
+7.3.4 Preparation for Reformer start up – Logic Actions
+Before it is possible to light the reformer burner, it is necessary to reset the reformer shutdown logic (Z-
+9000, Z-9001 & Z-9002). The following conditions shall be initially automatically overridden to allow for
+interlocks reset (AOS=Automatic Override Start):
+            a) Low Low Pressure NG to pilot, 20-PZILL-90037.
+            b) Low Low Pressure NG to burner, 20-PZILL-90038.
+            c) Low Low Steam to Carbon ratio, 20-FFILL-900232B.
+            d) High High Reformer draft pressure, 20-PZIHH-90087A/B/C.
+            e) Low Low Pressure PSA Off gas to burner, 20-PZILL-90088.
+            f)   Low Low Steam Flow to steam reformer, 20-FZILL-90033.
+            a) Burner Flame Loss, BZI-90061A/B and Low Low temperature in radiant chamber, 20-
+               TZILL-90086
+            b) Pilot Flame Loss, 20-BZI-90090.
+            c) Low Low Quench Pot Outlet Temperature, 20-TZILL-90036
+            d) Low Low Pressure Natural Gas inlet to C-1371 A/B, 20-PZILL-90059
+            e) Low Low Differential Pressure spillback E-1377, 20-PDZILL-90085
+
+7.3.5 Start ID Fan, C-1372A/B
+The following conditions shall be verified by logic to be able to start the induced draft fan:
+   a. Interlock Z-9000 is healthy (after reset).
+   b. Inlet damper of the selected induced draft fan (C-1372A or B) is detected closed by its limit switch:
+      20-GZSC-90071A or 20-GZSC-90071B. NOTE: it is recommended that the inlet damper of the spare
+      fan is closed as well (operator’s verification).
+When the above conditions are satisfied, the following actions shall be performed by operator:
+    1. Start the ID Fan using the pushbutton at control room (20-HS-90127A for C-1372A and 20-HS-
+       90132A for C-1372B). After ID fan running signal confirmation for more than 5 seconds the lamp
+       “ID FAN RUNNING” (20-XZL-90250) will be lighted on local panel.
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+    2. Slowly open the inlet damper on the selected fan 20-PV-90071A or B by adjusting the set point
+       manually to -20 mmH2O. NOTE: The damper must not be opened more than 20% since the air is
+       cold and fan power consumption shall be controlled to be kept below nominal values.
+    3. Once fan and motor are operating normally, set the reformer draft controller 20-PIC-90071 in AUTO
+       mode on the DCS with a set point of -20mm H2O.
+    4. 30 seconds after pushing 20-HS-90127A or 20-HS-90132A, the bypass of High High Reformer
+        draft pressure (20-PAHH-90087A/B/C) shall be removed.
+
+
+7.3.6 Firebox Purging
+Reformer firebox purge is required before lighting the burner to guarantee a safe start-up ensuring that no
+flammable mixture is present inside the firebox. The purge will be done by means of ambient air as purging
+medium, ensuring that minimum five radiant chamber volumes are displaced. This will entail a total purge
+time of 10 minutes maintaining the minimum air flow.
+
+PURGE LOGIC PERMISSIVES
+
+The following permissives shall be verified by logic to activate the lamp “PURGE PERMISSIVE” (20-XZL-
+90251) on the local panel:
+        a) Isolation valves for natural gas to pilot line (20-XZV-900101 and 20-XZV-900102) are checked
+             closed by their limit switches (20-GZSC-900101 and 20-GZSC-900102). Vent valve natural gas
+             to pilot line (20-XZV-900103) is detected opened by its limit switch (20-GZSO-900103).
+
+        b) Isolation valves for natural gas to burner line (20-XZV-900104 and 20-XZV-900105) are
+             checked closed by their limit switches (20-GZSC-900104 and 20-GZSC-900105). Vent valve
+             natural gas to burner line (20-XZV-900106) is detected opened by its limit switch (20-GZSO-
+             900106).
+
+        c) Isolation valves for PSA Off gas (20-XZV-900107 and 20-XZV-900108) are checked closed by
+             their limit switches (20-GZSC-900107 and 20-GZSC-900108). Vent valve in PSA Off gas line
+             (20-XZV-900109) is detected opened by its limit switch (20-GZSO-900109).
+
+        d) One ID Fan is running, checked by its status (20-YZA-90129 or 20-YZA-90134).
+
+        e) Pilot gas low low pressure trip signal on 20-PT-90037 is activated (and overridden, see section
+             7.3.4).
+
+        f)   Natural gas to burner low low pressure trip signal on 20-PT-90038 is activated (and overridden,
+             see section 7.3.4).
+
+        g) PSA Off gas low low pressure trip signal on 20-PT-90088 is activated (and overridden, see
+             section 7.3.4).
+
+        h) Interlocks Z-9000, Z-9001 and Z-9002 are not active.
+
+        i)   Reformer furnace pressure is equal or lower than -20 mmH2O (20-PT-90087A/B/C).
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+PURGE LOGIC ACTIONS
+
+If the PERMISSIVES indicated above are verified by the logic, the following actions will occur automatically,
+when the “PURGE START” (20-HZS-90252) pushbutton is activated on local panel:
+
+       1. “PURGE PERMISSIVE” (20-XZL-90251) lamp will turn off.
+
+       2. “PURGE IN PROGRESS” (20-XZL-90254) lamp will illuminate.
+
+       3. “PURGE FAILED” (20-XZL-90256) lamp will turn off, in case it was lighted from a previous failed
+            purging.
+
+       4. “PURGE COMPLETE” (20-XZL-90255) lamp will turn off, in case it was lighted from a previous
+            purging.
+
+       5. 10 minutes timer is started.
+
+PURGE INTERRUPTIONS
+
+The purge process may be interrupted if any of the following causes is activated:
+       a) Loss of confirmation of any of the permissives listed above.
+
+       b) “PURGE STOP” (20-HZS-90253) pushbutton is activated on local panel.
+
+If purge process is interrupted the logic will perform the following actions:
+
+       1. “PURGE IN PROGRESS” (20-XZL-90254) lamp will turn off.
+
+       2. “PURGE FAILED” (20-XZL-90256) lamp will turn on.
+
+       3. Purge timer is reset.
+
+Once the lamp “PURGE PERMISSIVE” (20-XZL-90251) lamp is lighted again, the purge can be started by
+activating “PURGE START” (20-HZS-90252) pushbutton is on local panel.
+
+PURGE FINISHED
+
+Purge is finished when timer reaches 10 min without interruptions. The following actions will be performed
+by logic:
+
+       1. “PURGE IN PROGRESS” (20-XZL-90254) lamp will turn off.
+
+       2. “PURGE COMPLETE” (20-XZL-90255) lamp will turn on.
+
+       3. Purge timer is reset.
+
+Lamp “PURGE COMPLETE” (20-XZL-90255) will be turned off when any of the following causes happens:
+
+       a) “PILOT LINE OPEN / IGNITION” (20-HZS-90259) is activated.
+
+       b) If after 20 minutes since “PURGE COMPLETE” (20-XZL-90255) signal is activated, “PILOT
+            LINE OPEN / IGNITION” (20-HZS-90259) has not been pushed.
+                    A4-33208-PRO-024
+                    Rev. 00
+                    H2 UNIT START-UP NARRATIVE
+
+
+
+       c) If any of the purge permissives is lost since the “PURGE COMPLETE” (20-XZL-90255) signal
+             have been activated, except for permissive i).
+       d) If “PURGE START” (20-HZS-90252) pushbutton is activated again before “PILOT GAS LINE
+             OPEN/ IGNITION” (20-HZS-90259) is activated.
+       e) Reformer shutdown is activated.
+
+After the completion of the purging process (“PURGE COMPLETE” (20-XZL-90255)), measurements in
+oxygen analyzer 20-AI-90072 located in flue gas duct upstream convection section shall be 21%vol O2 dry.
+Also, check with portable analyzers.
+
+If it is desired to check the absence of flammable substances, there is a sample point in the stack.
+
+
+7.3.7 Pilot Ignition
+Some manual actions are required from operator prior to pilot ignition:
+    a) Place the burner register in accordance with burner vendor recommendation (tentative position
+        100% opening).
+    b) Check that adequate draft is maintained on the reformer firebox: tentative value to be adjusted at
+        field -11 mm H2O at heater floor (20-PT-90071) for PILOT ignition. This pressure is being regulated
+        by 20-PIC-90071 (acting over running ID Fan inlet damper) in AUTO mode.
+    c) Open the natural gas supply manual valve to the pilot line, which is located upstream 20-XZV-
+        90101. Verify that manual valves located on pilot header upstream and downstream of the pilot gas
+        control valve 20-PCV-90039 are opened.
+    d) Verify that the pilot gas isolation manual valve located close to the burner is closed.
+    e) Open the 2” natural gas manual valve at battery limit and the 1” manual valve located at fuel skid
+        inlet and check supply pressure on 20-PG-90057. If it I possible, it is recommended to set the
+        supply pressure around 1.5-2.0 barg upstream the fuel skid battery limit to avoid sudden
+        pressurization of the pilot line when the block valves are opened, since the pressure is not properly
+        regulated until there is some fuel gas consumption.
+
+PILOT LINE OPEN / IGNITION
+Lamp “PILOT LINE OPEN PERMISSIVE” (20-XZL-90258) will be lighted on local panel when the following
+permissive is verified by the logic:
+
+        1.    “PURGE COMPLETE” (20-XZL-90255) is active on local panel.
+
+If the permissive mentioned above is lost, then “PILOT LINE OPEN PERMISSIVE” (20-XZL-90258) will
+be turned off.
+
+If the lamp “PILOT LINE OPEN PERMISSIVE” (20-XZL-90258) is lighted, then operator shall open the
+manual valve close to the pilot and “PILOT LINE OPEN / IGNITION” (20-HZS-90259) can be pushed; the
+following actions will be carried out by the logic simultaneously:
+                      A4-33208-PRO-024
+                      Rev. 00
+                      H2 UNIT START-UP NARRATIVE
+
+
+
+    a) Bypass of Pilot gas Low Low pressure interlock on 20-PT-90037 will be eliminated after 30 seconds
+         from the order to open the pilot gas header “PILOT LINE OPEN / IGNITION” (20-HZS-90259).
+         If the bypass established time is completed and the pressure has not been restored on the line,
+         then interlock Z-9001 will be activated, causing a total shutdown of the reformer and the complete
+         start-up procedure shall be followed from the beginning.
+    b) Lamp “PURGE COMPLETE” (20-XZL-90255) is turned off on local panel.
+    c) Lamp “PILOT LINE OPEN PERMISSIVE” 20- (XZL-90258) is turned off on local panel.
+    d) Logic will send a signal to close vent valve in pilot gas line (20-XZV-90103). Close limit switch (20-
+         GZSC-90103) shall be verified by the logic within 10 seconds.
+    e) After vent valve close limit switch is detected, logic will send a signal in order to open isolation
+         valves in pilot gas line (20-XZV-90101 and 20-XZV-90102). Open limit switches of these valves
+         (20-GZSO-90101 and 20-GZSO-90102) shall be verified by the logic within 10 seconds.
+
+         NOTE: If limit switches are not verified in the correct position within 10 sec., isolation valves will be
+         commanded to set in their safe position (block valves closed, vent valve open) and start-up
+         sequence shall be re-initiated from the beginning.
+
+    f)   When open limit switches of pilot gas block valves (20-GZSO-90101 and 20-GZSO-90102) are
+         detected, lamp “PILOT GAS AVAILABLE” (20-XZL-90260) will light in local panel, and the ignition
+         transformer of the pilot will be energized for 10 seconds to spark AND Pilot Flame Loss trip (20-
+         BZI-90090) will be overridden for 10 seconds. Pilot flame must be established and verified visually
+         by the operator immediately.
+
+         NOTE: Signal “PILOT GAS AVAILABLE” (20-XZL-90260) is automatically eliminated by the logic
+         anytime the pilot gas line is closed due to total shutdown (complete start-up procedure shall be
+         repeated in this case).
+
+    g) When pilot flame is detected by BMS (20-BZT-90090), Lamp “PILOT FLAME ON” (20-XZL-90285)
+         will be lighted on local panel.
+
+When the pilot has been ignited successfully, the operator shall visually check that stable flame is
+established, and the pressure is correct (20-PT-90037=0.7barg) on the pilot line, regulated by 20-PCV-
+90039. If required, adjust the pilot mixer air inlet according to the Burner Vendor indications to ensure a
+stable pilot flame. Once the pilot flame failure trip by-pass is deactivated, the operator can open the natural
+gas to burner line.
+
+
+7.3.8 Burner Lighting
+It is required to ignite the pilot prior to attempt burner lighting. During the start-up the burner must work in
+a higher excess of air. Oxygen concentration in flue gas may be >10%vol.
+Some manual actions are required from operator prior to burner lighting:
+    a) Verify pilot is lighted (Lamp “PILOT FLAME ON (20-XZL-90285) must be lighted on).
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+    b) Place the burner register in accordance with burner vendor recommendation (tentative position
+         100% opening).
+    c) Check adequate draft is maintained on the reformer firebox: tentative value to be adjusted at field
+         -11 mm H2O at heater floor (20-PT-90071) for BURNER ignition. This pressure is being regulated
+         by 20-PC-90071 (acting over running ID Fan inlet damper) in AUTO mode.
+    d) Verify natural gas pressure upstream natural gas to burner on 20-PG-90057 (recommended value
+         1.5-2.0 barg).
+    e) Open the natural gas supply manual valve to the burner, which is located upstream 20-XZV-90104.
+         Verify that manual valves located on natural gas header upstream and downstream of the natural
+         gas control valve 20-PV-90014 are opened.
+    f)   Open the natural gas isolation manual located close to the burner.
+    g) Verify that natural gas control valve 20-PV-90014 is at its minimum position (there is at minimum
+         stop by software to ensure burner lighting at minimum capacity, 16 kg/h of Natural gas which is
+         equivalent to 0,05 barg. Minimum stop to be adjusted during testing).
+    h) Verify that the manual valve located in parallel to the valve 20-PV-90014 is closed.
+
+BURNER LINE OPEN / LIGTHING
+Lamp “BURNER LINE OPEN PERMISSIVE” (20-XZL-90261) will be lighted on local panel when the
+following permissives are verified by the logic:
+
+         1.   Block valves on natural gas to burner line (20-XZV-90104 and 20-XZV-90105) are checked
+              closed by their closed limit switches (20-GZSC-90104 and 20-GZSC-90105) and vent valve
+              on natural gas to burner line (20-XZV-90106) is checked open by its open limit switch (20-
+              GZSC-90106).
+         2.   Pilot flame is detected 20-BZT-90090.
+         3.   Interlock Z-9000 is healthy (required AOS are active, see section 7.3.4).
+         4.   Natural gas to burner Low Low Pressure trip signal on 20-PT-90038 is activated (and
+              overridden, see section 7.3.4).
+         5.   PSA Off gas Low Low Pressure trip signal on 20-PT-90088 is activated (and overridden, see
+              section 7.3.4).
+         6.   Check 20-FSAL-90098 (Low Flow through reformer tubes alarm) is not active. A minimum
+              flow of 150 Nm3/h (to be adjusted during testing) of Nitrogen through Reformer tubes,
+              measured in 20-FZT-90098. See Table 7-1 for N2-NG equivalence
+
+If any of the permissives mentioned above is lost, then “BURNER LINE OPEN PERMISSIVE” (20-XZL-
+90261) will be turned off.
+
+If the lamp “BURNER LINE OPEN PERMISSIVE” (20-XZL-90261) is lighted, then “BURNER LINE OPEN /
+LIGHTING” (20-HZS-90262) can be pushed by operator and the following actions will be carried out by the
+logic simultaneously:
+                    A4-33208-PRO-024
+                    Rev. 00
+                    H2 UNIT START-UP NARRATIVE
+
+
+
+    a) Bypass of natural gas Low Low Pressure interlock on 20-PT-90038 will be eliminated after 30
+         seconds from the order to open the natural gas to burner line “BURNER LINE OPEN / LIGHTING”
+         (20-HZS-90262).
+    b) Lamp “BURNER LINE OPEN PERMISSIVE” (20-XZL-90261) is turned off on local panel.
+    c) Logic will send a signal to close vent valve in natural gas line (20-XZV-90106). Close limit switch
+         (20-GZSC-90106) shall be verified by the logic within 10 seconds.
+    d) After vent valve close limit switch is detected, logic will send a signal to open isolation valves in
+         natural gas line (20-XZV-90104 and 20-XZV-90105). Open limit switches of these valves (20-
+         GZSO-90104 and 20-GZSO-90105) shall be verified by the logic within 10 seconds.
+         NOTE: If limit switches are not verified in the correct position within 10 sec., isolation valves will be
+         commanded to set in their safe position (block valves closed, vent valve open) and start-up
+         sequence shall be re-initiated from the beginning.
+    e) When open limit switches of natural gas block valves (20-GZSO-90105 and 20-GZSO-90106) are
+         detected, lamp “BURNER GAS AVAILABLE” (20-XZL-90263) will light in local panel.
+         NOTE: Signal “BURNER GAS AVAILABLE” (20-XZL-90263) is automatically eliminated by the
+         logic anytime the natural gas line is closed due to partial shutdown (start-up procedure shall be
+         repeated from “Burner Lighting” stage in this case).
+    f)   When main flame is detected by BMS (20-BZT-90061A & 20-BZT-90062B), lamps “UV SCANN.1
+         ON” (20-XZL-90265) and UV SCANN.2 ON” (20-XZL-90266) will be lighted on local panel. Burner
+         Flame Loss, 20-BZI-90061A/B and Low Low Temperature in radiant chamber, 20-TZILL-90086,
+         overridden has to be removed.
+    g) Place 20-PIC-90014A and 20-PIC-90014B in auto and set 0,05 barg (16 kg/h of Natural gas) and
+         2 barg respectivetely. Also, place 20-TIC-90067B in auto with external SP.
+
+If the burner main flame has not been verified within 10-15 sec., operator shall immediately close the
+individual manual valve and push Emergency Shutdown pushbutton on heater local panel (20-HZS-90267),
+which activates interlock Z-9001.
+
+If the burner main flame has been verified visually within 10-15 sec., then operator shall verify flame stability
+(adjusting the burner air register if necessary) and correct burner pressure.
+
+At this point, burner draft shall be -11 mm H2O (to be adjusted during testing). As reformer is started up
+and increasing load it is necessary to increase fuel and burner draft to ensure required excess of air. At
+design conditions burner draft shall be -28 mmH2O (to be adjusted during testing).
+
+NOTE: Check oxygen concentration in flue gas frequently, especially during start-up. At design conditions
+oxygen concentration in the flue gas is 1,9% (molar dry). During burner start-up oxygen concentration shall
+be higher. If it is necessary increase burner draft to ensure required excess of oxygen.
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+7.4 Steam generation
+Once reformer burner is lighted (see description on previous sections), warm nitrogen from reformer tubes
+and flue gases start generating steam on the WHB E-1372. First, produced steam is vented directly from
+the boiler.
+LP import steam is feed to the WHB to preheat the BFW. Once that starts steam generation cut LP import
+steam, by closing manual valves of the line at the inlet of the equipment.
+Check isolation valves of 20-FV-90019, 20-PV-90022 and 20-PV-90023 are closed.
+During the initial part of the start-up of the WHB, the produced steam is vented directly from the boiler. With
+the steam blowing off, all oxygen in the boiler will be removed.
+Once steam generation is enough to pressurize the boiler, open isolation valves of 20-PV-90022. Check 2”
+manual valve at export steam battery limit is close, and vent valves downstream 20-PV-90022 are open.
+Place 20-PIC-90022 in auto and increase WHB pressure in a ramp of 0,1 bar/min up to 5 barg (to be
+adjusted during testing). Check ramp temperature is below 2ºC/min. Close direct vents of the boiler Open
+manual valve on BFW line to E-1379 and place in auto Export Steam desuperheater, E-1379, control, 20-
+TIC-90097 and set 154ºC. Steam conditions at battery limit shall be 3,5 barg and 154ºC.
+In this moment WHB level control is in mode “one element”. Conductivity control valve 20-AV-90009, is in
+manual mode
+Open isolation valves of 20-PV-90023 and close manual valve of LP impost steam to Deaerator. Since this
+moment, generated steam is sent to deaerator F-1377 to keep pressure at 0.3 barg and preheat demi water.
+Once steam quality is acceptable to be sent to the LP steam system and pressure is higher than 3.5 barg,
+open the manual isolation valve at the battery limit and close the vent valve located downstream 20-PV-
+90022, sending the generated steam to the LP export steam system. To ensure there is no risk of
+condensation and temperature at BL is not lower than 154ºC, WHB pressure shall be at least 4,5 barg.
+Pressure in the boiler and steam flow will increase as reformer is heating up. Once produced steam flow is
+at least 30-40% of the design value and pressure is at least 5 barg (to be adjusted during testing), 20-FV-
+90019 may be opened, introducing the produced steam into the reformer (see section 7.5.2). At this point
+WHB level and pressure controllers shall be in auto.
+
+7.5 Steam Reformer warm-up
+7.5.1 Warm-up with Nitrogen
+Reformer is heating up circulating Nitrogen (see circuit in section 7.2) until 450-500ºC. Once burner has
+been lighted Natural gas to burner pressure control, 20-PIC-90014A shall be placed in auto. At the
+beginning NG to burner is controlled by pressure. Also place in auto 20-TIC-90067B. So, reformer warm-
+up shall be done increasing gradually set point of pressure un Natural gas to burner. Make-up fuel flow
+(Natural gas) must be increased to keep a temperature ramp of maximum 100ºC/h, checked in 20-TT-
+90067 (radiant chamber) and 20-TT-90041 (N2 reformer outlet).
+Once that natural gas to burner flowmeter, 20-FT-90028A/B is able to measure correctly flow controller, 20-
+FIC-90028 shall be placed in auto, with an internal SP. Since this moment, SP of 20-PIC-90014A shall be
+set at 0,05 barg (value in normal operation). Make-up fuel flow (Natural gas) must be increased to keep a
+temperature ramp of maximum 100ºC/h, checked in 20-TT- 90041.
+Make-up fuel will be increased until nitrogen outlet temperature, 20-TT-90041, is approximately 450-500ºC.
+It is not recommended to warm-up the reformer catalyst above 500ºC with only nitrogen. At this point steam
+shall be added.
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+If the catalyst has been subjected to severe wetting (for example, due to condensation of steam during
+start-up or shutdown), it is essential that the catalyst will be dried out slowly, increasing the temperature at
+a maximum of 20ºC/min. This is to avoid the risk of rapid vaporization of water in the catalyst pores, leading
+to break-up the catalyst. To ensure complete and thorough drying, it is recommended that the catalyst is
+then heated to 500ºC and held at a constant temperature for a period of one hour, before continuing with
+the start-up procedure.
+HTS Reactor must be heated up, at least 30ºC above dew point on circulating nitrogen before introducing
+steam. Once bed temperature is more than 30ºC above the dew point, steam can be introduced to continue
+heating the equipment at a rate. Maximum allowed catalyst warm up temperature ramp is 100ºC/h, but
+warm up will be slower due to the configuration of the system. Catalyst supplier recommends feeding steam
+as soon as possible, once there is not risk of condensation in water gas shit reactor to avoid drying too
+much the catalyst.
+During the initial start-up of a new or replacement charge of HTS catalyst (before it is reduced), care should
+be taken to ensure that the catalyst is not dried excessively prior to reduction. This excessive drying can
+occur if the catalyst is held in hot nitrogen circulation for an excessive period (typically more than 12 h), for
+example, if there are delays during start-up or steam boil out. When process steam is introduced to dried
+oxidic catalyst which has not previously been in service, re-hydration of the catalyst occurs, and this can
+lead to an exotherm, which can generate an increment of temperature up to 100ºC. To avoid this
+phenomenon, minimize the duration of nitrogen circulation by heating the bed quickly. Should an exotherm
+occur when process steam is admitted, continue introducing steam at the highest possible flow rate to
+remove the heat generated through the bed, and maintain the converter at low pressure.
+Desulphurizer must be heated up to minimum 320ºC with nitrogen before feeding Natural Gas. In the
+reactor, check temperature difference between carrier gas (N2) and catalyst bed is not higher than 100ºC.
+Nitrogen is preheated in the Natural Gas preheater, E-1374, with nitrogen from the reformer.
+When temperature at the inlet of the hot side of the Feed Preheater, E-1374, reaches 400ºC or temperature
+at the outlet of the reformer is close to 500ºC, quench pumps must be started up. Quench pumps shall
+be started up before introducing steam to the reformer. (next step). In order to minimize quench water flow
+in the quench pot, pressure at the discharge of the quench pumps shall be lower than in normal operation,
+when quench pumps are started up:
+       1. Check syngas gas-liquid separator level controller, 20-LIC-90075 is auto mode.
+       2. Place in manual quench spillback controller, 20-PDIC-90082, and 20-PDV-90082 100% open
+       3. Place quench water pressure controller, 20- PDIC-90278, in manual mode and 20-PDV-90278
+          0%
+       4. Start one of the quench pumps. Water will return to the F-1374 through the minimum flow line
+          (20-PCV-90279)
+       5. Place quench water pressure controller 20-PDIC-90278 in auto and set 40 bar (to be adjusted
+          during testing). Ensure no too much water goes to the quench pot, to avoid risk of condensation
+          downstream
+       6. Place HTS inlet temperature control loop in auto (20-TIC-90043, and 20-PDIC-90082) and set
+          333ºC in 20-TT-90043. 20-TIC-90029 shall be in manual mode until natural gas is fed to the
+          reformer. Check there is since this moment a minimum flow of quench water, and 20-PDV-
+          90082 is not totally close.
+            NOTE: SP in 20-TIC-90043 shall be at least 20ºC above Dew point. Check during testing
+       7. Once that quench water is fed to the quench pot, nitrogen temperature will decrease
+          significantly. Pay attention to quench pot outlet temperature, 20-TT-90036, and HTS
+          temperatures, 20-TT-90043 and 20-TT-90045. These temperatures shall be at least 30ºC above
+                  A4-33208-PRO-024
+                  Rev. 00
+                  H2 UNIT START-UP NARRATIVE
+
+
+
+           down point. If temperature decrease too much stop quench pumps and continue warming up
+           with nitrogen.
+       8. Overridden of the following interlocks shall be removed:
+               a. Low Low Quench Pot Outlet Temperature, 20-TZILL-90036. It will be activated when
+                  20-TZI-90036 measures 330ºC
+               b. Low Low Differential Pressure spillback E-1377, 20-PDZILL-90085. It will be activated
+                  when 20-PDZI-90085 measures 8 bar.
+
+7.5.2 Process steam introduction to Reformer
+Before introducing steam, following conditions must be accomplished and verify by operator:
+          Nitrogen temperature at the outlet of the reformer, measured in 20-TT-90042A/B/C or 20-TT-
+           90041 is 500ºC
+          Generated steam flow is, at least, 30% of the design steam flow. Check this flow in 20-FT-90020
+           in the export steam line.
+          Pressure in E-1372 is at least 5 barg. 20-PIC-90022 is in auto.
+          Temperature of process line from reformer outlet to BFW preheater, E-1373, inlet shall be at
+           least 30ºC above dew point. HTS catalyst bed shall be at least 30ºC above dew point
+          Quench pot, E-1377, is in service and HTS inlet control loop is in auto.
+          WHB level and pressure control loops are in auto (They shall be in auto prior to start the burner
+           lighting)
+          Once steam is fed to the reformer, check reformer inlet temperature, 20-TT-90034, is above
+           350ºC. If temperature in this point is below 350ºC remove steam and continue preheating with
+           nitrogen
+          Manual isolation valves of 20-FV-90074 shall be opened but check 20-FV-90074 is totally close.
+          Check quality of the produced steam is acceptable for use in the process.
+       Note: The steam is considered acceptable for use in the process when the overhead steam and the
+       liquid blowdown from WHB meets specific quality criteria, according with VGB-S-010-T-00 “Feed
+       Water, Boiler Water and Steam Quality for Power Plants/Industrial Plants”.
+It is very important to ensure no liquid water reaches neither reformer tubes nor convective coils. In order
+to avoid condensate damage due to carry-over condensed water, it is recommended to warm-up the steam
+line to the mixing tee with steam. To introduce steam to the reformer, follow the next steps:
+       1. Check 2” manual valve in steam line upstream the process-steam mixing tee is closed and open
+          ¾” vent valve located upstream this valve
+       2. Open the manual valves located on the steam line upstream and downstream of the steam
+          control valve 20-FV-90019.
+       3. Open 20-FV-90019 in manual and check steam flow is around 200 kg/h. 20-FV-90019 shall be
+          opened in a ramp or in small steps. Keep venting this steam during approximately 1 minute (to
+          be adjusted during testing) to warm-up the line.
+       4. Once steam flow is stable and line has been warmed-up, place 20-FIC-90019 in auto and set
+          minimum 215 kg/h and preferred 285 kg/h (30%-40% of design flow)
+       5. Open the 2” manual valve in steam line upstream the process-steam mixing tee and close the
+          vent valve.
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+        6. Open isolation valves located upstream and downstream BFW to desuperheater E-1378, control
+           valve, 20-FV-90074. Place 20-TIC-90034 and 20-FIC-90074 in auto (cascade control). Set SR
+           inlet temperature at 550ºC. Check E-1375B outlet (SR inlet) temperature, 20-TT-90034 and 20-
+           TZT-90070 to ensure there is no risk of condensation.
+        7. Raise steam pressure in the boiler to 8 barg (to be adjusted during testing), with 20-PIC-90022.
+        8. Once steam flow is established adjust nitrogen flow to approximately 125 Nm3/h (to be
+           adjusted during testing), closing 20-FV-90027. Since this moment, a mixture of nitrogen and
+           steam circulates through the reforming section. FIC-90027 can be placed in auto if it is preferred.
+        9. Increase make-up fuel to the burner to increase furnace temperature at a ramp of maximum
+           100ºC/h. Reformer temperature shall be increased up to 750ºC before introducing natural gas.
+           Check temperature in E-1375A/B to ensure is below their design temperature. If temperature in
+           these points is too high stop ramp temperature and increase steam flow.
+        10. At the same time reformer temperature is raised up to increase steam flow to the reformer up
+            to 350 kg/h (50% of design case flow). If not enough steam is produced increase steam flow up
+            to 285 kg/h (40% of design case)
+When process steam is introduced, condensate will accumulate in the process condenser separator, F-
+1374. Level controller 20-LIC-90075, shall be in auto.
+
+7.6 Feedstock (Natural Gas) introduction to Reformer.
+The following conditions shall be verified by the operator prior to introduce natural gas to the Reformer:
+   a. Average outlet temperature of the reformer tubes is minimum 700ºC, measured by 20-TZE-
+      90042A/B/C.
+   b. Reformer inlet temperature is above 500ºC, measured by 20-TZE-90070.
+   c.   Desulphurizer, D-1371, temperature is above 320ºC, measured by 20-TZE-90031.
+   d. Steam flow to reformer, measured in 20-FT-90033 is above 285 kg/h (if possible it is preferred to
+      have 350 kg/h of steam)
+   e. WHB pressure is at least 8 barg (to be adjusted during testing), measured by 20-PZE-90040A/B/C.
+   f.   Reformer temperature controller 20-TIC-90067B, NG flow controller, 20-FIC-90028 and pressure
+        controller 20-PIC-90014A/B are in auto.
+If above conditions are accomplished, the logic will remove the override of the following interlocks:
+            a. Low Low Steam to Carbon ratio, 20-FFILL-900232B
+            b. Low Low Steam Flow to steam reformer, 20-FZILL-90033.This trip will be activated if the
+               above conditions are accomplished and if steam flow is above 380 kg/h (Trip value is 360
+               kg/h). Operator shall check that this trip is active before feeding NG to the reformer.
+            c.   Low Low Pressure 20-PZT-90059 will be activated after 20 minutes since accomplishing
+                 above conditions
+After that, operator can prepare the system to add natural gas to tubes:
+   1. Stop nitrogen flow through the desulphurization section. Close 1 ½” manual valve in nitrogen line at
+      20-FV-90027 inlet and 1 ½” manual valve at nitrogen battery limit. Place 20-FIC-90027 in manual
+      mode and close 20-FV-90027
+   2. Adjust process backpressure with 20-PV-90084 to 4 barg (to be adjusted during testing. The
+      objective is to have 5 barg at the inlet of the reformer to perform the catalyst reduction)
+                 A4-33208-PRO-024
+                 Rev. 00
+                 H2 UNIT START-UP NARRATIVE
+
+
+
+  NOTE: Verify HTS temperature is above dew point after increasing process pressure
+  3. Start Compressor.
+          1) First at all, the operator shall reset pushbutton “Reset” to clear any previous shutdown
+          2) Second the operator will check that main equipments and main control loops are in auto
+          3) Then, the operator shall start-up manually NG and oil coolers and the sump oil electric
+             heaters
+          4) Then, the operator will decide if nitrogen purge is needed or not pushing “Compressor purge
+             selector: Yes/not” button, 20-HS-90119.
+              Warning: Purge in the natural gas compressor is done to remove the air in the pipeline
+              before starting. If Natural gas is combined with air and compressed, it can explode. For such
+              reason it is recommended to purge after long idle periods or when it is suspected that air
+              can be entrapped in the compressor pipe line. The purge uses N2 to remove the entrapped
+              air.
+              To perform the purge, operator will do following actions:
+                  a) Close the NG manual valve located in NG-900101, upstream of the compressor
+                     skid in the common line and will open de N2 manual valve located in N2-900125.
+                     Check manual valves of nitrogen lines to other services are closed (valves in lines
+                     LN-900109, LN-90019, LN-900120, LN-900111, LN-900121, LN-900122 and LN-
+                     900124), if they are not going to be purged at the same time.
+                  b) Open manual valves located in lines NG-900117 and NG-900101 at the inlet of
+                     each compressor.
+                  c) Close manual valve located in NG-900102, at the outlet of the compressor skid
+
+
+
+
+FIGURE 7-2. SCHEME OF MANUAL VALVES POSITION FOR PURGING COMPRESSOR SKID
+
+
+
+          5) Select which compressor is going to operate. Push 20-HS-90117A for 20-C-1371A and 20-
+             HS-90122A for 20-C-1371B. Now, it starts an automatic sequence:
+                  d) Open blowdown valve, 20-XV-90309
+                  e) Open inlet valve: 20-XZV-90301A for 20-C-1371A and 20-XZV-90301B for 20-C-
+                     1371B
+      A4-33208-PRO-024
+      Rev. 00
+      H2 UNIT START-UP NARRATIVE
+
+
+
+        f)     Open recycle valve: 20-PV-90025A for 20-C-1371A and 20-PV-90025B for 20-C-
+               1371B
+        g) Purge pipe line for 120 seconds
+        h) Close recycle valve: 20-PV-90025A for 20-C-1371A and 20-PV-90025B for 20-C-
+           1371B
+        i)     Purge compressor cylinder for 120 seconds (adjustable)
+        j)     Close blowdown valve 20-XZV-90309
+        k) Close inlet valve: 20-XZV-90301A for 20-C-1371A and 20-XZV-90301B for 20-C-
+           1371B
+        l)     Open recycle valve: 20-PV-90025A for 20-C-1371A and 20-PV-90025B for 20-C-
+               1371B
+        m) Purge end close.
+6) After purge, the operator will open the natural gas manual valve located upstream of the
+   compressor skid in common line and will close the N2 manual valve located upstream of
+   the compressor skid in the common line. The program shall wait for the operator
+   confirmation, pushing 20-HS-90128.
+7) When HS-90218 is pushed following automatic sequence starts:
+             a)Pre-lube oil pump starts up:
+                   •   20-YS-90116A signal for 20-G-1380B
+                   •   20-YS-90119A signal for 20-G-1390B
+               By-passes for Low Low Lube oil pressure and Low Low Lube oil flow will be
+               automatically settled in this step to allow the start-up- By-pass shall be reactivated
+               after 5 minutes (adjustable) in any case.
+             b) Once pressure in 20-PZT-90136A/B is 2,1 barg a timer of 120 seconds (adjustable)
+               starts. Once this timer is over the main motor of the compressor starts-up.:
+                   •   20-YS-90117A signal for 20-C-1371A
+                   •   20-YS-90112A signal for 20-C-1371B
+             c) Compressor main motor run signal is turned on:
+                   •   20-YI-90117 signal for 20-C-1371A
+                   •   20-YI-90112 signal for 20-C-1371B
+             d) When pressure measured in 20-PZT-90136A or 20-PZT-90136B achieve 3,1 barg,
+               after 5 seconds pre-lube oil pump will stop:
+                   •   20-YS-90116B signal for 20-G-1380B
+                   20-YS-90119B signal for 20-G-1390B
+               By-passes for Low Low Lube oil pressure and Low Low Lube oil Flow will be
+               automatically de-activated in this step
+8) When compressor oil temperature, measured in 20-TT-90317A/B is above 16ºC and
+   operator has completed a visual check (there is no vibrations and all valves are in their
+   correct position) are ok push button 20-HS-90123 “Oil compressor conditions OK”. Then,
+   lamp 20-XL-90124 “Compressor ready to load” turn on. Operator will check visually in the
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+                operator screen that 20-TT-90317A/B is above 16ºC and will push button confirmation for
+                further proceeding.
+           9) Verify NG manual valves at the inlet and the outlet of the compressor skid are open.
+           10) Push 20-HS-90125 “Load compressor”. Logic will be open suction valve 20-XV-900310A/B
+               and the discharge valve, 20-XV-90308, and will place by-pass control valve, 20-PV-
+               90025A/B, in auto mode
+           11) Finally, Lamp 20-XL-90126 “Compressor in load” will turn on
+   4. With 20-FV-90027 closed, increase NG pressure. Place 20-PIC-90025A/B are in auto. Pressurized
+      slowly up to 10 barg (To be adjusting during testing). Fix a pressure ramp of 0,5 bar/min (Adjustable)
+   5. Slightly open natural gas control valve, 20-FV-90027. Establish a natural gas feed flow of
+      approximately 5-10% of design flow (11-22 kg/h) and place 20-FV-90027 in auto mode
+   6. Place in auto the complete Reformer control loop: Feedforward, 20-TIC-90041, 20-TIC-90067A/B,
+      20-FIC-90028 and 20-PIC-90014A/B. SP of 20-TIC-90041: 750ºC
+   7. Place in auto the radiant chamber pressure controller 20-PIC-90071, to control the draft in function
+      of the reformer load.
+   8. Place 20-TIC-90029 in auto and set 350ºC
+      NOTE: ensure that required quench water is not zero. Since there is more than 500ºC at the outlet
+      of the reformer water shall be fed to the Syngas quench, E-1377, even though if desired HTS inlet
+      temperature is not achieved.
+   9. The heat requirement in the reformer will increase as the endothermic steam reforming reaction
+      begins; this will cause a reduction in the reformer exit temperature and therefore the reformer firing
+      should be increased to maintain the required exit temperature. Temperature control loop, 20-TIC-
+      90041 is in auto, so it adjusts natural gas to burner flow to keep the temperature in the desired
+      value.
+   10. If at any time the Reformer process outlet temperature measured by 20-TIC-90041 falls below,
+       650ºC, the flow of natural gas feed to the process should be immediately shut off to prevent coking
+       of the catalyst tubes.
+      Note: Natural gas composition must be analyzed periodically to ensure that no chlorides and/or
+      meals are present. See Appendix 2
+
+7.7 Steam Reformer Catalyst Reduction
+In this section it is described the procedure that must be followed to reduce reformer catalyst. Catalyst must
+be reduced always. First reduction will be longer but the following ones will be shorter. Catalyst reduction
+is carried on with natural gas. The hydrogen resulting from the thermal cracking of the hydrocarbon feed
+gas serves as reducing agent. The reduced catalyst becomes active and promotes the reforming reaction,
+thus forming more hydrogen.
+It is possible to reduce catalyst reduction time if there is available Hydrogen from bottle.
+To perform catalyst reduction reformer inlet temperature must be 525 – 550ºC. 20-TIC-90034 shall be in
+auto with a set point of 550ºC.
+During start-up, it is essential to monitor the tube wall temperature of all Reformer tubes using an optical
+pyrometer and visually monitor all the Reformer tubes for signs of “Hot Spots”.
+   1. Slowly increase natural gas up to 47 kg/h to adjust S/C ratio to 7.
+   2. While the natural gas rate is being increased to this level, the reformer exit temperature should be
+      increased to the design value, 850ºC. This ramp shall be done in 2-3 hours.
+                  A4-33208-PRO-024
+                  Rev. 00
+                  H2 UNIT START-UP NARRATIVE
+
+
+
+TABLE 7-2. MAIN PARAMETERS AND RAMPS FOR REFORMER CATALYST REDUCTION
+
+                 Steam        NG flow,        SR Inlet     SR outlet
+                                                                                       NG        SR Temp.
+               flow, kg/h       kg/h         Temp, ºC      Temp, ºC
+                                                                         Time, h      ramp,        ramp,
+                  20-FT-       20-FT-          20-TT-       20-TT-
+                                                                                    kg/h/min      ºC/min
+                  90019        90027           90034        90041
+ Initial
+                  350           11 - 22      525 -550         750
+ point, t1
+                                                                            2          0,3          0,83
+ Final
+                  350            47*          525-550         850
+ point, t2
+
+*Catalyst vendor recommends performing the catalyst reduction with a S/C of at least 7. It can be done with
+a higher S/C if it is required.
+Before starting NG ramp up reformer temperature control loop must be place in auto mode. (See “H2 Unit
+Control Narrative”)
+   3. Adjust if its required set point of pressure in 20-PIC-90084 to keep 5 barg at the inlet of the steam
+      reformer, measured in 20-PT-90035. Maintain WHB pressure around 4 bar above plant pressure,
+      to ensure adequate steam supply and flow to the catalyst tubes.
+Note: when increasing pressures, make a small increase to the steam system pressures first and then
+make a small increase in the process pressure. This method with aid in preventing the inadvertent backing
+out of steam from the process
+   4. During the first reduction, these conditions (S/C:7, Steam flow= 350 kg/h; SR exit temperature:
+      850ºC) should be held for 4-8 hours, until reduction is complete which can be checked for by
+      monitoring the methane slip. This time should be reduced to 2 hours for the following start-ups.
+      During the reduction period, it is important to maintain the tube inlet temperature as high as possible
+      to ensure catalyst reduction at the tube inlet.
+   5. Check methane concentration at the outlet of the reformer at least once per hour, to verify the
+      catalyst is being reduced. As the catalyst gradually reduces, more methane will be reformed.
+   6. The reformer catalyst is considered completely reduced when methane slip in the syngas reaches
+      a steady value and is less than 0,1 % (dry mol).
+NOTE: It is required that the reduction process of the catalysts during plant start up is appropriately
+monitored via analysis of composition
+
+7.8 HTS Catalyst reduction
+In this case, no separate reduction procedure is required for high temperature shift catalyst as the
+introduction of process gas serves to activate the catalyst bed. So, HTS catalyst reduction will start at the
+same time as SR catalyst reduction (H2 and CO generated in SR will reduce HTS). The commissioning of
+the HTS catalyst can be performed in the following manner:
+    1. Set the Reformer conditions as described in the section above.
+    2. Check the HTS inlet temperature controller (20-TIC-90043) is in automatic with a set point of 333ºC.
+    3. Observe the inlet and outlet temperature of the reactor. Initially the outlet temperature (20-TT-
+       90047) will be less than the inlet temperature (20-TIC-90043). Once the reduction process begins
+       the outlet temperature will start increasing. At the end of the reduction process, the outlet
+       temperature will spike high and after that it will start to decrease to the normal temperature
+       difference between inlet and outlet.
+    4. Catalyst reduction can start about 150ºC once process gas is circulating through the bed and
+       hydrogen is present. Reduction will continue gradually until the normal operating temperature is
+                  A4-33208-PRO-024
+                  Rev. 00
+                  H2 UNIT START-UP NARRATIVE
+
+
+
+        reached. In this plant when natural gas is fed to the reformer and process gas achieve the HTS,
+        the reactor will normally be at a higher temperature (probably around 250ºC).
+   5. Check flow of process gas through the HTS is in the range 200 – 1000 Nm3/h to ensure an adequate
+      weight hourly space velocity.
+   6. CO outlet concentration should be checked every hour during the reduction procedure. After a
+      steady composition has been reached in the reformer outlet and the outlet temperature (20-TT-
+      90047) is constant, CO outlet concentration should be stable too.
+NOTE: It is required that the reduction process of the catalysts during plant startup is appropriately
+monitored via analysis of composition
+
+7.9 Preparation for start-up of PSA Unit
+Once Reformer and HTS catalysts reduction has been completed, increase steam and natural flows and
+back pressure to prepare the system to connect to the PSA. Increase load to 32% (turndown conditions)
+or a maximum of 45%.
+   1. Increase steam flow to the minimum value of normal operation, 428 kg/h, 60% of design flow,
+      keeping constant the S/C ratio at 7:1. To do that increase at the same time natural gas flow to 57
+      kg/h (26 % of design flow). In order to guarantee that the S/C ratio does not fall below the desired
+      value, increase steam flow first and then natural gas flow.
+   2. Then, increase Natural gas flow in stages until S/C of 5,7 (NG: 70,2 kg/h), keeping constant steam
+      flow, and system pressure. If it is preferred natural gas flow can be increased until S/C 4 (NG: 99
+      kg/h, 45% load)
+            2.1. Check the methane concentration in the reformer exit gas after each change to ensure that
+                 it stays at a low steady value. If the methane concentration increases or the tubes show
+                 hot zones, continue the reduction for a further period at a S/C ratio of 7. Then increase
+                 once again the natural gas to the design S/C ratio.
+            2.2. Increase PSA inlet backpressure up to 10 barg in steps (changes of pressure shall be
+                 done in ramp)
+            2.3. At the same time back pressure is increased, increase WHB and natural gas compressor
+                 discharge pressures, 20-PIC-90022 and 20-PIC-90025A/B, to 15,7 and 15,8 barg
+                 respectively. WHB pressure shall be increased in a ramp of maximum 0,5 bar/min. verify
+                 that temperature ramp is lower than 2ºC/min.
+            2.4. Place in auto “three elements” WHB level control. First place in auto the 20-FIC-90092 and
+                 the push the bottom 20-HS-90220
+            2.5. Place in auto th blowdown conductivity control, 20-AIC-90009
+With the combined steam flow to the process at 60% rates and the steam to carbon ratio at 5,7:1, the total
+plant load should be near 32%. Place the natural gas feed controller 20-FIC-90027 and the steam flow
+controller 20-FIC-90019 in cascade mode. The plant capacity 20-HC-900225 should be set at 32% rates
+and the steam to carbon ratio controller 20-HC-90226 should be set at 5,7:1. Place the 20-HC-90026 in
+auto (S/C is calculated as a function of the feed flow)
+Note: From this point forward, plant capacity should be controlled by changing the setpoint of the plant
+capacity controller, 20-HC-90225, and S/C ratio by changing the set point of 20-HC-90226.
+See Appendix 2, where there is a table which the recommendation for analysis to be followed during the
+plant start-up.
+
+7.10 Start-up of PSA Unit
+                  A4-33208-PRO-024
+                  Rev. 00
+                  H2 UNIT START-UP NARRATIVE
+
+
+
+Once the plant has been stabilized at 32% (to be adjusted during testing) of load and S/C 5,7:1, the
+Reformer methane slip is at the design value, and the Shift Converted carbon monoxide slip is at the design
+value, the PSA system may be placed in service.
+  1. Verify that the PSA system has been leak tested and is free of oxygen. PSA vessels must be under
+     1 barg of nitrogen after leak test, with feed and product battery limit close.
+  2. Place the hydrogen export pressure controller valve, 20-PV-90054A in manual mode and close.
+     Verify the manual isolation valves associated with 20-PV-90054A are closed.
+  3. Place the hydrogen vent pressure controller valve, 20-PV-90054B in automatic mode with a set point
+     of 9,5 barg (to be adjusted during testing). Verify the manual isolation valves associated with the
+     hydrogen vent pressure control valve 20-PV-90054B are open.
+  4. Verify the PSA offgas pressure controller 20-PIC-90062 is in automatic mode with a set point of 0,3
+     barg (to be adjusted during testing) and the inlet and outlet manual valves associated with the PSA
+     offgas pressure control valve 20-PV-90062 are open.
+  5. Verify double block valves on offgas line to burner, 20-XZV-90107 and 20-XZV-90108, are close (20-
+     GZSC-90107 and 20-GZSC-90108)
+  6. Keep closed PSA inlet isolation valve, 20-XZV-90276 and open very slowly globe manual valve,
+     which is in 20-XZV-90276 by-pass, to feed gas to the PSA system. The feed rate should not be too
+     fast. Rise in the pressure of the adsorption tower shall be kept 1 bar/min
+  7. Verify all control and ON-OFF valves are in automatic mode
+  8. Start the PSA system. Push 20-HS-90290 “PSA start-up” button. Follow the start-up procedure
+     defined in the PSA’s vendor operating manual (See Document V-3320902010-0033 “PSA: Operation
+     Manual”):
+  9. Let PSA cycle
+  10. After 10-15 minutes PSA reaches the nominal pressure. Once PSA system is at normal operation
+      pressure, 9,5 barg open 20-XVZ-90276 and close de manual valve.
+  11. With the PSA running, slowly raise the set point of PSA inlet vent pressure controller 20-PIC-90084
+      up to 10,2 barg (to be adjusted during testing). This will switch the pressure control from 20-PIC-
+      90084 (venting of PSA inlet) to the hydrogen vent valve, 20-PV-90054B and the PSA offgas control
+      valve, 20-PV-90062. Verify the PSA inlet vent pressure control valve 20-PV-90084 is closed.
+  12. Run 1 hour venting the product, to having the hydrogen product on specification
+  13. Once the H2 product is on specification, the feed flowrate can be increased to the desired capacity.
+
+
+Initially, the hydrogen produced from the PSA unit is routed to the cold flare via hydrogen vent valve, 20-
+PV-90054B. After one hour running the hydrogen product is on specification and product battery limit can
+be opened.
+
+7.11 Establishing Hydrogen Product Export
+When the hydrogen product is at specified purity, establish Hydrogen product export.
+  1. Open the 1 1/2“ isolation manual valves associated with the hydrogen export pressure control valve
+     20-PV-90054A
+  2. Slowly open the 1 1/2“ manual isolation valve at Hydrogen product battery limits.
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+  3. Very slowly open 20-PV-90054A and start a flow of hydrogen to battery limits. Monitor the hydrogen
+     vent control valve 20-PV-90054B as the flow of hydrogen is established (PTA Unit should indicate to
+     H2 Unit when it is read).
+  4. When the hydrogen vent pressure control valve 20-PV-90054B is nearly closed, place the hydrogen
+     export pressure controller valve, 20-PV-90054A in automatic mode with a set point of 9 barg, and
+     increase 20-PIC-90054B set point to 9,5 barg (to be adjusted during testing). In normal operation
+     20-PIC-90054B shall be around 0,2 bar higher than 20-PIC-90054A to avoid venting hydrogen if it is
+     not necessary.
+      *To agree with the PTA unit when place in auto Hydrogen production: Cascade Control 20-PIC-
+      76003 (H2 buffer tank pressure control) 20-FIC-90180 (Hydrogen flow control)
+
+7.12 Placing the PSA offgas Recovery System in Service
+Once the PSA system operation has been stabilized, the PSA hydrogen product is in specification and the
+Hydrogen Recovery Factor is above the minimum expected value, the PSA offgas recovery system can be
+placed in service. First, following action shall be done:
+   1. Verify the PSA offgas flow controller 20-FIC-90064 is in manual mode and the PSA offgas pressure
+      control valve 20-FV-90064 is closed.
+   2. Verify the PSA offgas vent valve 20-PV-90062, 20-PIC-90062B is in auto with a Set Point of 0,3
+      barg (to be adjusted during testing).
+   3. Open isolation valves associated with 20-FV-90064, the PSA offgas manual isolation valve located
+      on the Reformer burner inlet and the 4” manual valve in offgas line downstream offgas vent.
+   4. Check offgas composition. Several measurements shall be taken, to verify a stable composition,
+      before feeding the offgas to the burner. Verify LHV and H2 concentration of the offgas.
+Lamp “PSA OFFGAS LINE OPEN PERMISSIVE” (20-XZL-90287) will be lighted on local panel when the
+following permissives are verified by the logic:
+
+ 1.   Block valves on PSA offgas to burner line (20-XZV-90107 and 20-XZV-90108) are checked closed
+      by their closed limit switches (20-GZSC-90107 and 20-GZSC-90108) and vent valve on PSA offgas
+      to burner line (20-XZV-90109) is checked open by its open limit switch (20-GZSO-90109).
+ 2.   Pilot and burner flames are detected by 20-BZT-90090 and 20-BZT-90061/B
+ 3.   Interlock Z-9000 is healthy (required AOS are active, see section 7.3.4).
+ 4.   PSA offgas to burner Low Low Pressure trip signal on 20-PT-90088 is activated (and overridden, see
+      section 7.3.4).
+ 5.   Offgas drum pressure in 20-PT-90062 is stable above 0,2 barg (to be adjusted during testing).
+
+If any of the permissives mentioned above is lost, then “PSA OFFGAS LINE OPEN PERMISSIVE” (20-
+XZL-90287) will be turned off.
+
+If the lamp “PSA OFF GAS LINE OPEN PERMISSIVE” (20-XZL-90287) is lighted, then “PSA OFFGAS
+LINE OPEN” (20-HZS-90286) can be pushed by operator and the following actions will be carried out by
+the logic simultaneously:
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+  a) Bypass of PSA offgas Low Low Pressure interlock on 20-PT-90088 will be eliminated after 30
+      seconds from the order to open the PSA offgas to burner line “PSA OFFGAS LINE OPEN” (HZS-
+      90286).
+  b) Lamp “PSA OFFGAS LINE OPEN PERMISSIVE” (20-XZL-90287) is turned off on local panel.
+  c) Logic will send a signal to close vent valve in PSA offgas line (20-XZV-90109). Close limit switch (20-
+      GZSC-90109) shall be verified by the logic within 10 seconds.
+  d) After vent valve close limit switch is detected, logic will send a signal to open isolation valves in PSA
+      offgas line (20-XZV-90107 and 20-XZV-90108). Open limit switches of these valves (20-GZSO-
+      90107 and 20-GZSO-90108) shall be verified by the logic within 10 seconds.
+
+      NOTE: If limit switches are not verified in the correct position within 10 sec., isolation valves will be
+      commanded to set in their safe position (block valves closed, vent valve open).
+
+  e) When open limit switches of PSA offgas block valves (20-GZSO-90107 and 20-GZSO-90108) are
+      detected, lamp “PSA OFFGAS AVAILABLE” (20-XZL-90288) will light in local panel. Low Low
+      Pressure PSA Off gas to burner, 20-PZILL-90088, overridden shall be removed.
+      NOTE: “PSA OFFGAS AVAILABLE” (20-XZL-90288) is automatically eliminated by the logic anytime
+      the PSA offgas line is closed due to partial shutdown or total shutdown
+Then PSA offgas shall be feed to the burner:
+  1. Introduce a flow of PSA offgas to the Reformer burners by opening the PSA offgas flow control valve
+     20-FV-90064. As PSA offgas is introduced, reformer temperature control will reduce the flow of
+     natural gas to burner to keep constant total heat release.
+  2. As PSA offgas flow to the burner is increasing PSA offgas vent pressure control valve 20-PV-90062
+     will be closing. Increase 20-PIC-90062B up to 0,35 barg (to be adjusted during testing). When PSA
+     offgas is no longer venting through 20-PV-90062, PSA offgas to burner 20-FIC-90064 and 20-PIC-
+     90062A shall be place in auto and cascade. Set 20-PIC-90062A in 0,3 barg. Finally, all PSA offgas
+     shall be fed to the burner.
+
+7.13 Plant optimization at 60% load and S/C 3
+Once PSA is completely integrated in the plant operation increase load to 60% and adjust S/C ratio to 3:1
+To do that set 60% in 20-HC-90225 and 3 in 20-HC-900226. Prior to modify the set of load check there is
+a ramp of maximum 2%/min.
+Before continue increasing load to 100%, plant operation of all units should be checked and optimized to
+achieve design conditions once the following activities have been completed:
+     Reforming and Shift conversion catalyst reduction
+     PSA is in service
+     Hydrogen export is established
+     PSA offgas recovery system is in service
+     Reformer S/C ratio is at 3:1 and plant is stabilized at 60% of design capacity
+Make the following verifications:
+  a) Check Mass Balance of the unit.
+                   A4-33208-PRO-024
+                   Rev. 00
+                   H2 UNIT START-UP NARRATIVE
+
+
+
+  b) Check Heat Balance of the tubular reformer and of the Heat Recovery system (E-1375 and E-1372)
+  c) Check temperature wall temperature of the inlet and outlet pigtails.
+  d) Flue gases: monitor the Reformer flue gas oxygen content as indicated by 20-AI-90072. The design
+     Reformer flue gas oxygen content is approximately 1,9 vol% (dry), which corresponds to
+     approximately 10% excess air. At low capacity burner will be operate with higher excess of air.
+  e) Reformer: monitor the Reformer methane slip. At this point it should be around 2,75 vol%. If it is
+     higher, it means that the catalyst reduction has not been successfully completed.
+  f)   HTS: check CO slip at the outlet of the HTS. When fresh shift converter catalyst is placed in service
+       after the initial reduction, the CO slip may be lower than the design value. This is typically due to
+       higher catalyst activity from the freshly loaded catalyst. The CO slip will increase to the design value
+       over time as the catalyst ages. When the CO slip has increased above the designed value, it is
+       required to increase inlet temperature.
+  g) PSA system: verify that hydrogen product purity is in specification and determine the PSA system
+     hydrogen recovery
+See Appendix 2, where there is a table including the recommendation for analysis to be followed during the
+plant start-up.
+
+7.14 Increasing load to 100%
+Once PSA offgas recovery system is in service and all the plant is stable at 60% capacity, with a steam to
+carbon ratio of 3:1 and verifications described in the previous section has been checked, load can be
+increase up to 100% in a ramp of 2%/min. Load changes shall be done in stages of maximum 10%.
+At this point, plant capacity is controlled by changing the setpoint of the plant capacity controller, 20-HC-
+90225.
+The ramp-up of load can be adjusting according with following table.
+
+
+TABLE 7-3. MAIN PARAMETERS LOAD RAMP-UP
+
+ Load (%)          S/C           Natural Gas    Steam mass H2 product      PSA inlet
+                                 mass flow,     flow, kg/h   mass flow,    pressure, barg
+                                 kg/h                        kg/h
+              60             3            132,9          428         37,08              10
+              70             3            155,1          500         43,26              10
+              80             3            177,2          571         49,44              10
+              90             3            199,4          643         55,62              10
+             100             3            221,5          714          61,8              10
+
+NOTE: Hydrogen flowrate are calculated without considering H2 recycle stream, F-1376, which means is
+hydrogen produced only by the steam reformer. It has been calculated considering a Natural Gas with a
+molecular weight of 17,4. Periodically analysis of natural gas composition shall be done, to adjust control
+parameters if it is required and to ensure that no chlorides and/or metals are present. See Appendix 2
+
+7.15 Introduction of Hydrogen Purge stream, F-1376
+                      A4-33208-PRO-024
+                      Rev. 00
+                      H2 UNIT START-UP NARRATIVE
+
+
+
+    Hydrogen Unit, X-1370, it is prepared to receive the Hydrogen purge stream, F-1376, once that the PSA is
+    operating, and the plant is stable. So, The Hydrogen Unit can receive and manage this stream at any
+    moment once the system has been stabilized.
+    To feed H2 purge stream, F-1376, to the PSA follow next steps:
+      1. Check 20-PCV-13229 (contractor side) is close and all the Hydrogen recycle from the Hydrogen
+         Recovery KO Pot, F-1356, is vented.
+      2. Open 1 ½” manual isolation valve at battery limit and the 1 ½” manual valve at the outlet of the F-
+         1378.
+      3. Slowly open the 20-PCV-13299 to stablish a minimum flow of the Hydrogen recycle stream to the
+         PSA.
+      4. To keep the same Hydrogen export flow, reformer capacity shall be reduced as Hydrogen purge
+         stream to PSA is increasing. Place 20-FIC-90180 in auto and 20-FIC-90225 (capacity control) in
+         cascade mode to adjust automatically reformer capacity as hydrogen purge stream flow increases.
+      5. Once pressure is stable, place 20-PIC-13229 in control and increase little by little the set point of
+         pressure until its normal value.
+
+
+
+
+    8 ANNEX 1. MAIN PARAMETERS DURING START-UP
+
+    In table 8-1, Set point of main parameters, for each step of the start-up sequence, are shown. Some values
+    are tentative, and they shall be reviewed and adjusted during testing.
+
+
+    TABLE 8-1. MAIN SET POINT VALUES DURING THE START-UP SEQUENCE OF THE H2 UNIT
+
+                                                                                         SR        SR         HTS
+                        N2      Steam       NG      PSA inlet    C-1371      WHB
+                                                                                        Inlet    Outlet      inlet
+#   Description        Flow,     flow,     flow,      pres.      press.      press.
+                                                                                       Temp.     Temp.      Temp.
+                       Nm3/h     kg/h      kg/h       barg        barg        barg
+                                                                                         ºC        ºC          ºC
+                       20-FT-                                   20-PIC-                  20-
+                                20-FIC-   20-FIC-   20-PIC-                 20-PIC-     TIC-     20-TIC-   20-TIC-
+                       90027                                    90025A/
+                                90019     90027      90084                   90022     90034     90041      90043
+                        (1)                                        B
+    Reformer                                                                              -
+1   Warm-up with        250        0         0         1             -        5 (3)                500     100 (4)
+    Nitrogen
+                       A4-33208-PRO-024
+                       Rev. 00
+                       H2 UNIT START-UP NARRATIVE
+
+
+
+    Introduction of
+2                        125      214,2       0          1            -         5 (3)      >350       500      160 (4)
+    Steam (30%)
+    Adjust steam
+3                        125       357        0          1            -         5 (3)      >350       750      250 (4)
+    flow to 50%
+    Introduction of                                                                        525-
+4                         0        357     11,075       4 (2)        10         5 (3)                 750      333 (4)
+    NG (5%)                                                                                550
+    Catalyst
+5   Reduction (S/C        0        357      47,45       4 (2)        10         8 (3)       550       850        333
+    7)
+    Adjust steam
+6                         0       428,4     56,94       4 (2)        10         8 (3)       550       850        333
+    flow to 60%
+    Preparation for
+    PSA connection
+7                         0       428,4      70,2        10         15,8        15,7        550       850        333
+    (32%, S/C 5,7)
+    (5)
+    Stabilization at
+8   60% load and          0       428,4    132,87        10         15,8        15,7        550       850        333
+    S/C 3
+    Stabilization at
+9   100% load and         0        714     221,45        10         15,8        15,7        550       850        333
+    S/C 3
+
+    (1) Nitrogen flow is measured with Natural gas flowmeter 20-FT-90027, and it is adjusted with the 20-FV-
+    90027 and the globe valve located at battery limit.
+    (2) Tentative value. Adjust PSA inlet pressure to have 5 barg at the inlet of the Reformer, 20-PT-90035.
+    (3) Tentative value. Adjust WHB pressure to ensure a good control of steam flow to the reformer
+    (4) Tentative value. Adjust during testing. SP of 20-TIC-90043 shall be at least 20ºC above dew point to
+    ensure there is no risk of condensation. Additionally, it is important to ensure water is feed to quench pot
+    E-1377, since SR outlet is above 500ºC.
+    (5) This step can be done at a higher load if it is preferred. A maximum of 45% load and S/C 4 is allowed
+    in operation without PSA (no offgas to burner)
+
+
+    During steps 1 and 2, it is possible that HTS inlet temperature will be lower than the indicated set point. It
+    is not a problem, as long as temperature is at least 30ºC above dew point before feeding steam. It is also
+    import, that temperature is not higher than 250ºC when steam is introduced to the HTS just in case catalyst
+    is to dry and rehydration can raise significantly reactor temperature.
+                  A4-33208-PRO-024
+                  Rev. 00
+                  H2 UNIT START-UP NARRATIVE
+
+
+
+
+9 ANNEX 2. ANALYSIS ROUTINE DURING START-UP
+
+The following table shows the recommendations for analysis routines to be followed during the plant start-
+up. This analysis will provide with information to help identify possible failures.
+
+
+TABLE 9-1. RECOMMENDED ANALYSIS ROUTINE FOR START-UP
+
+                         Frequency
+      Sample                                 Target species                         Comments
+                       during start-up
+                                                                 Max. 10 ppmv H2S
+                                                                 No Organic S
+                                           H2S, Organic
+                                                                 No Organic or Inorganic Chlorides
+ Natural Gas          Once before plant    Sulphur, Heavy
+                                                                 No Heavy metals
+ Feed                 start-up             Metals,
+                                                                 Plant cannot operate if Natural Gas Feed
+                                           Chlorides
+                                                                 contains Organic Sulphur species, Chlorides or
+                                                                 Heavy Metals
+ Desulphurizer        Once right after
+                                           H2S                   <0.1 ppmv
+ Gas Outlet           natural gas flows
+                  A4-33208-PRO-024
+                  Rev. 00
+                  H2 UNIT START-UP NARRATIVE
+
+
+
+                     through the
+                     reactor
+Reformer
+Process Gas          Hourly          CH4, H2, CO, CO2
+Outlet
+HTS Gas Outlet       Hourly          CH4, H2, CO, CO2
+Purge Gas                            CH4, H2, CO, CO2
+                     Hourly
+Stream                               and contaminants
+PSA Gas Inlet        Hourly          CH4, H2, CO, CO2
+PSA Product                          CH4, H2, CO, CO2
+                     Hourly
+Hydrogen                             and contaminants
+PSA Offgas           Hourly          CH4, H2, CO, CO2   Alternative: Wobbe index analysis
+                                     Emissions (NOx,
+Flue Gas Outlet
+                                     CO, CO2)
+

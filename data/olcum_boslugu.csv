@@ -1,0 +1,13 @@
+eksik ölçüm,kaybedilen/zayıflayan KPI,etki,öneri,öncelik
+"NG ve offgas bileşimi (LIMS, haftalık)","K02,K05,K06,K22,K27",S/C’deki karbon sayısı ve ısı salımı sabit H&MB bileşimine dayanıyor; vendor HC değerleri devreye alma dönemine ait,NG ve PSA offgas için LIMS numunesi,1
+"Portatif analizörün doğrulanması (HTS giriş, separatör, PSA giriş)","K18–K22,K29,K30",HTS giriş CO/CO2 oranı H&MB’nin 2 katı; lab GC kondensli numune almıyor,Aylık sertifikalı span gazı (H2/CO/CO2/CH4/N2) kontrolü SAHA’ya girilir; hesap serviside HTS karbon dengesi (fark >1.5 puan → şüpheli),1
+"Akış elemanı hesap sayfaları (FE-90171, 90180, 90064, 90019, 90027, 90020)","K02,K22,K27,K31–K33",DCS bloğu okunamadığı için kompanzasyon tasarım yoğunluğu bilinmeden yapılıyor,Enstrüman datasheet / orifis hesap sayfası projeye eklensin,1
+Sürekli CH4/CO analizörü (reformer çıkışı veya PSA girişi),"K18–K21,K47",SAHA kaydı düzensiz; vardiya içi katalizör ve S/C olayı görülmez,PSA girişine IR/GC analizör,2
+HTS yatak ΔP transmitteri (PDG-90046 yerine),K17,Katalizör aşınma/kirlenme trendi yok,"PDT, DCS’e",2
+"E-1375A çıkışı, proses tarafı sıcaklık","K10,K11",Kör coil döneminde A/B yük paylaşımı ayrılamaz,TT,2
+Reformer tüp cidar sıcaklığı,K46,8 tüplü tek brülörlü fırında aşırı ısınma yalnız yıllık termografiyle görülür,Aylık pirometre turu SAHA kaydına eklensin,2
+Desülfürizer çıkış H2S ve BFW/buhar kimyası numuneleri,"K14,K40",O&M numune noktaları LIMS’te değil,"LIMS’e tanımlansın (aylık H2S, haftalık BFW)",2
+Quench su debisi (akım 080),K45,Quench ısı dengesi kurulamaz,FT,3
+H2 vent ve offgas vent debisi,K25–K27,Kayıp yalnız vana açıklığıyla izlenir,Cv’den debi hesabı veya FT,3
+WHB blöf debisi,K35,Buhar dengesi kapanmaz,FT veya blöf vanası pozisyonu,3
+Baca (ID fan sonrası) O2 ve sıcaklık,—,Dolaylı fırın verimi hesaplanamaz,TT + O2 ya da periyodik portatif ölçüm,3

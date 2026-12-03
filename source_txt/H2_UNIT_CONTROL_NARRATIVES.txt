@@ -1,0 +1,2258 @@
+                                               New PTA Complex Project
+
+
+          CONTRACTOR PROJECT No.                   10330              UNIT
+
+
+PURCHASE ORDER No.            1033002100                              EQUIPMENT: X-1370
+
+
+REVIEW RESPONSE BY CONTRACTOR:
+
+CONTRACTOR review and comments do not indicate either responsibility or liability for accuracy and completeness of this document or
+alter any contractual terms and conditions:
+
+
+
+
+         REJECTED                                  REVIEWED WITH MINOR COMMENTS                   x    REVIEW WITHOUT COMMENTS
+
+
+
+         FOR INFORMATION                           REVIEWED WITH MAJOR COMMENTS
+
+
+         VOID                                      REVIEWED AS BUILT
+
+
+                                                                                             DATE:    30-NOV-2022
+VENDOR IDENTIFICATION:          TECNICAS REUNIDAS, S.A.
+
+
+DOCUMENT TITLE: H2 UNIT CONTROL NARRATIVES
+
+
+VENDOR DOCUMENT No: A4-33208-PRO-025                                         REV:     00   VDDR CODE: DES-0003
+
+
+TR DOCUMENT No.:        V-1033002100-X-1370-0262                             REV: C
+
+
+
+
+                                              This document is property of Técnicas Reunidas.
+
+                               Its reproduction without previous permission in writing is strictly forbidden.
+          A4-3208-PRO-025
+          Rev. 00
+          H2 UNIT CONTROL NARRATIVE
+
+
+
+
+                                  A4-33208-PRO-025
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+
+ 00   03/11/2022       AEL        GML         EAC      Issued For     Software Fat Test
+                                                     Construction   comments included
+
+  B   13/09/2022       AEL        GML         EAC      Issued for     Client comments
+                                                        Approval               included
+
+  A   24/06/2022       AEL        GML         EAC      Issued for          First edition
+                                                        Approval
+
+Rev    Date         Done     Check’d.   Approv’d    Description           Notes
+
+
+
+                                X-1370. H2 PRODUCTION UNIT
+                               A4-3208-PRO-025
+                               Rev. 00
+                               H2 UNIT CONTROL NARRATIVE
+
+
+
+CONTENTS
+1       INTRODUCTION ..................................................................................................................... 4
+
+2       GENERAL ............................................................................................................................... 4
+    2.1   Control philosophy .............................................................................................................. 4
+    2.2   General notes ..................................................................................................................... 4
+    2.3   Abbreviations ...................................................................................................................... 5
+
+3       FUNCTIONAL DESCRIPTION RELEVANT TO CONTROL LOOPS ..................................... 6
+    3.1    Flow Control Loops ............................................................................................................. 6
+      3.1.1    Steam to Carbon ratio and capacity control ............................................................... 6
+        3.1.1.1 Reference P&IDs ...................................................................................................... 6
+        3.1.1.2 Functional Description .............................................................................................. 6
+        3.1.1.3 Controlled Variable ................................................................................................... 7
+        3.1.1.4 Manipulated variables ............................................................................................... 7
+        3.1.1.5 Scheme ..................................................................................................................... 7
+        3.1.1.6 Block Description ...................................................................................................... 8
+    3.2    Temperature Control Loops .............................................................................................. 14
+      3.2.1    Reformer outlet Temperature control........................................................................ 14
+        3.2.1.1 Reference P&IDs .................................................................................................... 14
+        3.2.1.2 Functional Description ............................................................................................ 14
+        3.2.1.3 Controlled Variable ................................................................................................. 15
+        3.2.1.4 Manipulated variables ............................................................................................. 15
+        3.2.1.1 Scheme ................................................................................................................... 15
+        3.2.1.2 Block Description .................................................................................................... 15
+      3.2.2    HTS Inlet Temperature Control ................................................................................. 22
+        3.2.2.1 Reference P&IDs .................................................................................................... 22
+        3.2.2.2 Functional Description ............................................................................................ 23
+        3.2.2.3 Controlled Variable ................................................................................................. 23
+        3.2.2.4 Manipulated variables ............................................................................................. 23
+        3.2.2.5 Scheme ................................................................................................................... 23
+        3.2.2.6 Block Description .................................................................................................... 24
+    3.3    Level Control Loop............................................................................................................ 25
+      3.3.1    Waste Heat Boiler Level Control Loop...................................................................... 25
+        3.3.1.1 Reference P&IDs .................................................................................................... 25
+        3.3.1.2 Functional Description ............................................................................................ 25
+        3.3.1.3 Controlled Variable ................................................................................................. 25
+        3.3.1.4 Manipulated variables ............................................................................................. 25
+        3.3.1.5 Scheme ................................................................................................................... 25
+        3.3.1.6 Block Description .................................................................................................... 26
+    3.4    Pressure Control Loop ...................................................................................................... 29
+      3.4.3    Radiant Chamber Pressure Control.......................................................................... 29
+        3.4.3.1 Reference P&IDs .................................................................................................... 29
+        3.4.1.1 Functional Description ............................................................................................ 29
+        3.4.3.2 Controlled Variables ............................................................................................... 30
+        3.4.3.3 Manipulated Variables ............................................................................................ 30
+        3.4.3.4 Scheme ................................................................................................................... 30
+        3.4.3.5 Block Description .................................................................................................... 31
+      3.4.2    Hydrogen Product Pressure Control Loop ................................................................ 31
+                            A4-3208-PRO-025
+                            Rev. 00
+                            H2 UNIT CONTROL NARRATIVE
+
+
+
+      3.4.2.1 Reference P&IDs .................................................................................................... 32
+      3.4.2.2 Functional Description ............................................................................................ 32
+      3.4.2.3 Controlled Variable ................................................................................................. 32
+      3.4.2.4 Manipulated variables ............................................................................................. 32
+      3.4.2.5 Scheme ................................................................................................................... 32
+      3.4.2.6 Block Description .................................................................................................... 33
+    3.4.3    Offgas Pressure Control Loop .................................................................................. 34
+      3.4.3.1 Reference P&IDs .................................................................................................... 34
+      3.4.3.2 Functional Description ............................................................................................ 34
+      3.4.3.3 Controlled Variable ................................................................................................. 34
+      3.4.3.4 Manipulated variables ............................................................................................. 34
+      3.4.3.5 Scheme ................................................................................................................... 34
+      3.4.3.6 Block Description .................................................................................................... 35
+
+4     APPENDIX 1. LHV CALCULATION ..................................................................................... 36
+
+5     APPENDIX 2. FLOW COMPENSATION LOOPS ................................................................. 37
+    5.1.1    PSA inlet syngas flow compensation loop ................................................................ 37
+      5.1.1.1 Reference P&IDs .................................................................................................... 37
+      5.1.1.2 Block description ..................................................................................................... 38
+                     A4-3208-PRO-025
+                     Rev. 00
+                     H2 UNIT CONTROL NARRATIVE
+
+
+
+1 INTRODUCTION
+This document provides a functional description of the complex control loops in the X-1370, H2 Production
+Unit.
+
+
+
+2 GENERAL
+2.1 Control philosophy
+
+It is assumed that an increase in controller output (0 to 100%) causes the associated valve open, regardless
+of the failure mode of the valve or the action of the controller. Any action to reverse the signal will be invisible
+to the operator.
+The convection used in this document is that 0% output from a controller means 0% valve opening and vice
+versa, 100% controller output means 100% valve opening, regardless of control vale action.
+Direct acting and reverse acting controllers are used as described below:
+    a) A direct acting controller is a controller where the value of the output signal increases as the value of
+       the input (measured variable) increases relative to set point.
+    b) A reverser acting controller is a controller where the value of the output signal decreases as the value
+       of the input (measured variable) increases relative to set point.
+
+
+
+2.2 General notes
+
+    1. It is advised that the following items are not accessible to operators, e.g., by engineering key-lock:
+            •    Tuning parameter, such as gain, reset time and derivative time of controllers.
+            •    Any other “tunnelable” input parameters
+            •    Operating mode of protective (override) controllers
+    2. Bumpless transfer must be ensured in the following cases:
+            •    From a manual mode to an automatic mode
+            •    From an automatic mode to a cascade mode.
+    3. PID controller should implement an anti-windput mechanism when output is saturated.
+    4. Control actions of PID controllers have been defined such, that increasing controller output will cause
+       the control valve that is manipulated to open, and a decreasing output will cause the control valve to
+       close. Therefore, the control action is not affected by whether the spring action of the valve is failure
+       open or failure close. In case it is fail open, the controller output valve has to be reserved prior to being
+       processed as a field out signal.
+    5. Control valves should be able to be operated manually from DCS, logics are implemented in the control
+       cabinets supplied by TECNICAL-TR, HMI for operator monitoring and controlling from Control room
+       are implemeneted in Client's SCADA. Attention shall particularly be paid to split range control
+       strategies, in which, it shall be possible to manually override the output of each control element
+       independently. These “auto/man” stations have been included in some of the descriptions of the
+       control loops but not in all of them with the purpose of illustrating the various alternatives.
+    6. For the split range control strategies, the split points and therefore the characterization for each final
+       control element shall be established during the Implementation Phase. Preliminary values are
+                  A4-3208-PRO-025
+                  Rev. 00
+                  H2 UNIT CONTROL NARRATIVE
+
+
+
+       indicated in this document. Achieving a constant process gain over the whole range of the split range
+       control, shall be considered when assigning split points.
+  7. Whenever a block is included in a control path, it must support cascading, scaling, initialization and
+     back calculation to ensure bumpless transfers.
+  8. Individual calculation blocks (such as calculator, signal selector, etc.) are shown for clarity only. The
+     individual functions/calculations may be combined.
+
+
+
+2.3 Abbreviations
+
+AIC                   Composition Indicator Controller
+ARTH                  Arithmetic Block
+ARTHC                 Arithmetic Control Block
+AUTO                  Controller Automatic Mode
+DCS                   Distributed Control System
+ESD                   Emergency Shutdown System
+FC                    Valve closes on electric failure
+FIC                   Flow Indicator Controller
+FL                    Valve is kept on the last position
+FO                    Valve opens on electric failure
+HFR                   PSA Hydrogen Factor Recovery
+HTS                   High Temperature Shift Converter Reactor
+LIC                   Level Indicator Controller
+MAN                   Controller Manual Mode
+OP                    Output of a controller/calculator/transmitter
+PIC                   Pressure Indicator Controller
+P&ID                  Piping and Instrument Diagram
+PID                   Proportional Integral Derivative Controller
+PV                    Process value, or measured value
+SAE                   Electric Supply System
+S/C                   Steam to Carbon Ratio
+SP                    Set Point
+SR                    Steam Reformer Reactor
+TIC                   Temperature Indicator Controller
+                     A4-3208-PRO-025
+                     Rev. 00
+                     H2 UNIT CONTROL NARRATIVE
+
+
+
+3 FUNCTIONAL                     DESCRIPTION                   RELEVANT                   TO       CONTROL
+  LOOPS
+
+3.1 Flow Control Loops
+3.1.1 Steam to Carbon ratio and capacity control
+
+3.1.1.1 Reference P&IDs
+Refer to the following P&IDs:
+        V-1033002100-X-1370-0007_SH_1
+        V-1033002100-X-1370-0007_SH_2
+        V-1033002100-X-1370-0007_SH_3
+        V-1033002100-X-1370-0007_SH_4
+        V-1033002100-X-1370-0007_SH_12
+
+
+
+3.1.1.2 Functional Description
+The objective of this control loop is to control Steam and Natural Gas flows to the reformer to meet the load
+and the Steam to carbon ratio (S/C) established by the operator.
+Plant capacity is defined as:
+
+
+
+                                                  %                     100%
+                                                                   %
+
+
+
+To calculate the steam to carbon ratio, 20-FY-90232, a conversion to mole/h flow rates for both the steam and
+the feed is required. The conversion factors are constant. Therefore, we can combine them into a single term:
+
+
+                                              !
+                                                            !& !       !( $& !        $        !
+                " #$     % &     '                !
+
+
+The constant conversion factor, C1, is unique and is dependent on the composition of the natural gas feed.
+Considering Natural Gas composition from the design basis conversion factor, C1, will be:
+
+
+                                       ) " #$         % &      17.4
+                                  1                                          0.9305
+                                        ) *2,         2      18 1.0389
+
+
+        NOTE: C2=1.0389 = ∑(molar fraction component (i) * number of atoms of C component (i)) for NG
+
+
+If natural composition varies significantly this factor shall be reviewed.
+For the capacity control of the unit two inputs are required. The desired plant rate, set by 20-HC-90225, and
+the desired S/C ratio set by the operator, 20-HC-90226. Capacity plant, 20-HC-90225 can be set by the
+                     A4-3208-PRO-025
+                     Rev. 00
+                     H2 UNIT CONTROL NARRATIVE
+
+
+
+operator or by an external set point. In normal operation capacity plant have an external SP from the 20-FIC-
+90180 (required hydrogen flow to PTA). Hydrogen flow controller, 20-FIC-90180, adjust plant capacity to
+achieve required Hydrogen flow to the PTA (a signal from the pressure controller of the H2 drum, upstream
+H2 compressor, is sent to H2 Unit)
+To protect the H2 Unit, the capacity control uses a cross-limiting control scheme to ensure the process feed to
+the reformer is always steam rich. If plant rates are increasing the steam flow will increase first. If plant rates
+are decreasing the natural gas feed rate will decrease first.
+An ideal calculation based on the desired steam to carbon ratio is performed for both steam and natural gas
+flow rate.
+A high signal selector 20-FY-90231, compares the steam demand calculated by 20-FY-90233 against the
+operating total steam flow signal 20-FY-90228, which calculates the water feed as a function of S/C introduced
+by operator in 20-HC-90226, and real NG flow. The output of the high signal selector is the required total steam
+flow to SR. Finally, 20-FY-90234 calculates the set point for the steam flow controller 20-FIC-90019 by
+subtracting the BFW flow to E-1378, measured by 20-FT-90074, to the total required steam to SR. This control
+scheme is designed in such a way that, when an increase in the operating capacity is required, the steam flow
+rate is increased before the NG flow rate is increased. Conversely, when a decrease in the operating capacity
+is required, the NG is reduced prior to the steam flow rate being reduced.
+The low signal selector 20-FY-90229 compares the demanded NG, 20-FY-90230, against the actual NG with
+the steam feed, 20-FY-90227. The output of the low signal selector is the set point for the feed flow controller
+20-FIC-90027.
+
+
+
+3.1.1.3 Controlled Variable
+The controlled variables are:
+    •   Natural Gas Flow (20-FT-90027)
+    •   Steam Flow (20-FT-90019)
+
+
+3.1.1.4 Manipulated variables
+The manipulated variables are:
+    •   Feed (NG)l Valve (20-FV-90027)
+    •   Steam Valve (20-FV-90019)
+
+
+3.1.1.5 Scheme
+                                                                         A4-3208-PRO-025
+                                                                         Rev. 00
+                                                                         H2 UNIT CONTROL NARRATIVE
+
+
+                                                                                                                                                                                                                                                  (kg/h)
+
+
+
+                                                                                                              IN1
+
+                                                                     FFI                                 FY
+                                                                                                                                                                                                                                                S/C RATIO
+                                                                   90232A                              90232A
+                                                                                                                                                                                                                                                     HC
+                                                                  S/C RATIO                                   IN2
+                                                                                                                                                                                                                                                   90226
+
+                                                                                                                                                                                        IN1                                                                OP
+                                                                                                                                                                                                        ÷                                                                             IN1                             X
+                                                                                                                                                                                              FY           IN2                                                               IN2                          FY
+                                                                                                                                                                                          90227                                                (mol/mol)                                     90228
+
+                                                                                                                                         CAPACITY                                                  OP                                                                                                            OP
+                                                                                                                                                                                                                                                      X
+                                                                                                                      (30-105%)            HC               (30 – 105%)                                                     FY
+                                                                                                                                    SP            OP                                                                IN1   90230
+
+
+
+
+                                                                                                                                                                                                                                                                                             (kg/h)
+                                                                                                            OP                            90225
+                                                                                                                                                                                                                                                OP
+     From PIC-76003      (0-100%)                            FY                (kg/h)                  FIC
+    (F-1351 H2 buffer
+
+
+
+
+                                                                                                                                                                                                                          (kg/h)
+                                                                                                                    MASTER                                                                                                                                                                                                   OP
+      tank pressure)                IN                  90239       OP                  SP     90180                                                                                                                                                                                                                                              ∑
+                                                                                                                                                                                        IN2                                                                       IN2                 IN1                             >
+                                                                                                          PV                                                                                            <                                                                    X
+                                                                                                                                                                                                                                                                                                                                       FY
+                                  H2 FLOW FROM H2                                                                                                                                         FY               IN1                                              IN1         FY   (kg/h)                       FY                                          IN2
+                                                                                                                                                                                                                                                                                                                               90222
+                                   PURGE STREAM
+                                                                                                                                                                                          90229                                                                     90233    OP IN2      90231
+                                                                                                                                                                                                                                                                                                                                            IN1
+                                                        FI                                                                                                                                                                                          OP
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                   (kg/h)
+                                                                                                                                                                                                                                                                                                                OP
+                                                                                                (kg/h)
+
+
+
+
+                                                                                                                                                                                                                             (66 – 233 kg/h)
+
+
+
+
+                                                                                                                                                                                                                                                                                       (428 – 705 kg/h)
+                                                 90192
+                                               (kg/h)
+
+
+
+
+                                                                                                                                                                      OP                  √                                                        SP                                                                        OP                   √
+                                                                                                                                                                                                                                                                                                                IN1 Δ
+                                                             OP
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                          (kg/h)
+                                                                                                                                                              IN1                  FY     OP               (kg/h)    PV                    FIC                                                                                         FY
+ H2 purge stream flow                                                                                    OP       √                                                                                                                                                                                   FY              IN2
+      from PTA           (kg/h)                         FY                                                                                                                    90027                                                                                                                                              90019            IN2
+                                                                                                                                                                                                                                90027
+      FI-13225                                                                      IN1                FY             IN3                                                                                                                                                               90234
+                                  IN1             90192
+                                                                                                                                                                    IN2                  IN3                                                       OP                                                                                       IN1
+                                                                                                 90180
+                                    IN2
+                                                                                                                                                  (kg/h)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                              (kg/h)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                            (barg)
+                                                                                                                            (ºC)
+
+
+
+
+                                                                                                            IN2
+                                                                                                                                                                          (barg)
+                                                                      (kg/h)
+
+
+
+
+                                                                                                                                                                                                                                                                                       (kg/h)
+                                                                                                                                                                                                                                                                                                                OP
+                                                                                                                                                                                                    (ºC)
+
+             yH2 (%)
+                                         (%)
+
+
+
+
+                                                                                              (barg)
+
+
+
+
+               HC
+
+
+                                                                                                                                                                                                                                 (0-100%)
+                                                                                                                                                                                                                                                                                                                SP                                                             FI
+             90190      OP                                                 FI                            PI                    TI                      FI                          PI                   TI                                                                                                                             FI                        PI
+                                                                                                                                                                                                                                                                                                      FIC               PV                                  90022         90074
+                                                                      90180                       90181                     90179                 90027                   90025                    90026                                                                                                                       90019
+                                                                                                                                                                                                                                                                                          90019
+
+
+
+
+                                                                                                                                                                                                                                                                                                     (0-100%)
+                                                                                                                                                                                                                                                                                                                OP
+
+
+                                                                       FT                                                                            FT                                              TT                                                                                                                            FT                        PT            FT
+                                                                                                    PT                       TT                                            PT
+                                                                      90180                                                                         90027                                           90026                                                                                                                         90019                     90022         90074
+                                                                                                   90181                    90179                                         90025
+
+                                                                                                                                                                                                                          FV-90027
+                                                                                                                                                                                                                             FC                                                        FV-90019
+                                                                                                                                                                                                                                                                                          FC
+                                                                                             H2 PRODUCT                                                      NATURAL GAS TO SR                                            NATURAL GAS                                                                                                       STEAM TO SR
+                                                                                                                                                                                                                                                                                        STEAM                                                                         BFW TO E-1378
+
+
+
+
+                                                                     FIGURE 3-1. PLANT CAPACITY AND STEAM TO CARBON RATIO CONTROL LOOP
+
+
+
+
+3.1.1.6 Block Description
+20-FIC-90180
+Type:
+PID controller. Reverse action
+Function:
+        Inputs:
+        •           PV: OP 20-FY-90180. Compensated H2 flow rate (engineering units, kg/h)
+        •           SP: OP 20-FY-90239. Required H2 product flow by the PTA (engineering units, 20.9-75.2 kg/h)
+        Output:
+        •           OP: SP 20-HC-90225. Plant capacity (percentage units, 30-105%)
+
+20-FY-90239
+Type:
+Arithmetic block.
+This block adjusts the OP from PIC-76003, which is in percentage units (0-100%) to engineering units (kg/h)
+Function:
+        Inputs:
+        •           IN1: OP PIC-76003. Output of H2 buffer tank pressure controller (percentage units,0-100 %)
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+    Output:
+    •   OP: SP 20-FIC-90180. Required H2 product flow by the PTA (engineering units, 20.9-75.2 kg/h)
+
+20-HC-90190
+Type:
+Auto/man control block
+This block enables the operator to manually introduce the H2 mass fraction of the H2 purge stream. This
+parameter is used to calculate the H2 flow to PTA that comes from the H2 purge stream.
+Function:
+    Input:
+    •   IN: H2 mass fraction (engineering units, 0-100%).
+    Output:
+    •   OP: IN2 of 20-FY-90192. H2 mass fraction (engineering units, 0-100%).
+
+
+20-FY-90192
+Type:
+Arithmetic block.
+This block calculates the H2 flow to PTA B.L. that comes from H2 purge stream
+Function:
+    Inputs:
+    •   IN1: PV FI-13225. H2 purge mass flow (engineering units, kg/h)
+    •   IN2: OP 20-FY-90190. H2 mass fraction (engineering units, %).
+
+    Output:
+    •   OP: IN 20-FI-90192. H2 mass flow of purge stream (engineering units, kg/h)
+
+20-HC-90225
+Type:
+Auto/man control block
+This block can operate with an external set point, which comes from 20-FIC-90180 or with an internal one,
+enabling the operator to manually manipulate plant capacity. Plant capacity shall be limited between 30% to
+105%. Maximum allowed load ramp shall be limited to 2%/min.
+Function:
+    Input:
+    •   IN: Plant capacity by operator or OP 20-FIC-90180 (engineering units, 30-105%).
+    Output:
+    •   OP: IN1 of 20-FY-90230. Plant capacity (engineering units, 30-105%).
+                     A4-3208-PRO-025
+                     Rev. 00
+                     H2 UNIT CONTROL NARRATIVE
+
+
+
+20-HC-90226
+Type:
+Auto/man control block
+This block enables the operator to manually manipulate Steam/C Ratio. Also, it can operate with an external
+set point as a function of load. In normal operation is recommended to work with an external set point, in order
+to only have to modify the load, but during start-up operator shall manually manipulate the Steam/C ratio.
+Steam/C ratio shall be limited between 3 and 7, when load control loop is enabled. Rated of S/C change shall
+be limit to 2%/min
+Function:
+    Inputs:
+    • IN: S/C ratio by operator (engineering units, 3-7 mol (H2O Steam)/mol (Carbon))
+    Output:
+    •   OP: IN2 20-FY-90227 and IN2 20-FY-90228. Seam/Carbon Ratio (engineering units, 3-7 mol/mol)
+
+20-FY-90230
+Type:
+Arithmetic block.
+This block transform Plant capacity to NG mass flow rate
+Function:
+    Inputs:
+    •   IN1: OP 20-HC-90225. Plant capacity (engineering units, 30 - 105%).
+    Output:
+    •   OP: IN1 20-FY-90229 and 20-FY-90233. Natural gas flow (engineering units, kg/h)
+
+20-FY-90233
+Type:
+Arithmetic block. Multiplies the input signals
+This block calculates steam flow as a function of demanded NG flow and the demanded Steam/Carbon ratio.
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90230. NG flow rate (engineering units, kg/h)
+    •   IN2: OP 20-HC-90226. Ratio Steam/Carbon (engineering units, mol/mol)
+    Output:
+    •   OP: IN2 20-FY-90231. Steam flowrate (engineering units, kg/h)
+
+20-FY-90231
+Type:
+High Signal Selector.
+It selects the higher of two input signals.
+Function:
+                     A4-3208-PRO-025
+                     Rev. 00
+                     H2 UNIT CONTROL NARRATIVE
+
+
+
+    Inputs:
+    •   IN1: OP 20-FY-90228. Calculated steam flowrate based on measured NG flow (engineering units,
+        kg/h)
+    •   IN2: OP 20-FY-90233. Required steam flowrate based on specified S/C (engineering units, kg/h)
+    Output:
+    •   OP: IN1 20-FY-90234. Required steam flow rate to SR (engineering units, 428 – 750 kg/h)
+
+NOTE: Minimum steam flow when control loop is enabled is 428 kg/h. This means that for plant capacities
+lower than 60% S/C ratio will be higher than the normal value 3.
+
+20-FY-90229
+Type:
+Low Signal Selector.
+This block selects the lower of the two input signals.
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90230 Required NG flowrate (engineering units, kg/h)
+    •   IN2: OP 20-FY-90227. Calculated NG flowrate based on measured steam flow (engineering units,
+        kg/h)
+    Output:
+    •   OP: SP 20-FC-90027. NG flow rate set point (engineering units, 66 -233 kg/h)
+
+20-FY-90228
+Type:
+Arithmetic block. Multiplies the input signals
+This block calculates the steam flowrate as a function of current NG flow and the desired Steam/Carbon ratio.
+Function:
+    Inputs:
+    • IN1: OP 20-FY-90027. NG Flow to SR (engineering units, kg/h)
+    • IN2: OP 20-HC-90226. Steam/Carbon Ratio (engineering units, mol/mol)
+    Output:
+    •   OP: IN1 20-FY-90231 Steam flow rate (engineering units, kg/h)
+20-FY-90227
+Type:
+Arithmetic block. Divides the input signals
+This block calculates the required NG flow as a function of desired Steam/Carbon ratio and the measured
+steam flow feed.
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90222. Total steam flowrate (engineering units, kg/h)
+    •   IN2: OP 20-HC-90226. Ratio Steam/Carbon (engineering units, mol/mol)
+    Output:
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+    •   OP: IN1 20-FY-90229. Required NG flowrate (engineering units, kg/h)
+
+
+20-FY-90222
+Type:
+Arithmetic block. This block adds the input signals
+This block calculates total steam flow to Steam Reformer
+Function:
+    Inputs:
+    •   IN1: PV 20-FY-90019. Compensated Steam flow (engineering units, kg/h)
+    •   IN2: PV 20-FT-90074. BFW Flow to E-1378 (engineering units, kg/h)
+    Output:
+    •   OP: IN1 20-FY-90232A and 20-FY-90227. Steam flowrate (engineering units, kg/h)
+
+20-FY-90234
+Type:
+Arithmetic block.
+This block calculates steam flow set point.
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90231. Required steam flow rate to SR (engineering units, kg/h)
+    •   IN2: PV 20-FT-90074. BFW Flow to E-1378 (engineering units, kg/h)
+    Output:
+    •   OP: SP 20-FC-90019. Steam flowrate set point (engineering units, kg/h).
+
+20-FY-90232A
+Type:
+Arithmetic block. Divides the input signals
+This block calculates actual Steam/C ratio.
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90222. Current Steam flow rate to Steam Reformer (engineering units, kg/h)
+    •   IN2: OP 20-FY-90027. Current NG flow (engineering units, kg/h)
+    Output:
+    •   OP: S/C Ratio current value DCS indication (engineering units, mol/mol)
+
+20-FY-90180
+Type:
+Arithmetic block.
+Temperature and pressure compensation of the Hydrogen product flow indicator signal (20-FI-90180)
+Function:
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+    Inputs:
+    •   IN1: PV 20-FT-90180. Uncompensated H2 product flow rate (engineering units, kg/h)
+    •   IN2: PV 20-PT-90181. H2 product pressure (engineering units, barg)
+    •   IN3: PV 20-TT-90179. H2 Temperature (engineering units, ºC)
+    Output:
+    •   OP: PV 20-FIC-90180. Compensated H2 product (engineering units, kg/h)
+
+20-FY-90027
+Type:
+Arithmetic block.
+Temperature and pressure compensation of the natural gas flow indicator signal (20-FI-90027)
+Function:
+    Inputs:
+    •   IN1: PV 20-FT-90027. Uncompensated NG flow rate (engineering units, kg/h)
+    •   IN2: PV 20-PT-90025. NG pressure (engineering units, barg)
+    •   IN3: PV 20-TT-90026. NG Temperature (engineering units, ºC)
+    Output:
+    •   OP: PV 20-FIC-90027, IN2 20-FY-90232, IN2 20-FY-90228. Compensated NG feed (engineering
+        units, kg/h)
+
+20-FY-90019
+Type:
+Arithmetic block.
+Pressure compensation of the steam flow indicator signal (20-FI-90019)
+Function:
+    Inputs:
+    •   IN1: PV 20-FT-90019. Uncompensated steam flow rate (engineering units, kg/h)
+    •   IN2: PV 20-PT-90022. Steam pressure (engineering units, barg)
+    Output:
+    •   OP: PV 20-FIC-90019, IN1 20-FY-90222. Compensated Steam flow (engineering units, kg/h)
+20-FIC-90027
+Type:
+PID controller. Reverse action
+Function:
+    Inputs:
+    •   PV: OP 20-FY-90027. Compensate NG flow rate (engineering units, kg/h)
+    •   SP: OP 20-FY-90229. Required NG flow (engineering units, kg/h)
+    Output:
+    •   OP: 20-PV FV-90027 (percentage units, %)
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+20-FIC-90019
+Type:
+PID controller. Reverse action
+Function:
+    Inputs:
+    •   PV: OP 20-FY-90019. Compensate steam flow rate (engineering units, kg/h)
+    •   SP: OP 20-FY-90234. Required Steam flow to SR (engineering units, kg/h)
+    Output:
+    •   OP: PV 20-FV-90019 (percentage units, %)
+
+
+
+
+3.2 Temperature Control Loops
+3.2.1 Reformer outlet Temperature control
+
+3.2.1.1 Reference P&IDs
+Refer to the following P&IDs:
+        V-1033002100-X-1370-0007_SH_1
+        V-1033002100-X-1370-0007_SH_2
+        V-1033002100-X-1370-0007_SH_3
+        V-1033002100-X-1370-0007_SH_4
+
+
+
+3.2.1.2 Functional Description
+The objective of this control loop is to control the outlet temperature of the reformer process flow by modulating
+the make-up (natural gas) fuel to the reformer burner.
+The expected heat demand required based in the NG and steam feed to the reformer has the Offgas heat
+supply subtracted from it. This yields a required heat input from the make-up fuel to the reformer burners. The
+calculated heat demand will only be approximate and a feedback control of the total heat input to the reformer
+is therefore performed by 20-TIC-90067A (flue gas temperature) working in cascade with 20-TIC-90041 (outlet
+of the reformer). The reformer outlet temperature is used to trim the calculated make-up fuel set point from 0.8
+to 1.2.
+The thermal behaviour of the tubular reformer is dominated by a large time constant. A combined feed forward
+and feedback strategy is required for optimal control of the reformer outlet temperature.
+Also, the flue gas temperature control, 20-TIC-90067B, has an overriding function, as is the fastest response
+to over-firing of the reformer. It ensures that the radiant chamber is kept below a certain limit depending on the
+reformer load. This is performed by a low selector.
+Finally, the control loop ensures than Natural gas to the burner pressure is kept between certain limits which
+ensure the correct operation of the burner. This is performer by a high and a low selector.
+During start-up, at low load, Natural Gas to burner shall be controlled directly by pressure. Set points of
+controllers 20-PIC-90014A and 20-PIC-90014B have to be increased as natural gas to burner increases. Once
+Steam Reformer load is 30% and released duty in the burner is at least 30% of design value, natural gas to
+burner shall be controlled by flow, enabling 20-FIC-90028. It is very important that when flow control is enabled,
+set points of 20-PIC-90014A/B are fixed in the maximum and minimum required values, 0.05 and 2 barg
+respectively.
+                                                                            A4-3208-PRO-025
+                                                                            Rev. 00
+                                                                            H2 UNIT CONTROL NARRATIVE
+
+
+
+         3.2.1.3 Controlled Variable
+         The controlled variable is:
+                     •                    Steam Reformer outlet temperature
+
+
+         3.2.1.4 Manipulated variables
+         The manipulated variable is:
+                     •                    Make-up fuel (NG) to burner
+
+
+                3.2.1.1                                      Scheme
+                                                                                                                                                                                             LHV OFFGAS                                                                                                                                      MW OFFGAS
+
+                                                                                                                                                                                                     HC                                                                                                                                            HC
+                                                                                                                                                                                                90236                                                                                                                                             90237
+                                                                                                                                                                                                 (kcal/kg)
+
+
+
+
+                                                                                                                                                                        Δ                                                                                                                                                                     IN4                  √
+                                           √                                      f(x)                                                                                                                        IN2      X
+
+               IN1                FY       OP   (kg/h)      IN1        FY             OP               (Gcal/h)                      IN1            FY                        (Gcal/h)                 FY                       (Gcal/h)                                                                                                          FY               IN3
+                            90027                                  90241                                                                      90243                     IN2               OP     90242                 IN1                                                                                                       OP               90064
+
+                     IN2                  IN3                               IN2                                                                                    OP                                                                                                                   TOTAL HEAT                                          IN1              IN2
+(kg/h)
+
+
+
+
+                                                                                                                                                                                                                                                                                         RELEASE
+                                                                                                                                                                                                                                                                                  +
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                            (ºC)
+                         (barg)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    (barg)
+                                                                                                                                                                                                                                                                                                                  (kg/h)
+                                                (ºC)
+
+
+
+
+                                                                                                                                                                                                                                                    IN2
+                                                                                                                                                                                                                       (Gcal/h)                                     FY            (Mcal/h)           FI
+                                                                                                                                                                                             LHV NG                                                          90206                OP            90206
+                                                                                                                                             (Gcal/h)
+
+
+
+
+     FI                       PI                       TI                                                                                                                                                                                                                                                             FI                                 PI                         TI
+                                                                                                                                                                                               HC                                                                          IN1
+                         90025                                                                                                                                                                                                                                                                                   90064                              90062                          90083
+90027                                           90026
+                                                                                                                                                                                             90235
+                                                                                                                                                                                                                                                                (Gcal/h)
+
+
+
+
+                                                                                                                                            IN1                         ÷                                                                            X
+                                                                                                                                                                                                                                         IN2
+                                                                                                                                                        FY                        (kca/kg)                                           FY
+ FT                                                                                                                                             90244                                                                      OP       90205            IN1                                                           FT                                PT                             TT
+                          PT                     TT                                                                          FEED                                           IN2
+90027                                           90026                                                                      FORWARD                                                                                                                                                                                90064                             90062                          90083
+                         90025                                                                                                                                     OP
+                                                                                                                                                 (kg/h)
+
+
+
+
+              NATURAL GAS TO SR                                                                                                                                                                                                                                                                                                                     OFFGAS
+                                                                   (kg/h)
+
+
+
+
+                                                                                                                                                               IN1                                                                                                                                                                                  >
+                                                                                                                                                                        FEEDBACK                                                                                                                    (10-100%)
+                                                                                                                                     IN2                FY                                                   (kg/h)                                          FIC                                                                  PY                          (10-100%)            PIC
+                                                                                                                                               90238                                                                                                SP                           OP                              IN1 90014                          IN2                OP          90014A
+                                                                                                                                                                        OP                                                                                 90028                                                     90014A                                                                 L
+                                                                                                                                                                                                                                                                           PV                                                                OP                                       PV
+                                                                                                                                                                                     SP
+                                                                                                                                                (0.8 – 1.2)
+
+
+
+
+                                                                                                                                                                                                                                (10-100%)
+                                                                                                                                                                                   f(load)
+                                                                                                                                                                                                                                                                                                                            (10-100%)
+                                                                                                                                                                                                                                                           (kg/h)
+
+
+
+
+                                                                  OP              ∑
+                                           √                                                                                                                                        TIC
+                                                                                                                                                                                                                                                                           OP     √
+                                  FY            (kg/h)                 FY                                                                                          OP             90067B
+                                                            IN1                                                                                                                                                                      (kg/h)                     FY                    IN3                                                   IN1     <
+                IN1          90019         OP                      90222                                                                                                               PV
+                                                                                                                 TIC          (ºC)                   TIC                                                                                            IN1 90028B                                                                                                                              H
+                                                                                           SP: 850ºC                                                                                                                                 >                                                                                                                       (10-100%)
+                                                                            IN2                                                                                                                                                                                                                                                   PY
+                                                                                                                                                                                                                                                                                                                                                                                                   (barg)
+
+
+
+
+                      IN2                                                                                                                                                                                                                                                                                                                                                           PIC
+                                                                                                             90041 OP                 SP     90067A
+                                                                                                                                                                                                             IN1                                                                                                                                                       OP
+                                                                                                                                                                                                                           FY                                                                                              90014B IN2
+                                                                                                                                                                                                                                                                                             (ºC)
+
+
+
+
+                                                                                                                                                                                                                                    IN2                                         IN2                             IN3        90014                                                   90014B PV
+(kg/h)
+
+
+
+
+                                                                                                                      PV                                           PV
+                            (barg)
+
+
+
+
+                                                                   (kg/h)
+
+
+
+
+                                                                                                                                                                                                                       90028A
+                                                                                                                                                                                                                                                                 (barg)
+                                                                                                          (ºC)
+
+
+
+
+                                                                                                                                                 (ºC)
+
+
+
+
+                                                                                                                                                                                                              (kg/h)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                            OP
+                                                                                                                                                                                                                                           (kg/h)
+
+
+
+
+                                                                                                                 TI                                           TI
+         FI                          PI                                FI
+                                                                                                            90041                                                                                      FI                            FI                                    PI                       TI
+                                                                                                                                                  90067                                                                                                                                                                                                                                          PT
+ 90019                     90022                                   90074
+                                                                                                                                                                                                90028A                            90028B                            90024                    90015
+                                                                                                                                                                                                                                                                                                                                (10-100%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                90014
+
+
+
+
+     FT                      PT                                     FT                                       TT                                 TT
+                                                                                                                                                                                                  FT                                 FT                              PT                        TT
+    90019                   90022                                  90074                                    90041                              90067                                                                                                                                                                                                                                             PT
+                                                                                                                                                                                                90028A                             90028B                           90024                     90015                                                                                             90014
+
+
+                                                                                                     SR OUT                                  RADIANT
+         STEAM TO SR                                         BFW TO E-1378                                                                   CHAMBER                                                                                                                                                                                                                                      FUEL (NG) INLET
+                                                                                                  TEMPERATURE                                                                                                                                       FUEL (NATURAL GAS)
+                                                                                                                                           TEMPERATURE                                                                                                                                                                     PV-90014
+                                                                                                                                                                                                                                                                                                                                                                                            PRESSURE
+                                                                                                                                                                                                                                                                                                                              FC
+                                                                                                                                                                                                                                                                                                                           FUEL (NG)
+
+
+                                                                                           FIGURE 3-2. REFORMER TEMPERATURE CONTROL LOOP SCHEME
+
+
+
+
+         3.2.1.2 Block Description
+         20-FY-90027
+         Type:
+         Arithmetic block.
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+Temperature and pressure compensation of the natural gas flow indicator signal (20-FI-90027)
+Function:
+    Inputs:
+    •   IN1: PV 20-FT-90027. Uncompensated NG flow rate (engineering units, kg/h)
+    •   IN2: PV 20-PT-90025. NG pressure (engineering units, barg)
+    •   IN3: PV 20-TT-90026. NG Temperature (engineering units, ºC)
+    Output:
+    •   OP: IN1 20-FY-90241. Compensated NG feed (engineering units, kg/h)
+20-FY-90019
+Type:
+Arithmetic block.
+Pressure compensation of the steam flow indicator signal (20-FI-90019)
+Function:
+    Inputs:
+    •   IN1: PV 20-FT-90019. Uncompensated steam flow rate (engineering units, kg/h)
+    •   IN2: PV 20-PT-90022. Steam pressure (engineering units, barg)
+
+    Output:
+    •   OP: IN1 20-FY-90222. Compensated steam flow (engineering units, kg/h)
+
+
+20-FY-90222
+Type:
+Arithmetic block. This block adds the input signals
+This block calculates total steam flow to Steam Reformer
+Function:
+    Inputs:
+    •   IN1: PV 20-FY-90019. Compensated Steam flow (engineering units, kg/h)
+    •   IN2: PV 20-FT-90074. BFW Flow to E-1378 (engineering units, kg/h)
+    Output:
+    •   OP: IN2 20-FY-90241. Steam flowrate to SR (engineering units, kg/h)
+
+20-HC-90237
+Type:
+Man control block
+This block enables the operator to manually manipulate molecular weight of Offgas
+Function:
+    Input:
+    •   IN: MW offgas by operator (engineering units, 10 – 30 kg/kmol).
+    Output:
+    •   OP: IN4 of 20-FY-90064. MW offgas (engineering units, 10 – 30 kg/kmol).
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+20-FY-90064
+Type:
+Arithmetic block.
+Temperature and pressure compensation of the offgas flow indicator signal (20-FI-90064)
+Function:
+    Inputs:
+    •   IN1: PV 20-FT-90064. Uncompensated Offgas flow rate (engineering units, kg/h)
+    •   IN2: PV 20-PT-90062. Offgas pressure (engineering units, barg)
+    •   IN3: PV 20-TT-90083. Offgas Temperature (engineering units, ºC)
+    •   IN4: PV 20-HC-90237. Offgas molecular weight (engineering units, kg/kmol)
+    Output:
+    •   OP: IN1 20-FY-90242. Compensated offgas flow (engineering units, kg/h)
+
+20-FY-90028A
+Type:
+High Signal Selector.
+This block selects the higher of the two input signals.
+Function:
+    Inputs:
+    •   IN1: PV 20-FT-90028A (engineering units, kg/h)
+    •   IN2: PV 20-FT-90028B (engineering units, kg/h)
+    Output:
+    •   OP: IN1 20-FY-90028B. Uncompensated NG fuel flowrate (engineering units, kg/h)
+
+20-FY-90028B
+Type:
+Arithmetic block.
+Temperature and pressure compensation of the make-up fuel (NG) flow indicator signal (20-FI-90064)
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90028A. Uncompensated NG fuel flowrate (engineering units, kg/h)
+    •   IN2: PV 20-PT-90024. NG fuel pressure (engineering units, barg)
+    •   IN3: PV 20-TT-90015. NG fuel Temperature (engineering units, ºC)
+    Output:
+    •   OP: PV 20-FIC-90028. Compensated NG fuel flow (engineering units, kg/h)
+
+20-FY-90241
+Type:
+Arithmetic block.
+Reforming Heat Release calculation based on NG and steam flows
+Function:
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+    Inputs:
+    •   IN1: OP 20-FY-90027. Compensate Natural gas to SR flowrate (engineering units, kg/h)
+    •   IN2: OP 20-FY-90222. Total steam flow to SR (engineering units, kg/h)
+
+    Output:
+    •   OP: IN1 20-FY-90243. Theoretical Heat Release for reforming reactions (engineering units, 0 – 2.01
+        Gcal/h)
+
+20-HC-90235
+Type:
+Man control block
+This block enables the operator to manually manipulate the LHV of the Natural Gas Fuel
+Function:
+    Input:
+    •   IN: LHV make-up fuel by operator (engineering units, 10500 – 12000 kcal/kg).
+    Output:
+    •   OP: IN4 of 20-FY-90244. LHV NG fuel (engineering units, 10500 – 12000 kcal/kg).
+
+    •   *For NG composition considered for design LHV = 11277 kcal/kg. See “Appendix 1. LHV Calculation”
+
+20-HC-90236
+Type:
+Man control block
+This block enables the operator to manually manipulate the LHV of the offgas
+Function:
+    Inputs:
+    •   IN: LHV offgas by operator (engineering units, 1500-2500 kcal/kg). See “Appendix 1. LHV
+        Calculation”
+    Output:
+    •   OP: IN2 of 20-FY-90242. LHV offgas (engineering units, 1500-2500 kcal/kg)
+
+NOTE: The PSA offgas composition can vary during operation and over the time. It is very important to check
+composition from time to time (see analyzing recommendations in “Operation and Maintenance Manual for H2
+Unit”) and adjust PSA offgas LHV if it is required.
+
+20-FY-90242
+Type:
+Arithmetic block.
+Offgas heat release calculation
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90064. Compensated offgas flowrate (engineering units, kg/h)
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+    •   IN2: OP 20-HC-90236. LHV of offgas (engineering units, kcal/kg)
+
+    Output:
+    •   OP: IN2 20-FY-90243 and 20-FY-90206. Offgas Heat Release (engineering units, Gcal/h)
+
+20-FY-90205
+Type:
+Arithmetic block.
+Natural Gas (fuel) heat release calculation
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90028B. Compensated NG fuel flowrate (engineering units, kg/h)
+    •   IN2: OP 20-HC-90235. LHV of NG (engineering units, kcal/kg)
+
+    Output:
+    •   OP: IN1 20-FY-90206. NG fuel Heat Release (engineering units, Gcal/h)
+
+20-FY-90206
+Type:
+Arithmetic block.
+Total Heat release calculation
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90205. NG fuel Heat Release (engineering units, Gcal/h)
+    •   IN2: OP 20-FY-90242. Offgas Heat Release (engineering units, Gcal/h)
+
+    Output:
+    •   OP: IN1 20-FI-90206. Total Heat Release (engineering units, Mcal/h)
+
+20-FY-90243
+Type:
+Arithmetic block.
+Feed forward calculation of heat required to be supplied by make-up fuel
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90241. Theoretical heat release required for reforming reactions (engineering units,
+        Gcal/h)
+    •   IN2: OP 20-FY-90242. Offgas Heat Release (engineering units, Gcal/h)
+
+    Output:
+    •   OP: IN1 20-FY-90244. Theoretical required heat release to be supplied by make-up fuel flow
+        (engineering units, Gcal/h)
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+
+20-FY-90244
+Type:
+Arithmetic block.
+Feed forward calculation of NG fuel flow required
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90243 Theoretical required heat release to be supplied by NG fuel flow (engineering
+        units, Gcal/h)
+    •   IN2: OP 20-HC-90235. LHV of NG fuel (engineering units, kcal/kg)
+    Output:
+    •   OP: IN1 20-FY-90238. Theoretical make-up fuel flow (engineering units, kg/h)
+
+20-TIC-90041
+Type:
+PID controller. Reverse action
+Function:
+    Inputs:
+    •   PV: PV 20-TI-90041. SR outlet temperature (engineering units, ºC)
+    •   SP: By operator. Normal value: 850ºC (engineering units, ºC)
+    Output:
+    •   OP: SP 20-TIC-90067A (engineering units, 850 - 1050ºC (To be adjusted during testing))
+
+20-TIC-90067A
+Type:
+PID controller. Reverse action
+Function:
+    Inputs:
+    •   PV: PV 20-TI-90067. Radiant chamber temperature (engineering units, ºC)
+    •   SP: OP 20-TIC-90041(engineering units, 850 - 1050ºC (To be adjusted during testing))
+    Output:
+    •   OP: IN2 20-FY-90238 (Value from 0.8 to 1.2 (To be adjusted during testing)))
+
+20-TIC-90067B
+Type:
+PID controller. Reverse action. It has an overriding function. It ensures that the radiant chamber is kept below
+a certain limit depending on the reformer load
+Function:
+    Inputs:
+    •   PV: PV 20-TI-90067. Radiant chamber temperature (engineering units, ºC)
+    •   SP: function of load (natural gas flow to SR, 20-FY-90027)
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+    Output:
+    •   OP: IN3 20-PY-90014B (percentage units, %)
+
+20-FY-90238
+Type:
+Arithmetic block.
+Correction to the feed forward control (Feedback control)
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90244. Theoretical make-up fuel flow (engineering units, kg/h)
+    •   IN2: OP 20-TIC-90067A. (value from 0.8 to 1.2)
+    Output:
+    •   OP: IN1 20-FIC-90028. Corrected NG fuel flow (engineering units, kg/h)
+
+20-FIC-90028
+Type:
+PID controller. Reverse action
+Function:
+    Inputs:
+    •   PV: OP 20-FY-90028B. Compensated make-up fuel flow (engineering units, kg/h)
+    •   SP: OP 20-FY-90238. Corrected make-up fuel flow (engineering units, kg/h)
+    Output:
+    •   OP: IN1 20-PY-90014A (percentage units, %)
+
+20-PIC-90014A
+Type:
+PID controller. Reverse action.
+Low Limit pressure of NG to burner
+Function:
+    Inputs:
+    •   PV: PV 20-PI-90014. NG fuel burner inlet pressure (engineering units, barg)
+    •   SP: Minimum allowable pressure, 0.05 barg (engineering units, barg)
+    Output:
+    •   OP: IN2 20-PY-90014A (percentage units, %)
+
+20-PIC-90014B
+Type:
+PID controller. Reverse action
+High Limit pressure of NG to burner
+Function:
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+    Inputs:
+    •   PV: PV 20-PI-90014. NG fuel burner inlet pressure (engineering units, barg)
+    •   SP: Maximum allowable pressure, 2 barg (engineering units, barg)
+    Output:
+    •   OP: IN2 20-PY-90014B (percentage units, %)
+
+20-PY-90014A
+Type:
+High Signal Selector.
+This block selects the higher of the two input signals.
+Function:
+    Inputs:
+    •   IN1: OP 20-FIC-90028 (percentage units, %)
+    •   IN2: OP 20-PIC-90014A (percentage units, %)
+    Output:
+    •   OP: IN1 20-PY-90014B (percentage units, %)
+20-PY-90014B
+Type:
+Low Signal Selector.
+This block selects the lower of the three input signals.
+Function:
+    Inputs:
+    •   IN1: OP 20-PY-90014A (percentage units, %)
+    •   IN2: OP 20-PIC-90014B (percentage units, %)
+    •   IN3: OP 20-TIC-90067B (percentage units, %)
+    Output:
+    •   OP: PV of 20-PV-90014 (percentage units, %)
+
+
+NOTE: 20-PV-90014 shall have a minimum stop by software. This minimum stop shall guarantee minimum
+pressure of 0.05 barg which means 16 kg/h of Natural Gas to the reformer.
+
+
+3.2.2 HTS Inlet Temperature Control
+
+3.2.2.1 Reference P&IDs
+Refer to the following P&IDs:
+        V-1033002100-X-1370-0007_SH_1
+        V-1033002100-X-1370-0007_SH_6
+                               A4-3208-PRO-025
+                               Rev. 00
+                               H2 UNIT CONTROL NARRATIVE
+
+
+
+3.2.2.2 Functional Description
+The objective of this control loop is to control HTS reactor (D-1372) inlet temperature, ensuring desulphurizer
+reactor (D-1371) temperature is above a minimum value to guarantee the correct performance of the catalyst.
+As the HTS inlet temperature increases, valve 20-PDV-90082 will provide more quench water to E-1377. If the
+temperature at the inlet of the D-1371 decreases below its minimum value, control will close the valve 20-PDV-
+90082 even though D-1372 inlet temperature is above its set point.
+
+
+
+3.2.2.3 Controlled Variable
+The controlled variable is:
+    •   HTS Reactor (D-1372) inlet temperature, 20-TT-90043
+    •   Desulphurizer Reactor (D-1371) temperature, 20-TT-90029
+
+
+3.2.2.4 Manipulated variables
+The manipulated variable is:
+    •   Quench water differential pressure valve, 20-PDT-90082
+
+
+3.2.2.5 Scheme
+
+
+                                                                                      (bar)
+
+
+
+
+                                              OP       <
+
+                               (bar)           TY            (bar)
+
+                                        IN1    90043   IN2
+                                                                                              SP
+                                                               OP
+
+           OP       TIC                                               TIC                       PDIC          OP
+                  90043                                              90029                      90082
+
+                              PV                                                 PV
+                                                                                                         PV
+                                                                                                (bar)
+                  (ºC)
+
+
+
+
+                                                                     (ºC)
+
+
+
+
+                         TI                                                 TI                     PDI
+                                                                                                                       (0-100%)
+
+
+
+
+                   90043                                             90029                      90082
+
+
+
+
+                   TT                                                 TT                         PDT
+                  90043                                              90029                      90082
+
+
+                                                                                                                     PDV-90082
+                   HTS IN                                     DESULPHURIZER                      QUENCH                 FC
+                TEMPERATURE                                  IN TEMPERATURE                   DIFFERENTIAL         QUENCH WATER
+                                                                                                PRESSURE
+
+                                       FIGURE 3-3. WATER GAS SHIFT INLET TEMPERATURE CONTROL
+                     A4-3208-PRO-025
+                     Rev. 00
+                     H2 UNIT CONTROL NARRATIVE
+
+
+
+3.2.2.6 Block Description
+20-TIC-90043
+Type:
+PID controller. Direct action
+Function:
+    Inputs:
+    •   PV: PV 20-TI-90043. Water Gas Shift inlet temperature (engineering units, ºC)
+    •   SP: By operator. In normal operation: 333ºC (engineering units, ºC)
+    Output:
+    •   OP: IN1 20-TY-90043 (engineering units, bar)
+
+20-TIC-90029
+Type:
+PID controller. Direct action
+Function:
+    Inputs:
+    •   PV: PV 20-TI-90029. Desulphurizer reactor inlet temperature (engineering units, ºC)
+    •   SP: By operator, 360ºC
+    Output:
+    •   OP: IN2 20-TY-90043 (engineering units, bar)
+
+20-TY-90043
+Type:
+Low Signal Selector.
+This block selects the lower of the two input signals.
+Function:
+    Inputs:
+    •   IN1: OP 20-TIC-90043 (engineering units, bar)
+    •   IN2: OP 20-TIC-90029 (engineering units, bar)
+    Output:
+    •   OP: SP 20-PDIC-90082. Quench water differential pressure setpoint (engineering units, bar)
+
+20-PDIC-90082
+Type:
+PID controller. Direct action
+Function:
+    Inputs:
+    •   PV: PV 20-PDT-90082. Quench water differential pressure (engineering units, bar)
+    •   SP: OP 20-TY-90043 (engineering units, bar)
+                     A4-3208-PRO-025
+                     Rev. 00
+                     H2 UNIT CONTROL NARRATIVE
+
+
+
+    Output:
+    •   OP: PV 20-PDV-90082 (percentage units, %)
+
+
+
+
+3.3 Level Control Loop
+3.3.1 Waste Heat Boiler Level Control Loop
+
+3.3.1.1 Reference P&IDs
+Refer to the following P&IDs:
+        V-1033002100-X-1370-0007_SH_2
+        V-1033002100-X-1370-0007_SH_4
+
+
+
+3.3.1.2 Functional Description
+The objective of this control loop is to maintain the level in the Waste heat Boiler control loop. This is
+accomplished by classic three element drum control. During start-up it will operate as a single element control,
+controlling the level.
+As the level in the WHB varies, BFW flow supplied changes to maintain the level. Total steam flow, generated
+in the WHB, is calculated measuring the steam flow in each of its three destinations: steam to reformer, steam
+to deaerator and export steam, to provide the feed forward control of the BFW flow. WHB level is measured to
+provide trim control of the BFW flow.
+The required BFW flow is calculated in 20-FY-90224. Then, the BFW control set point is provided to 20-FIC-
+90092 as a remote set point.
+
+
+
+3.3.1.3 Controlled Variable
+The controlled variable is:
+    •   Waste Heat Boiler, E-1372, level
+
+
+3.3.1.4 Manipulated variables
+The manipulated variable is:
+    •   Boiler Feed Water flow rate to E-1372
+
+
+3.3.1.5 Scheme
+                                         A4-3208-PRO-025
+                                         Rev. 00
+                                         H2 UNIT CONTROL NARRATIVE
+
+
+
+                                                                                                                        (0-100%)
+
+
+
+
+                                                                                                                                                                                                                      IN1
+
+                                                                                                                                    (kg/h)            SP                               (0-100%)
+                             LIC                                      FY           (0.8 – 1.2)               FY                                                    FIC                                               HS
+                        90011        OP                           90221       OP                         90224          OP                                         90092          OP              IN2      90220
+                                           (0-100%)         IN1                                  IN2
+
+
+
+
+                                                                                                                                                                         (kg/h)
+                                                                                                                  IN1                                              PV
+
+
+
+
+                                                                                                                                                                                                          (0-100%)
+                                                                                                                                                                    FI
+                          LT                                                                                                                                       90092
+
+
+
+
+                                                                                                         (kg/h)
+                         90011
+
+
+                                                                                                                                                 FT
+                                                                                                                                                90092
+            E-1372 (WHB) LEVEL
+                                                                                                                                                                                                         FV-90092
+                                                                                                                                                                                                            FC
+                                                                                                                                                                                                           BFW
+                                                                                                                                    BFW TO E-1372 (WHB)
+                                                                                                       OP
+                                                                                                                         ∑
+                                                             (kg/h)                              IN1          FY                                          (kg/h)
+
+                                                                                                          90223           IN3
+
+                                                                                                       IN2
+
+                                                                                                                           (kg/h)
+
+                                          OP          √                                                                             OP                    √                                                           OP                  √
+                                   IN1     FY                                 (barg)                                                           FY                                                                              FY
+                                          90019       IN2                                                                    IN2          90020                                                           IN2              90021
+
+                                                                                                                                                    IN1                                                                             IN1
+                                                                                                                                      (kg/h)
+               (kg/h)
+
+
+
+
+                                                                                          (barg)
+
+
+
+
+                                                                                                                                                                                                                          (kg/h)
+                        FI                                                                                                                 FI                                                                                 FI
+                                                                      PIC
+                90019                                                                                                                90020                                                                                90021
+                                                                      90022
+
+
+
+
+                    FT                                                                                                                 FT                                                                                  FT
+                   90019                                               PT                                                             90020                                                                               90021
+                                                                      90022
+
+
+
+                                                                                                                                                                                                        STEAM TO F-1377 (DA)
+        STEAM TO E-1371 (SR)                                STEAM PRESSURE                                                     STEAM EXPORT
+
+
+                                               FIGURE 3-4. WASTE HEAT BOILER, E-1372, LEVEL CONTROL SCHEME
+
+
+3.3.1.6 Block Description
+20-FY-90019
+Type:
+Arithmetic block.
+Pressure compensation of the steam flow indicator signal (20-FI-90019)
+Function:
+    Inputs:
+   • IN1: PV 20-FT-90019. Uncompensated steam flow rate to Steam Reformer (engineering units, kg/h)
+   • IN2: PV 20-PT-90022. Steam pressure (engineering units, barg)
+   Output:
+   • OP: IN1 20-FY-90223. Compensated steam flow to Steam Reformer (engineering units, kg/h)
+
+20-FY-90020
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+Type:
+Arithmetic block.
+Pressure compensation of the steam flow indicator signal (20-FI-90020)
+Function:
+    Inputs:
+    •   IN1: PV 20-FT-90020. Uncompensated steam flow rate to export steam battery limit (engineering units,
+        kg/h)
+    •   IN2: PV 20-PT-90022. Steam pressure (engineering units, barg)
+
+    Output:
+    •   OP: IN2 20-FY-90223. Compensated steam flow to export steam battery limit (engineering units, kg/h)
+
+20-FY-90021
+Type:
+Arithmetic block.
+Pressure compensation of the steam flow indicator signal (20-FI-90021)
+Function:
+    Inputs:
+    •   IN1: PV 20-FT-90021. Uncompensated steam flow rate to Deaerator, F-1377 (engineering units, kg/h)
+    •   IN2: PV 20-PT-90022. Steam pressure (engineering units, barg)
+    Output:
+    •   OP: IN3 20-FY-90223. Compensated steam flow to Deaerator, F-1377 (engineering units, kg/h)
+
+
+
+20-FY-90223
+Type:
+Arithmetic block.
+Total generated steam calculation based on steam flow measured in each of the three destinations.
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90019 Compensate Steam flowrate to SR (engineering units, kg/h)
+    •   IN2: OP 20-FY-90020. Compensate Steam flowrate to export steam battery limit (engineering units,
+        kg/h)
+    •   IN3: OP 20-FY-90021. Compensate Steam flowrate to deaerator (engineering units, kg/h)
+
+    Output:
+    •   OP: IN1 20-FY-90224. Total generated steam flowrate (engineering units, kg/h)
+
+20-FY-90224
+Type:
+Arithmetic block.
+Calculation of theoretical BFW flow and Correction by level
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90223. Total generated steam flowrate (engineering units, kg/h)
+    •   IN2: OP 20-FY-90221. (Level correction from 0.8 to 1.2, To be adjust)
+
+    Output:
+    •   OP: IN1 20-FIC-90092. Corrected required BFW flowrate (engineering units, kg/h)
+
+
+20-LIC-90011
+Type:
+PID controller. Reverse action
+Function:
+    Inputs:
+    •   PV: PV 20-LI-90011. WHB level measurement (engineering units %)
+    •   SP: By operator. 65% (to be adjusting during testing) (engineering units %)
+
+    Output:
+    • OP: IN1 20-FY-90221 and IN1 20-HS-90220 (percentage units, 0-100%)
+
+20-FY-90221
+Type:
+Arithmetic block.
+This block converts 20-LIC-90011 output signal 0 -100% in a 0.8 – 1.2 signal (Range to be adjusted during
+testing)
+Function:
+    Inputs:
+    •   IN1: OP 20-LIC-90011. (percentage units, 0-100%)
+
+    Output:
+    •   OP: IN2 20-FY-90224. Level correction from 0.8 to 1.2, (To be adjust)
+
+20-FIC-90092
+Type:
+PID controller. Reverse action
+Function:
+    Inputs:
+    •   PV: PV 20-FI-90092. BFW to WHB flowrate (engineering units, kg/h)
+    •   SP: OP 20-FY-90224. Required BFW flow (engineering units, kg/h)
+    Output:
+    •   OP: IN2 20-HS-90220 (percentage units, %)
+                     A4-3208-PRO-025
+                     Rev. 00
+                     H2 UNIT CONTROL NARRATIVE
+
+
+
+
+20-HS-90220
+Type:
+Selector block
+This blocks allows operator to select a single element (level) or a three element control
+Function:
+    Inputs:
+    •   IN1: OP 20-LIC-90011 (percentage units, 0-100%)
+    •   IN2: OP 20-FIC-90092 (percentage units, 0-100%)
+    Output:
+    •   OP: PV 20-FV-90092. (percentage units, 0-100%)
+
+
+
+
+3.4 Pressure Control Loop
+
+3.4.3 Radiant Chamber Pressure Control
+
+3.4.3.1       Reference P&IDs
+Refer to the following P&IDs:
+        V-1033002100-X-1370-0007_SH_1
+        V-1033002100-X-1370-0007_SH_2
+
+
+
+3.4.1.1 Functional Description
+The main objectives of this control system are:
+   a) Maintain the firebox pressure between the safety limits (maintain a small negative pressure in the
+        radiant cell), to avoid concentration of unburned fuel in the radiant chamber due to excessive pressure
+        or a reduction of the efficiency of the system due to the low pressure.
+   b) Guarantee the air flowrate/oxygen excess required to get a complete and safe combustion.
+
+The function of this control is to keep a slightly negative pressure (design capacity: -27.5mmH2O;
+normal/turndown capacity: -11 mm H2O) in the combustion chamber, in order to ensure that reformer is
+working with the required excess air to have a complete and safe combustion in all reformer operating cases.
+A pressure transmitter 20-PT-90071 measures the reformer draft at the bottom of radiant section. High
+pressure alarm (20-PAH-90071) is provided to alert about reformer pressurization and low pressure alarm (20-
+PAL-90071) to inform the operator about a low efficiency operation.
+Signal from 20-PT-90071 will be sent to the controller 20-PIC-90071, that acts over the inlet control damper
+20-PV-90071A or B of the operating induce draft fan (C-1372A or B), to have the draft required according to
+the reformer capacity (based on feed flowrate 20-FY-90281). The controller 20-PIC-90071 shall increase
+damper opening upon a reduction on reformer draft (increase on radiant chamber pressure) and decrease
+damper opening upon an increase on reformer draft (decrease on radiant chamber pressure) (direct action).
+                      A4-3208-PRO-025
+                      Rev. 00
+                      H2 UNIT CONTROL NARRATIVE
+
+
+
+To have the proper excess air during start up and normal/turndown cases (design capacity: 10% excess air;
+normal/turndown: 50% excess air) it will be required to modify the controller 20-PIC-90071 SP, through the
+module 20-PY-90282.
+The oxygen content is measured in the duct at convection section inlet, by the oxygen analyser 20-AT-90072.
+Alarm for low oxygen (20-AAL-90072) on flue gases is provided to alert operator about risk of incomplete
+combustion; deficiency of air can lead to accumulation of fuel in the radiant chamber. In case oxygen content
+measured with 20-AI-90072 drops below 1.5%wet, SP of pressure will be modified by 1.1 to increase chamber
+draft and air flow.
+
+
+
+3.4.3.2      Controlled Variables
+The controlled variable is:
+   •   Pressure bottom of radiant section (20-PT-90071).
+
+
+
+3.4.3.3      Manipulated Variables
+The manipulated variables are:
+   •   Induced draft fan inlet damper (20-PV-90071A/B).
+
+
+
+3.4.3.4      Scheme
+
+
+                                       f(x)
+
+                          PY            IN1                NG TO SR
+                                              (kg/h)       (FY-90027)
+                       90281
+
+                               OP
+                    (mmH2O)
+
+
+
+
+                               IN1
+
+                          PY           OP        (mmH2O)   SP       PIC        OP   (0 -100%)
+
+                     90282                                      90071
+
+                  IN2                                                     PV
+                               (%O2)
+
+
+
+
+                                                                (mmH2O)
+
+
+
+
+                              AI                                      PI                                     HS
+                     90072                                      90071                                       90240
+                                                                                                                      (0 -100%)
+                                                                                                (0 -100%)
+
+
+
+
+                      AT                                         PT
+                     90072                                      90071
+
+
+
+
+                RADIANT SECTION                            RADIANT SECTION
+                                                                                            PV-90071A               PV-90071B
+                   PRESSURE                                   PRESSURE
+                                                                                                FL                      FL
+
+                                         FIGURE 3-5. RADIANT CHAMBER PRESSURE CONTROL LOOP
+                     A4-3208-PRO-025
+                     Rev. 00
+                     H2 UNIT CONTROL NARRATIVE
+
+
+
+
+3.4.3.5        Block Description
+20-PIC-90071
+Type:
+PID controller. Direct action.
+Function:
+    Inputs:
+    •   PV: 20-PT-90071 Radiant chamber pressure (engineering units, mmH2O)
+    •   SP: OP from 20-FY-90282 (engineering units, mmH2O)
+    Output:
+    •   OP: Induced draft fan inlet damper (20-PV-90071A/B) (percentage units, %).
+
+
+20-PY-90281
+Type:
+Arithmetic block
+Reformer pressure controller set point calculation.
+Function:
+    Inputs:
+    •   IN1: OP 20-FY-90027. NG Flow to SR (engineering units, kg/h)
+
+    Outputs:
+    •   OP: IN1 20-PY-90282. Radiant chamber pressure calculated set point (engineering units, -11 to -31
+        mmH2O)
+
+20-PY-90282
+Type:
+Logic block
+Reformer pressure controller set point correction with oxygen concentration in flue gas. In case oxygen content
+measured on 20-AI-90072 drops below 1.5%O2 wet, OP from 20-PY-90281 will be multiplied by 1.1 (to
+adjusted during testing) to increase reformer pressure SP.
+Function:
+    Inputs:
+    •   IN1: OP 20-PY-90281. Radiant chamber pressure calculated set point (engineering units, mmH2O)
+    •   IN2: OP 20-AI-90072. Oxygen content on reformer (engineering units, % O2 wet)
+    Outputs:
+    •   OP: SP of 20-PIC-90071. Radiant chamber pressure set point (engineering units, mmH2O)
+
+
+3.4.2 Hydrogen Product Pressure Control Loop
+                     A4-3208-PRO-025
+                     Rev. 00
+                     H2 UNIT CONTROL NARRATIVE
+
+
+
+3.4.2.1 Reference P&IDs
+Refer to the following P&IDs:
+        V-1033002100-X-1370-0007_SH_12
+
+
+
+3.4.2.2 Functional Description
+The objective of this control loop is to control the pressure in the hydrogen product header and so on in the
+PSA, by exporting hydrogen or venting in case pressure is too high.
+As the pressure in the hydrogen header increases valve, 20-PV-90054A will provide more hydrogen to export.
+If the pressure increases beyond the ability of 20-PV-90054A to export, it the 20-PV-90054B will open venting
+hydrogen to maintain pressure in the header.
+
+
+
+3.4.2.3 Controlled Variable
+The controlled variable is:
+    •   Pressure in Hydrogen Product Header
+
+
+3.4.2.4 Manipulated variables
+The manipulated variables are:
+    •   Hydrogen flow rate to Product Header (20-PV-90054A)
+    •   Hydrogen vent (20-PV-90054B)
+
+
+
+3.4.2.5 Scheme
+                     A4-3208-PRO-025
+                     Rev. 00
+                     H2 UNIT CONTROL NARRATIVE
+
+
+
+                                                      H
+                                              PIC
+                                        PV   90054B OP
+
+
+
+
+                          (barg)        PV    PIC     OP
+
+
+
+
+                                                                              (0-100%)
+                                             90054A
+                                                      L
+
+
+
+
+                                                               (0-100%)
+                                   OP
+
+                               PI
+                          90181
+
+
+
+
+                                                             PV-90054A       PV-90054B
+                                                                 FC              FO
+                           PT                                H2 PRODUCT       H2 VENT
+                          90181                                EXPORT
+
+
+
+
+                       H2 PRODUCT
+                         HEADER
+                        PRESSURE
+                          FIGURE 3-6. HYDROGEN PRODUCT HEADER PRESSURE CONTROL
+
+
+
+
+3.4.2.6 Block Description
+20-PIC-90054A
+Type:
+PID controller. Direct action
+Function:
+    Inputs:
+    •   PV: PV 20-PI-90181. Hydrogen product header pressure (engineering units, barg)
+    •   SP: By operator. Set point in normal operation: 8.5 barg (engineering units, barg)
+    Output:
+    •   OP: PV 20-PV-90054A (percentage units, %)
+
+20-PIC-90054B
+Type:
+PID controller. Direct action
+Function:
+    Inputs:
+    •   PV: PV 20-PI-90181. Hydrogen product header pressure (engineering units, barg)
+    •   SP: By operator. Set point in normal operation 8.7 barg (engineering units, barg) (Note 1)
+    Output:
+    •   OP: PV 20-PV-90054B (percentage units, %)
+                     A4-3208-PRO-025
+                     Rev. 00
+                     H2 UNIT CONTROL NARRATIVE
+
+
+
+
+Note 1: SP of 20-PIC-90054B shall be 0.2 bar higher than SP of 20-PIC-90054A
+
+
+
+3.4.3 Offgas Pressure Control Loop
+
+
+3.4.3.1 Reference P&IDs
+Refer to the following P&IDs:
+        V-1033002100-X-1370-0007_SH_3
+        V-1033002100-X-1370-0007_SH_12
+
+
+
+3.4.3.2 Functional Description
+The objective of this control loop is to control the pressure in the offgas line to burner. All off-gas is normally
+sent to burner. However, flow controller in cascade with a pressure controller are used to prevent sudden
+variations in offgas flow to burner. Moreover, if offgas pressure get too high, offgas vent valve, 20-PV-90062
+will open sending the excess of offgas to the atmosphere.
+
+
+
+3.4.3.3 Controlled Variable
+The controlled variables are:
+    •   PSA offgas flow to burner, 20-FI-90064
+    •   Pressure in offgas at the outlet of the PSA, 20-PI-90062
+
+
+3.4.3.4 Manipulated variables
+The manipulated variables are:
+    •   Offgas to burner flow valve (20-FV-90064)
+    •   Offgas vent pressure valve (20-PV-90062)
+
+
+
+3.4.3.5 Scheme
+                            A4-3208-PRO-025
+                            Rev. 00
+                            H2 UNIT CONTROL NARRATIVE
+
+
+
+                                                                                                                              MW OFFGAS
+
+                                                                                                                                     HC
+
+                                                  PV            OP                                                                 90237
+                                                        PIC          (kg/h)
+                                                       90062A
+                                                                L
+
+                                                                                           SP                                  IN4
+                                             H                                                                                                     √
+                      PV        PIC                                                             PV                      OP
+                                                                                    FIC                                              FY            IN3
+     (barg)
+
+
+
+
+                                                                                                     (kg/h)
+                            90062B
+                                                                                90064                                              90064
+                                        OP                                                                                   IN1
+                                                                                           OP                                                IN2
+                                                                                                                    (kg/h)
+
+
+
+
+                                                                                                                                                         (ºC)
+                                                                                                                                   (barg)
+         PI
+                             (0-100%)
+
+
+
+
+                                                                                (0-100%)
+    90062
+                                                                                                               FI                       PI                  TI
+                                                                                                              90064                90062                 90083
+
+
+
+
+     PT
+    90062
+                                                                                                               FT                   PT                    TT
+                                                                                                              90064                90062                 90083
+
+
+  OFFGAS VENT                                                                 FV-90064
+                            PV-90062                                             FC
+   PRESSURE
+                               FO                                             OFFGAS TO
+                           OFFGAS VENT                                                                                             OFFGAS
+                                                                                BURNER
+
+                                                 FIGURE 3-7. OFFGAS PRESSURE CONTROL LOOP
+
+
+
+
+3.4.3.6 Block Description
+20-PIC-90062A
+Type:
+PID controller. Direct action
+Function:
+    Inputs:
+    •         PV: PV 20-PI-90062. PSA outlet offgas pressure (engineering units, barg)
+    •         SP: By operator. Set point in normal operation: 0.3 barg (engineering units, barg)
+    Output:
+    •         OP: SP 10-FIC-90064 (engineering units, 0-600 kg/h)
+20-PIC-90062B
+Type:
+PID controller. Direct action
+Function:
+    Inputs:
+    •         PV: PV 20-PI-90062. PSA outlet offgas pressure (engineering units, barg)
+    •         SP: By operator. Set point in normal operation: 0.35 barg (engineering units, barg). (Note)
+    Output:
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+    •   OP: PV 20-PV-90062 (percentage units, %)
+
+Note: It shall be 0.05 bar higher than SP of 20-PIC-90062A
+
+20-FY-90064
+Type:
+Arithmetic block.
+Temperature and pressure compensation of the offgas flow indicator signal (20-FI-90064)
+Function:
+    Inputs:
+    •   IN1: PV 20-FT-90064. Uncompensated Offgas flow rate (engineering units, kg/h)
+    •   IN2: PV 20-PT-90062. Offgas pressure (engineering units, barg)
+    •   IN3: PV 20-TT-90083. Offgas Temperature (engineering units, ºC)
+    •   IN4: PV 20-HC-90237. Offgas molecular weight (engineering units, kg/kmol)
+    Output:
+    •   OP: IN1 20-FY-90242. Compensated offgas flow (engineering units, kg/h)
+
+20-FIC-90064
+Type:
+PID controller. Reverse action
+Function:
+    Inputs:
+    •   PV: OP 20-FY-90064. Compensated offgas flow to burner pressure (engineering units, kg/h)
+    •   SP: OP 20-PIC-90062A. (engineering units, 0-600 kg/h)
+    Output:
+    •   OP: PV 20-FV-90064 (percentage units, %)
+
+
+
+
+4 APPENDIX 1. LHV CALCULATION
+
+The LHV for various fuels can be calculated using the following formula (xi is the molar fraction of the i
+component. LHVi is the LHV of the i component):
+
+                                            4*5    6 78 4*58
+
+The LHV of each component is shown in table 4-1.
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+Natural gas and offgas steams shall be analyzed regularly in laboratory and the associated LHV must be
+updated accordingly.
+
+
+TABLE 4-1. LHVI OF FUEL’S COMPONENTS. SOURCE: PERRY’S CHEMICAL ENGINEERING HANDBOOK
+
+ Component                       LHV kcal/kmol
+ Hydrogen, H2                       57752.9
+ Carbon monoxide, CO                67593.4
+ Methane, CH4                      191697.7
+ Ethane, C2H6                      341215.2
+ Propane, C3H8                     487986.1
+ Butanes, C4H10                    634685.2
+ Pentanes, C5H12                   775031.0
+ Hexane, C6H14                     920774.8
+ Benzene, C6H6                     749020.7
+ Toluene, C7H8                     891850.6
+ P-Xylene, C8H10                   1034919.3
+ Methanol, CH3OH                    152431.5
+ Acetic acid, C2H4O2               194563.9
+ Methyl Bromide, CH3Br             168481.9
+ Methyl acetate, C2H6O2            348953.9
+
+In the Reformer control loop of temperature LHV values are in kcal/kg. So, LHV values calculated with the
+previous formula are in kcal/kmol. To convert to kcal/kg use following formula:
+                                             :             :        1
+                                     4*5 9       <   4*5 9     <
+                                              :;          :        )
+
+
+    •   MW is the molecular weight of the stream. It shall be updated after analyzing stream composition in
+        laboratory. Design case MW values are:
+            o Natural gas:17.4
+            o Offgas (according to Design Case Heat and Material Balance): 22.3
+
+
+
+
+5 APPENDIX 2. FLOW COMPENSATION NOT INCLUDED IN
+  CONTROL LOOPS
+
+5.1.1 PSA inlet syngas flow compensation loop
+
+
+5.1.1.1 Reference P&IDs
+Refer to the following P&IDs:
+                    A4-3208-PRO-025
+                    Rev. 00
+                    H2 UNIT CONTROL NARRATIVE
+
+
+
+        V-1033002100-X-1370-0007_SH_11
+
+
+
+5.1.1.2 Block description
+20-FY-90171
+Type:
+Arithmetic block.
+Temperature and pressure compensation of the PSA inlet flowrate indicator signal (20-FI-90171)
+Function:
+    Inputs:
+    •   IN1: PV 20-FT-90171. Uncompensated PSA inlet flow rate (engineering units, kg/h)
+    •   IN2: PV 20-PT-90172. PSA inlet product pressure (engineering units, barg)
+    •   IN3: PV 20-TT-90170. PSA inlet Temperature (engineering units, ºC)
+    •   IN4: PV 20-HC-90169. Syngas PSA inlet molecular weight (engineering units, ºC)
+    Output:
+    •   OP: 20-PV FI-90710. Compensated PSA inlet flowrate (engineering units, kg/h)
+

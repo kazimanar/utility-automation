@@ -1,0 +1,395 @@
+                                             New PTA Complex Project
+
+
+            CONTRACTOR PROJECT No. 10330                          CONTRACTOR UNIT: 10330-20
+
+PURCHASE ORDER No.: 1033002100                                    EQUIPMENT: X-1370 (H2 PRODUCTION UNIT)
+
+REVIEW RESPONSE BY CONTRACTOR:
+
+CONTRACTOR review and comments do not indicate either responsibility or liability for accuracy and completeness of this document or alter
+any contractual terms and conditions:
+
+
+
+
+                  REVIEWED WITH MINOR COMMENTS                      REJECTED                           REVIEWED WITHOUT COMMENTS
+
+                  REVIEWED WITH MAJOR COMMENTS                      REVIEWED AS BUILT                  FOR INFORMATION
+
+                  VOID
+
+                                                                                                                DATE:    20.10.2026
+
+VENDOR IDENTIFICATION: TECNICAL-TR
+
+DOCUMENT TITLE: ALARM AND SET POINT LIST
+
+VENDOR DOCUMENT No.: A3-33208-PRO-028                                                 REV: 02          CODE: LIS-0011
+
+TR DOCUMENT No.: V-1033002100-X-1370-0260                                             REV: 02
+
+
+
+
+                                                 This document is property of Técnicas Reunidas.
+                                     Its reproduction without previous permission in writing is strictly forbidden.
+           REV.                02                B               00              01       JOB Nº                33208
+
+           DATE              20-10-26         13-09-22       02-11-22         19-12-24    UNIT       X-1370 (H2 PRODUCTION UNIT)
+
+           DONE                AEL              AEL              AEL            AEL       CLIENT      SASA POLYESTER SAN A.S.
+
+           CHECK'D             GML             GML               GML            GML       LOCATION        ADANA - TURKEY
+
+           APPRV´D           EAC/CGM          EAC/CGM       EAC/CGM          EAC/CGM      DOC. Nº         A4-33208-PRO-028
+
+
+
+
+                      ALARM AND SET POINT LIST
+
+
+
+
+02    20-10-2026     AEL/CBT            GML           EAC/CGM                 As Built                      Tunning comments included
+
+01    19-12-2024       AEL              GML           EAC/CGM                 As Built                      Star-up comments included
+
+00    02-11-2022       AEL              GML           EAC/CGM          Issued for Construction          Software Fat Test comments included
+
+B     13-09-2022       AEL              GML           EAC/CGM           Issued for Approval                  Client comments included
+
+A     20-10-2026       AEL              GML           EAC/CGM           Issued for Approval                         First Edition
+
+Rev       Date         Done          Check'd          Approv'd                    Description                           Notes
+                                                                                                                                                                                                                                                                                                            Sheet 3 of 5
+
+
+
+
+                                       REV.                02             B         00                   01                                                                       JOB Nº        33208
+                                       DATE             20-10-26       13-09-22   02-11-22            19-12-24                                                                     UNIT         X-1370 (H2 PRODUCTION UNIT)
+                                       DONE               CBT            AEL        AEL                 AEL                              SP, ALARM & TRIPS                        CLIENT        SASA POLYESTER SAN A.S.
+                                       CHECK'D            GML            GML       GML                  GML                                                                      LOCATION       ADANA - TURKEY
+                                       APPRV´D          EAC/CGM        EAC/CGM    EAC/CGM             EAC/CGM                                                                     DOC Nº        A4-33208-PRO-028
+
+
+                                                                                                                                                              TRIP                                      ALARMS                                                                       ENGINEERING
+ REV.                ITEM NUMBER                                P&ID                                          SERVICE                                                                                                                                            SP                                              UNIT
+                                                                                                                                                    LL               HH     LL                 L                    H                   HH                                         OPERATION RANGE
+
+     1    20-LZI-90001(20-LZT-90001)             V-1033002100-X-1370-0007_SH5                     Deaereated Water Tank Level                       17                                         33                   67                                          N/A                         0 - 100                %
+
+02   2    20-LIC-90002 (20-LT-90002)             V-1033002100-X-1370-0007_SH5                  Deaereated Water tank Level control                                                             33                   67                                          50 65                       0 - 100                %
+
+01   3    20-PZI-90003 (20-PZT-90003)            V-1033002100-X-1370-0007_SH5                   BFW G-1371 A/B outlet Pressure                     20 17                                     22 19                  27                                           N/A                        0 - 35               barg
+
+02   4    20-TIC-90008 (20-TT-90008)             V-1033002100-X-1370-0007_SH5                  BFW E-1373 cold temperature control                                                                                 190                                        180 160                     (-30) - 400             ºC
+
+     5    20-AIC-90009 (20-AE-90009)             V-1033002100-X-1370-0007_SH4            Blowdown Waste Heat Boiler conductivity control                                                                           250                                           100                       0 - 2000             μS/cm
+
+02   6    20-LIC-90011 (20-LT-90011)             V-1033002100-X-1370-0007_SH4                     Waste heat boiler level control                                                              59                   70                                          65 62                       0 - 100                %
+
+     7    20-LZI-90013 (20-LZT-90013)            V-1033002100-X-1370-0007_SH4                         Waste heat boiler level                       49               80                        59                   70                                           N/A                        0 - 100                %
+
+     8    20-PI-90014 (20-PT-90014)              V-1033002100-X-1370-0007_SH2                      Fuel Gas to burner pressure                                                                0.08                 1.8                                           N/A                         0-3                 barg
+
+     9    20-PIC-90014A (20-PT-90014)            V-1033002100-X-1370-0007_SH2                 Fuel gas to burner low pressure control                                                         0.08                 1.8                                          0.05                         0-3                 barg
+
+     10   20-PIC-90014B (20-PT-90014)            V-1033002100-X-1370-0007_SH2                 Fuel gas to burner high pressure control                                                        0.08                 1.8                                            2                          0-3                 barg
+
+     11   20-FIC-90028 (20-FT-90028A/B)          V-1033002100-X-1370-0007_SH3                     Fuel gas to burner flow control                                                                                                                          f(Reformer T)                    0 - 130               kg/h
+
+     12   20-TI-90015 (20-TE-90015)              V-1033002100-X-1370-0007_SH2                 Natural gas fuel skid inlet temperature                                                                               60                                           N/A                      (-30) - 200             ºC
+
+     13   20-PI-90016 (20-PT-90016)              V-1033002100-X-1370-0007_SH5                   Deaereated Water Tank pressure                                                                0.2                  0.5                                           N/A                        0 - 0.8              barg
+
+     14   20-PZI-90018 (20-PZT-90018)            V-1033002100-X-1370-0007_SH1                   NG discarge C-1371A/B pressure                                       17                       14.8                 16.8                                          N/A                        0 - 30               barg
+
+     15   20-FIC-90019 (20-FT-90019)             V-1033002100-X-1370-0007_SH2                     Steam to reformer flow control                                                              400                  800                                         f(load)                      0 - 840               kg/h
+
+     16   20-FI-90021 (20-FT-90021)              V-1033002100-X-1370-0007_SH4                         Steam to deareator flow                                                                  45                  230                                           N/A                        0 - 240               kg/h
+
+02   17   20-PIC-90022 (20-PT-90022)             V-1033002100-X-1370-0007_SH4                         Steam pressure control                                                                15 14.5              16.8 16.5                                    15.8 14.8                     0 - 30               barg
+
+02   18   20-PIC-90023 (20-PT-90023)             V-1033002100-X-1370-0007_SH5                      Deaereator Pressure control                                                                0.2                  0.5                                        0.3 0.44                      0 - 0.8              barg
+
+     19   20-PI-90024 (20-PT-90024)              V-1033002100-X-1370-0007_SH1                    NG suction C-1371 pressure (BL)                                                              3.9                  6.5                                           N/A                        0 - 10               barg
+
+01   20   20-PI-90025 (20-PT-90025)              V-1033002100-X-1370-0007_SH1                     NG discharge C-1371 pressure                                                              14.8 13.8              16.8                                          N/A                        0 - 30               barg
+
+     21   20-TI-90026 (20-TE-90026)              V-1033002100-X-1370-0007_SH1                   NG discharge C-1371 temperature                                                                                    160                                           N/A                      (-30) - 200             ºC
+
+     22   20-FIC-90027 (20-FT-90027)             V-1033002100-X-1370-0007_SH1                       NG to reformer flow control                                                                56                  244                                         f(load)                      0 - 270               kg/h
+
+     23   20-FY-90028B (20-FT-90028A/B)          V-1033002100-X-1370-0007_SH2                 NG to burner flow compensation (P, T)                                                            8                   106                                           N/A                        0-130                 kg/h
+
+     24   20-TIC-90029 (20-TE-90029)             V-1033002100-X-1370-0007_SH1                NG E-1374 cold outlet temperature control                                                        340                  380                                           360                      (-30) - 650             ºC
+
+     25   20-TI-90030 (20-TE-90030)              V-1033002100-X-1370-0007_SH5                  Deaereated Water Tank temperature                                                               94                  121                                           N/A                      (-30) - 200             ºC
+
+     26   20-TI-90031 (20-TE-90031)              V-1033002100-X-1370-0007_SH1                       Desulphurizer temperature                                                                 340                  380                                           N/A                      (-30) - 650             ºC
+
+     27   20-FZI-90033 (20-FZT-90033)            V-1033002100-X-1370-0007_SH2                         Steam to reformer flow                        360                                       400                                                                N/A                        0 - 840               kg/h
+
+     28   20-TIC-90034 (20-TE-90034)             V-1033002100-X-1370-0007_SH2                   Reformer inlet temperature control                                                                                 570                                           550                      (-30) - 650             ºC
+
+     29   20-PT-90035 (20-PT-90035)              V-1033002100-X-1370-0007_SH2                        Reformer inlet pressure                                                                  9.5                  13.8                                          N/A                        0 - 20               barg
+
+02   30   20-TZI-90036 (20-TZE-90036)            V-1033002100-X-1370-0007_SH6                      Quench pot out temperature                       200              430                      330                  430                                        (Note 5)                    (-30) - 650             ºC
+
+     31   20-PZI-90037 (20-PZT-90037)            V-1033002100-X-1370-0007_SH2                       Fuel Gas to pilot pressure                      0.3              1.2                      0.5                   1                                            N/A                         0-2                 barg
+
+01   32   20-PZI-90038 (20-PZT-90038)            V-1033002100-X-1370-0007_SH2                      Fuel Gas to burner pressure                   0,03 0.015          2.2                      0.08                 1.8                                           N/A                         0-3                 barg
+
+     33   20-PZI-90040 (20-PZT-90040)            V-1033002100-X-1370-0007_SH4                   Waste Heat boiller pressure (2oo3)                                   17                       14.5                 16.5                                          N/A                        0 - 30               barg
+
+02   34   20-TIC-90041 (20-TE-90041)             V-1033002100-X-1370-0007_SH2                   Reformer outlet temperature control                                                           800                  875                                        (Note 7)                     0 - 1200               ºC
+
+     35   20-TZI-90042A (20-TZE-90042A)          V-1033002100-X-1370-0007_SH2                 Reformer outlet temperature -A (2oo3)                                  900                      800                  875                                           N/A                       0 - 1200               ºC
+
+     36   20-TZI-90042B (20-TZE-90042B)          V-1033002100-X-1370-0007_SH2                  Reformer outlet temperature-B (2oo3)                                  900                      800                  875                                           N/A                       0 - 1200               ºC
+
+     37   20-TZI-90042C (20-TZE-90042C)          V-1033002100-X-1370-0007_SH2                 Reformer outlet temperature -C (2oo3)                                  900                      800                  875                                           N/A                       0 - 1200               ºC
+
+02   38   20-TIC-90043 (20-TE-90043)             V-1033002100-X-1370-0007_SH1                     WGS inlet temperature control                                                               310                  350                                        (Note 5)                    (-30) - 400             ºC
+
+     39   20-TZI-90045 (20-TZE-90045)            V-1033002100-X-1370-0007_SH1                           WGS temperature                                              440                      370                  425                                           N/A                      (-30) - 650             ºC
+
+     40   20-TI-90047 (20-TE-90047)              V-1033002100-X-1370-0007_SH1                        WGS outlet temperature                                                                                        425                                           N/A                      (-30) - 650             ºC
+
+     41   20-PI-90048 (20-PT-90048)              V-1033002100-X-1370-0007_SH1                     WGS inlet pressure transmitter                                                               9                   11.5                                          N/A                        0 - 20               barg
+
+     42   20-TI-90049 (20-TE-90049)              V-1033002100-X-1370-0007_SH4                   E-1372 hot side outlet temperature                                                            220                  290                                           N/A                      (-30) - 400             ºC
+
+     43   20-PZI-90053 (20-PZT-90053)            V-1033002100-X-1370-0007_SH6                Process condensate separator pressure                                   11.3                     8.5                   11                                           N/A                        0 - 20               barg
+
+     44   20-PZI-90059 (20-PZT-90059)            V-1033002100-X-1370-0007_SH1                   NG suction C-1371 pressure (BL)                     3.5               7                       3.9                  6.5                                           N/A                        0 - 10               barg
+
+02   45   20-PIC-90062A (20-PT-90062)            V-1033002100-X-1370-0007_SH7                   Offgas drum outlet pressure control                                                                                                                             0.33                        0 - 0.6              barg
+
+
+
+
+                                                                                                                                                                                                                     Information contained in this document shall be kept CONFIDENTIAL, used only for the intended purpose
+A4-33208-PRO-028_Lista Alarmas y SP_Rev.02                                                                                                                                                                                and not be disclosed to third parties without express written consent of TECNICAS REUNIDAS, S.A.
+                                                                                                                                                                                                                                                                                                            Sheet 4 of 5
+
+
+
+
+                                       REV.                02             B         00                   01                                                                          JOB Nº       33208
+                                       DATE             20-10-26       13-09-22   02-11-22            19-12-24                                                                        UNIT        X-1370 (H2 PRODUCTION UNIT)
+                                       DONE               CBT            AEL        AEL                 AEL                              SP, ALARM & TRIPS                           CLIENT       SASA POLYESTER SAN A.S.
+                                       CHECK'D            GML            GML       GML                  GML                                                                         LOCATION      ADANA - TURKEY
+                                       APPRV´D          EAC/CGM        EAC/CGM    EAC/CGM            EAC/CGM                                                                         DOC Nº       A4-33208-PRO-028
+
+
+                                                                                                                                                            TRIP                                         ALARMS                                                                      ENGINEERING
+ REV.                ITEM NUMBER                                P&ID                                          SERVICE                                                                                                                                            SP                                              UNIT
+                                                                                                                                                    LL             HH          LL                L                   H                  HH                                         OPERATION RANGE
+
+02   46   20-PIC-90062B (20-PT-90062)            V-1033002100-X-1370-0007_SH7                Offgas drum outlet vent pressure control                                                           0.2                0.6                                          0.55                        0 - 0.6              barg
+
+     47   20-PI-90063 (20-PT-90063)              V-1033002100-X-1370-0007_SH3                       Offgas to burner pressure                                                                  0.015              0.15                                           N/A                        0 - 0.3              barg
+
+     48   20-FIC-90064 (20-FT-90064)             V-1033002100-X-1370-0007_SH3                        Offgas flowmeter control                                                                   185                620                                     N/A (Cascade)                    0 - 710               kg/h
+
+     49   20-PI-90065 (20-PT-90065)              V-1033002100-X-1370-0007_SH7                    H2 purge line F-1356 pressure                                                                  8.5               10.5                                           N/A                        0 - 20               barg
+
+     50   20-TI-90066 (20-TE-90066)              V-1033002100-X-1370-0007_SH4                      Blowdown tank temperature                                                                                       55                                            N/A                      (-30) - 200             ºC
+
+     51   20-TI-90067 (20-TE-90067)              V-1033002100-X-1370-0007_SH2                    Radiant chamber temperature                                                                                      1075                                           N/A                       0 - 1200               ºC
+
+     52   20-TIC-90067A (20-TE-90067)            V-1033002100-X-1370-0007_SH2                Radiant chamber temperature control A                                                                                                                      Cascade f(T-9041)                  0 - 1200               ºC
+
+          20-TIC-90067B (20-TE-90067)                                                                                                                                                                                                                     SP=0,9221·FY-
+     53                                          V-1033002100-X-1370-0007_SH2                Radiant chamber temperature control B                                                                                                                                                         0 - 1200               ºC
+          (Note 3)                                                                                                                                                                                                                                         90027+871
+
+     54   20-TI-90068 (20-TE-90068)              V-1033002100-X-1370-0007_SH2                     E-1375 hot outlet temperature                                                                                    875                                           N/A                       0 - 1200               ºC
+
+     55   20-TI-90069 (20-TE-90069)              V-1033002100-X-1370-0007_SH4                     E-1372 hot outlet temperature                                                                                    285                                           N/A                      (-30) - 400             ºC
+
+     56   20-TZI-90070 (20-TZE-90070)            V-1033002100-X-1370-0007_SH2                       Reformer inlet temperature                                     590                          500                570                                           N/A                      (-30) - 650
+02   57   20-PIC-90071 (20-PT-90071)             V-1033002100-X-1370-0007_SH2                   Radiant chamber pressure control                                                                -35                -8.5                                     f(FT-90027)                   (-50) - 20            mmH2O
+
+     58   20-AI-90072 (20-AE-90072)              V-1033002100-X-1370-0007_SH2                  O2 analyzer radiant chamber outlet                                                               1.7                                                              N/A                        0 - 25             %vol dry
+
+     59   20-TZI-90073 (20-TZE-90073)            V-1033002100-X-1370-0007_SH6                     Syngas PSA inlet temperature                                      75                           20                55                                            N/A                      (-30) - 200
+     60   20-FIC-90074 (20-FT-90074)             V-1033002100-X-1370-0007_SH2                      BFW to E-1378 flow control                                                                                      30                                      f (TIC-90034)                    0 - 40                kg/h
+
+     61   20-LIC-90075 (20-LT-90075)             V-1033002100-X-1370-0007_SH6             Process condensate separator Level control                                                             29                68                                            50                         0 - 100                %
+
+     62   20-LZI-90076 (20-LZT-90076)            V-1033002100-X-1370-0007_SH6                 Process condensate separator Level                    10              87                           29                68                                            N/A                        0 - 100                %
+
+02   63   20-PDIC-90082 (20-PDT-90082)           V-1033002100-X-1370-0007_SH6            Quench pot flowback differential pressure control                                                       8                 24                                       f(TIC-90043)                    0 - 40                bar
+
+     64   20-TI-90083 (20-TE-90083)              V-1033002100-X-1370-0007_SH3                          Offgas temperature                                                                                          60                                            N/A                      (-30) - 200             ºC
+
+     65   20-PIC-90084 (20-PT-90084)             V-1033002100-X-1370-0007_SH7                      PSA inlet pressure control                                                                   8.5                11                                            10                         0 - 20               barg
+
+          20-PDZI-90085 (20-PDZT-90085)
+02   66                                          V-1033002100-X-1370-0007_SH6         Quench water-syngas E-1377 differential pressure            0.5 / 6           26                         0.8 / 8             24                                            N/A                        0 - 40                bar
+          (Note 8)
+
+     67   20-TZI-90086 (20-TZE-90086)            V-1033002100-X-1370-0007_SH2                     Radiant chamber temperature                      750             1100                         780               1075                                           N/A                       0 - 1200               ºC
+
+          20-PZI-90087A (20-PZT-90087A)                                                                                                                       OP PZY-90087 +                                OP PZY-90087 +
+02   68                                          V-1033002100-X-1370-0007_SH2                  Radiant chamber pressure -A (2oo3)                  -40                                          -35                                                              N/A                      (-50) - 20            mmH2O
+          (Note 4)                                                                                                                                                 3.5                                            2
+
+          20-PZI-90087B (20-PZT-90087A)                                                                                                                       OP PZY-90087 +                                OP PZY-90087 +
+02   69                                          V-1033002100-X-1370-0007_SH2                  Radiant chamber pressure -B (2oo3)                  -40                                          -35                                                              N/A                      (-50) - 20            mmH2O
+          (Note 4)                                                                                                                                                 3,5                                            2
+
+          20-PZI-90087C (20-PZT-90087A)                                                                                                                       OP PZY-90087 +                                OP PZY-90087 +
+02   70                                          V-1033002100-X-1370-0007_SH2                  Radiant chamber pressurer-C (2oo3)                  -40                                          -35                                                              N/A                      (-50) - 20            mmH2O
+          (Note 4)                                                                                                                                                 3.5                                            2
+
+02   71   20-PZI-90088 (20-PZT-90088)            V-1033002100-X-1370-0007_SH3                          Offgas line pressure                       0.005            0.17                        0.015              0.15                                           N/A                        0 - 0.3              barg
+
+     72   20-TI-90089 (20-TE-90089)              V-1033002100-X-1370-0007_SH2                     Convective inlet temperature                                                                                    1050                                           N/A                       0 - 1200               ºC
+
+     73   20-TI-90091 (20-TE-90091)              V-1033002100-X-1370-0007_SH4                 Waste heat boiler steam temperature                                                                                  206                                           N/A                      (-30) - 400             ºC
+
+     74   20-FIC-90092 (20-FT-90092)             V-1033002100-X-1370-0007_SH4                BFW Waste heat boiler inlet flow control                                                           488               1020                                      f(LIC-90011)                   0 - 1900               kg/h
+
+     75   20-TIC-90097 (20-TE-90097)             V-1033002100-X-1370-0007_SH9                  Exported steam temperature control                                                                                  165                                           154                      (-30) - 400             ºC
+
+     76   20-FZT-90098 (20-FZT-90098)            V-1033002100-X-1370-0007_SH1                        NG to refomer flowmeter                                                                     56                244                                           N/A                        0 - 270               kg/h
+
+     77   20-TI-90170 (20-TE-90170)              V-1033002100-X-1370-0007_SH11                      PSA inlet line temperature                                                                                     60                                            N/A                        0 - 100               ºC
+
+     78   20-FI-90171 (20-FT-90171)              V-1033002100-X-1370-0007_SH11                       PSA inlet line flowmeter                                                                                                                                    N/A                        0 - 550               kg/h
+
+     79   20-PI-90172 (20-PT-90172)              V-1033002100-X-1370-0007_SH11                       PSA inlet line pressure                                                                    8.5                11                                            N/A                        0 - 16               barg
+
+01   80   20-PI-90177A (20-PT-90177B)            V-1033002100-X-1370-0007_SH11                  Adsorber F-1371A outlet pressure                                                                                                                                 N/A                        0 - 16               barg
+
+01   81   20-PI-90177B (20-PT-90177B)            V-1033002100-X-1370-0007_SH11                  Adsorber F-1371B outlet pressure                                                                                                                                 N/A                        0 - 16               barg
+
+01   82   20-PI-90177C (20-PT-90177C)            V-1033002100-X-1370-0007_SH11                  Adsorber F-1371C outlet pressure                                                                                                                                 N/A                        0 - 16               barg
+
+01   83   20-PI-90177D (20-PT-90177D)            V-1033002100-X-1370-0007_SH11                  Adsorber F-1371D outlet pressure                                                                                                                                 N/A                        0 - 16               barg
+
+     84   20-AI-90178 (20-AE-90178)              V-1033002100-X-1370-0007_SH12                 Product H2 line analyzer (hydrogen)                                                              99.8                                                             N/A                       98 - 100                %
+
+     85   20-TI-90179 (20-TE-90179)              V-1033002100-X-1370-0007_SH12                     Product H2 line temperature                                                                                     50                                            N/A                        0 - 100               ºC
+
+     86   20-FIC-90180 (20-FT-90180)             V-1033002100-X-1370-0007_SH12                     Product H2 line flow control                                                                  16                82                                          f(load)                      0 - 110               kg/h
+
+02   87   20-PIC-90054A (20-PT-90054)            V-1033002100-X-1370-0007_SH12                 Product H2 line pressure controller A                                                             8                 10                                           8,5 9                       0 - 16               barg
+
+
+
+
+                                                                                                                                                                                                                     Information contained in this document shall be kept CONFIDENTIAL, used only for the intended purpose
+A4-33208-PRO-028_Lista Alarmas y SP_Rev.02                                                                                                                                                                                and not be disclosed to third parties without express written consent of TECNICAS REUNIDAS, S.A.
+                                                                                                                                                                                                                                                                                                                                                                            Sheet 5 of 5
+
+
+
+                                            REV.                         02                   B                    00                   01                                                                                                             JOB Nº     33208
+                                            DATE                     20-10-26             13-09-22             02-11-22             19-12-24                                                                                                            UNIT      X-1370 (H2 PRODUCTION UNIT)
+                                            DONE                        CBT                  AEL                   AEL                 AEL                                   SP, ALARM & TRIPS                                                         CLIENT     SASA POLYESTER SAN A.S.
+                                            CHECK'D                     GML                 GML                   GML                  GML                                                                                                            LOCATION    ADANA - TURKEY
+                                            APPRV´D                  EAC/CGM             EAC/CGM              EAC/CGM               EAC/CGM                                                                                                            DOC Nº     A4-33208-PRO-028
+
+
+                                                                                                                                                                                                             TRIP                                                      ALARMS                                                                        ENGINEERING
+ REV.                    ITEM NUMBER                                          P&ID                                                           SERVICE                                                                                                                                                                             SP                                              UNIT
+                                                                                                                                                                                                    LL                   HH                     LL               L                   H                  HH                                         OPERATION RANGE
+
+02   88    20-PIC-90054B (20-PT-90054)                    V-1033002100-X-1370-0007_SH12                                      Product H2 line pressure controller B                                                                                               8                 11                                         8,7 10.5                      0 - 16               barg
+
+     89    20-FY-90206                                    V-1033002100-X-1370-0007_SH3                                    SR temperature control. Total Heat Release                                                                                                               2.2                                           N/A                        0 - 2.5             Gcal/h
+
+     90    20-FFI-90232A                                  V-1033002100-X-1370-0007_SH3                                          Steam/Carbon ratio for control                                                                                  2.5              2.7                                                             N/A                        0 - 10                 -
+
+     91    20-FFZI-90232B                                 V-1033002100-X-1370-0007_SH3                                            Steam/Carbon ratio for trip                                       2.5                                                          2.7                                                             N/A                        0 - 10                 -
+
+02   92    20-PIC-90277                                   V-1033002100-X-1370-0007_SH6                                          BFW Pumps Pressure control                                                                                                                                                                       22                         0 - 35               barg
+
+                                                                                                                                                                                                                                                                                                                               40/11
+02   93    20-PDIC-90278 (20-PDT-90278)                   V-1033002100-X-1370-0007_SH6                            Quench water-Syngas E-1377 differential pressure control                                                                                       35                45                                                                       0 - 60                bar
+                                                                                                                                                                                                                                                                                                                              (Note 6)
+
+02   94    20-PIC-90279                                   V-1033002100-X-1370-0007_SH7                                         Quench Pumps Pressure control                                                                                                                                                                     54                         0 - 60               barg
+
+B    95    20-TZI-90280 (20-TZE-90280)                    V-1033002100-X-1370-0007_SH7                                            H2 purge gas temperature                                                                75                                     20                60                                            N/A                      (-30) - 200             ºC
+
+     96    20-LI-90340 (20-LT-90340)                      V-1033002100-X-1370-0007_SH13                                            O2 scavenger tank level                                                                                                       30                                                              N/A                        0 - 100                %
+
+     97    20-LI-90346 (20-LT-90346)                      V-1033002100-X-1370-0007_SH13                                              Phosphate tank level                                                                                                        30                                                              N/A                        0 - 100                %
+
+     98    20-TZI-90303A (20-TZE-90303A)                  V-33208050505-0001_SH1                                                C-1371A gas inlet temperature                                                             55                                                       50                                            N/A                      (-10) - 80              ºC
+
+     99    20-TZI-90304A (20-TZE-90304A)                  V-33208050505-0001_SH1                                               C-1371A gas outlet temperature                                                            165                                                       160                                           N/A                      (-10) - 200             ºC
+
+     100 20-PI-90302A (20-PT-90302A)                      V-33208050505-0001_SH1                                                  C-1371A inlet gas pressure                                        3.5                    7                                     3.9               6.5                                           N/A                        0 - 10               barg
+
+     101 20-PIC-90025A (20-PT-90025A)                     V-33208050505-0001_SH1                                             C-1371A outlet gas pressure control                                                         17.5                                                    16.8                                            N/A                        0 - 30               barg
+
+     102 20-PDI-90300A (20-PDT-90300A)                    V-33208050505-0001_SH1                                          C-1371A suction filter differential pressure                                                                                                             0.7                                           N/A                         0-2                  bar
+
+     103 20-TZI-90303B (20-TZE-90303B)                    V-33208050505-0001_SH1                                                C-1371B gas inlet temperature                                                             55                                                       50                                            N/A                      (-10) - 80              ºC
+
+     104 20-TZI-90304B (20-TZE-90304B)                    V-33208050505-0001_SH1                                               C-1371B gas outlet temperature                                                            165                                                       160                                           N/A                      (-10) - 200             ºC
+
+     105 20-PI-90302B (20-PT-90302B)                      V-33208050505-0001_SH1                                                  C-1371B inlet gas pressure                                        3.5                    7                                     3.9               6.5                                           N/A                        0 - 10               barg
+
+00 106 20-PIC-90025B (20-PT-90025B)                       V-33208050505-0001_SH1                                             C-1371B outlet gas pressure control                                                         17.5                                                    16.8                                            N/A                        0 - 30               barg
+
+     107 20-PDI-90300B (20-PDT-90300B)                    V-33208050505-0001_SH1                                           C-1371B suction filtr differential pressure                                                                                                             0.7                                           N/A                         0-2                  bar
+
+     108 20-TI-90332 (20-TE-90332)                        V-33208050505-0001_SH1                                             Compressor outlet final temperature                                                         165                                                       160                                           N/A                      (-10) - 200             ºC
+
+     109 20-TI-90317A (20-TE-90317A)                      V-33208050505-0001_SH2                                                C-1371A Lube oil temperature                                                              88                                                       85                                            N/A                      (-10) - 120             ºC
+
+     110 20-PZI-90316A (20-PZT-90316A)                    V-33208050505-0001_SH2                                                  C-1371A Lube oil pressure                                         3.1                                                          3.4                                                             N/A                        0 - 10               barg
+
+     111 20-PDI-90318A (20-PDT-90318A)                    V-33208050505-0001_SH2                                            C-1371A Lube oil differential pressure                                                                                                                 0.7                                           N/A                         0-2                  bar
+
+     112 20-TI-90317B (20-TE-90317B)                      V-33208050505-0001_SH2                                                C-1371B Lube oil temperature                                                              88                                                       85                                            N/A                      (-10) - 120             ºC
+
+     113 20-PZI-90316B (20-PZT-90316B)                    V-33208050505-0001_SH2                                                  C-1371B Lube oil pressure                                         3.1                                                          3.4                                                             N/A                        0 - 10               barg
+
+     114 20-PDI-90318B (20-PDT-90318B)                    V-33208050505-0001_SH2                                            C-1371B Lube oil differential pressure                                                                                                                 0.7                                           N/A                         0-2                  bar
+
+00 115 20-LI-90311 (20-LT-90311)                          V-33208050505-0001_SH2                                          Compressor Lube oil tank Level transmitter                                                                                             20                                                              N/A                        0 - 100                %
+
+     116 20-VZA-90325A (20-VZT-90325A)                    V-33208050505-0001_SH5                                            C-1371A Main motor Vibration (Note 1)                                                          8                                                         6                                           N/A                       0 - 25.4              mm/s
+
+     117 20-VZA-90324A (20-VZT-90324A)                    V-33208050505-0001_SH5                                            C-1371A compressor Vibration (Note 1)                                                        5.1                                                       4.6                                           N/A                       0 - 25.4              mm/s
+
+     118 20-TZI-90326A (20-TZE-90326A)                    V-33208050505-0001_SH5                             C-1371A Compressor bearing temperature sensor A-1 (Note 2)                                                  110                                                       104                                           N/A                      (-10) - 200             ºC
+
+     119 20-TZI-90327A (20-TZE-90327A)                    V-33208050505-0001_SH5                             C-1371A Compressor bearing temperature sensor A-2 (Note 2)                                                  110                                                       104                                           N/A                      (-10) - 200             ºC
+
+     120 20-VZA-90325B (20-VZT-90325B)                    V-33208050505-0001_SH6                                            C-1371B Main motor Vibration (Note 1)                                                          8                                                         6                                           N/A                       0 - 25.4              mm/s
+
+     121 20-VZA-90324B (20-VZT-90324B)                    V-33208050505-0001_SH6                                            C-1371B compressor Vibration (Note 1)                                                        5.1                                                       4.6                                           N/A                       0 - 25.4              mm/s
+
+     122 20-TZI-90326B (20-TZE-90326B)                    V-33208050505-0001_SH6                             C-1371B Compressor bearing temperature sensor A-1 (Note 2)                                                  110                                                       104                                           N/A                      (-10) - 200             ºC
+
+     123 20-TZI-90327B (20-TZE-90326B)                    V-33208050505-0001_SH6                             C-1371B Compressor bearing temperature sensor A-2 (Note 2)                                                  110                                                       104                                           N/A                      (-10) - 200             ºC
+
+     124
+     125 NOTES
+     126 1. The final set point value for alarms and shutdown need to be determined after the unit test on site
+     127 2. The final set point value for high alarms should be normal temperature + 11ºC after the unit test on site (less than 104ºC), for high high alarms should be normal temperaure + 17ºC after the unit test on site (less tha 110ºC)
+00 128 3. See FY-90027 block description in H2 Unit Control Narrative (Doc. No: V-1033002100-X-1370-0262)
+00 129 4. See PZY-90087 block description in H2 Unit Control Narrative Safeguarding Narrative (Doc. No: V-1033002100-X-1370-0016) (Doc. No: V-1033002100-X-1370-0262)
+02 130 5. Quench outlet Temperature control modified to control according to TZ-90036 reading. SP = 360ºC for Loads <60% and 370ºC for loads >60%.
+02 131 6. Diferent SP depending on working pump. SP =40bar when quench Pumps are running (G-1372A/B), SP = 11bar when quench system conected to BFW Pumps (G-1371A/B).
+02 132 7. Adjust value to keep 850ºC in TZT-90042A/B/C
+02 133 8. Different values depending on working pumps. Lower values apply when BFW Pumps (G-1371A/B) are conected to quench system; higher values when Quench Pumps (G-1372A/B) working.
+     134
+     135
+
+
+                                                                                                                                                                                                                                                                                     Information contained in this document shall be kept CONFIDENTIAL, used only for the intended purpose
+A4-33208-PRO-028_Lista Alarmas y SP_Rev.02                                                                                                                                                                                                                                                and not be disclosed to third parties without express written consent of TECNICAS REUNIDAS, S.A.
+

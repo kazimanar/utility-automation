@@ -1,0 +1,187 @@
+                                               New PTA Complex Project
+
+
+          CONTRACTOR PROJECT No.                   10330              UNIT
+
+
+PURCHASE ORDER No.            1033002100                              EQUIPMENT: X-1370
+
+
+REVIEW RESPONSE BY CONTRACTOR:
+
+CONTRACTOR review and comments do not indicate either responsibility or liability for accuracy and completeness of this document or
+alter any contractual terms and conditions:
+
+
+
+
+         REJECTED                                  REVIEWED WITH MINOR COMMENTS                        REVIEW WITHOUT COMMENTS
+
+
+
+         FOR INFORMATION                           REVIEWED WITH MAJOR COMMENTS
+
+
+         VOID                                      REVIEWED AS BUILT
+
+
+                                                                                             DATE:     30-nov-2021
+
+VENDOR IDENTIFICATION:          TECNICAS REUNIDAS, S.A.
+
+
+DOCUMENT TITLE: BURNERS: PERFORMANCE CURVES - X-1370
+
+
+VENDOR DOCUMENT No: V-3320801030-0001                                        REV:     B    VDDR CODE: CUR-0003
+
+
+TR DOCUMENT No.:        V-1033002100-X-1370-0020                             REV: B
+
+
+
+
+                                              This document is property of Técnicas Reunidas.
+
+                               Its reproduction without previous permission in writing is strictly forbidden.
+Customer : Tecnicas Reunidas SA                                                                                                                              Lanemark job ref : J55234
+PO no.: 3320801030                                                                                                                                                               Rev :1
+                                                                                                                                                                   Date :23/11/2021
+
+                                                                         Fuel Gas Performance Curve : Natural Gas Heat Release vs. Pressure
+
+
+
+                                                                              Natural Gas MW 17.40, LHV 36.75 Mj/Nm³, Temp: 17.23 ºC.
+
+
+
+
+                                           2.00
+
+                                           1.80
+
+                                           1.60
+         Natural Gas Pressure (kg/cm² g)
+
+
+
+
+                                           1.40
+
+                                           1.20
+
+                                           1.00
+
+                                           0.80
+
+                                           0.60
+
+                                           0.40
+
+                                           0.20
+
+                                           0.00
+                                                  0.00   0.10   0.20   0.30          0.40        0.50         0.60         0.70         0.80   0.90   1.00      1.10            1.20
+
+
+
+                                                                                            Natural Gas Heat Release (Gcal/h)
+
+
+                                                                                                Page 2 of 4
+Customer : Tecnicas Reunidas SA                                                                                                                                         Lanemark job ref : J55234
+PO no.: 3320801030                                                                                                                                                                         Rev : 1
+                                                                                                                                                                              Date :23/11/2021
+
+                                                                       Fuel Gas Performance Curve : PSA Tail Gas Heat Release vs. PSA Tail Gas Pressure
+
+
+                                                                                  PSA TG (Design): MW 22.29, LHV 7.43 Mj/Nm³, Temp: 37.02 ºC.
+                                                                                PSA TG (Normal) : MW 21.20, LHV 6.88 Mj/Nm³, Temp: 33.43 ºC. <1>
+                                                                                     PSA TG (TD) : MW 19.51, LHV 6.63 Mj/Nm³, Temp: 32.6 ºC.
+                                                                                PSA TG (MAX H2) : MW 18.71, LHV 7.89 Mj/Nm³, Temp: 35.19 ºC. <1>
+
+
+                                           0.15
+                                           0.14
+                                                                                                                                     PSA (Design)
+                                           0.13
+                                                                                                                                     PSA (Normal)
+                                           0.12
+                                                                                                                                     PSA (TD)
+                                           0.11
+                                                                                                                                     PSA (MAX H2)
+        PSA Tail Gas Pressure (kg/cm2 g)
+
+
+
+
+                                           0.10
+                                           0.09
+                                           0.08
+                                           0.07
+                                           0.06
+                                           0.05
+                                           0.04
+                                           0.03
+                                           0.02
+                                           0.01
+                                           0.00
+                                                  0.00   0.10   0.20          0.30           0.40          0.50           0.60           0.70             0.80   0.90     1.00             1.10
+
+
+
+                                                                                               PSA Tail Gas Heat Release (Gcal/h)
+
+
+
+
+                                                                                                       Page 3 of 4
+Customer : Tecnicas Reunidas SA                                                                                                    Lanemark job ref : J55234
+PO no.: 3320801030                                                                                                                                    Rev : 1
+                                                                                                                                         Date :23/11/2021
+
+
+                                                         Combustion Air Flow Rate vs. Combustion Air Pressure Drop
+                                                                           Air temperature 44°C
+                                       30
+
+
+
+
+                                       25
+Combustion Air Pressure Drop (mm WC)
+
+
+
+
+                                       20
+
+
+
+
+                                       15
+
+
+
+
+                                       10
+
+
+
+
+                                        5
+
+
+
+
+                                        0
+                                            0   500   1000                 1500                    2000              2500   3000                        3500
+                                                                          Combustion Air Flow Rate (m3/h)
+
+
+
+
+                                                                                  Page 4 of 4
+

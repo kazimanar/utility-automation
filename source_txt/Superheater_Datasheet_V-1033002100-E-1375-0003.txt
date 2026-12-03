@@ -1,0 +1,475 @@
+                                               New PTA Complex Project
+
+
+          CONTRACTOR PROJECT No.                   10330              UNIT
+
+
+PURCHASE ORDER No.            1033002100                              EQUIPMENT: E-1375
+
+
+REVIEW RESPONSE BY CONTRACTOR:
+
+CONTRACTOR review and comments do not indicate either responsibility or liability for accuracy and completeness of this document or
+alter any contractual terms and conditions:
+
+
+
+
+         REJECTED                                  REVIEWED WITH MINOR COMMENTS                        REVIEW WITHOUT COMMENTS
+
+
+
+         FOR INFORMATION                           REVIEWED WITH MAJOR COMMENTS
+
+
+         VOID                                      REVIEWED AS BUILT
+
+
+                                                                                             DATE: 13-mar-2023
+
+
+VENDOR IDENTIFICATION:          TECNICAS REUNIDAS, S.A.
+
+
+DOCUMENT TITLE: SUPERHEATER: DATASHEET
+
+
+VENDOR DOCUMENT No: A4-33208-PRO-007                                         REV:     B    VDDR CODE: HDD-0002
+
+
+TR DOCUMENT No.:        V-1033002100-E-1375-0003                             REV: B
+
+
+
+
+                                              This document is property of Técnicas Reunidas.
+
+                               Its reproduction without previous permission in writing is strictly forbidden.
+                                                                                             DATA SHEET FOR
+                                                                                          CONVECTIVE EXCHANGER
+                                                                   Job No.        Page            Document No.                     Item No.
+                                                                  1033002100     1 OF 7         A4-33208-PRO-007                20-E-1375 A/B
+1    PURCHASER/OWNER:                  POLYESTER SAN A.S                         SERVICE:  FEED SUPERHEATER
+2    MANUFACTURER:                     TR-TECNICAL                               LOCATION: ADANA - TURKEY
+3    Unit:     X-1370 (H2 Production Unit)
+4    N° Req.: ONE (1)
+5    Type:     HORIZONTAL
+6    Total Absorbed Duty:            120.72 x 1.1 (2)             kW      @     Design
+7                                           PROCESS DESIGN CONDITIONS - COIL 20-E-1375A (1)                                                       B
+ 8 *Operating Case:                                                     DESIGN CASE       NORMAL CASE TURNDOWN CASE MAX. H2 CASE
+ 9 Heater Section:                                                                                CONVECTION
+10 *Service:                                                                                     Feed Superheater
+11  Heat Absorption:                                    kW              120.7 x 1.1 (2)    66.5 x 1.1 (2)      63.1 x 1.1 (2)   75.7 x 1.1 (2)
+12 *Fluid:                                                                                       Natural Gas + Steam
+13 *Flow Rate:                                          kg/h            920.1 x 1.1 (2)   505.1 x 1.1 (2)     498.2 x 1.1 (2)   531.1 x 1.1 (2)
+14 *Flow Rate (@ P, T):                                 m3/h                   -                 -                   -                 -
+15 *Pressure Drop, Allowable:                           bar                                               0.125
+16 Pressure Drop, (clean / fouled) Calculated:          bar                    0.08            0.03                0.03              0.03
+17 *Avg. Rad. Sect. Flux Density, Allowable:            W/m²                     -               -                   -                 -
+18 Avg. Rad. Sect. Flux Density, Calculated:            W/m²                     -               -                   -                 -
+19 Max Rad. Sect. Flux Density:                         W/m²                     -               -                   -                 -
+20 Conv. Sect. Flux Density (Bare Tube):                W/m²                     -               -                   -                 -
+21 *Velocity Limitation:                                m/s                      -               -                   -                 -
+22 Process Fluid Mass Velocity:(max)                    kg/m²s                   -               -                   -                 -
+23 *Maximum Allow./Calc. Inside Film Temp:              °C                                                  -
+24 *Fouling Factor:                                     °Cm²/W                                         0.00018 (3)
+25 *Coking Allowance:                                   mm                                                  -
+26                                                           INLET CONDITIONS
+27 *Temperature:                                        °C                  248.8             230.8               227.9             251.7
+28 *Pressure:                                           bar g               13.51             10.82               10.92             11.17
+29 *Liquid Flow:                                        kg/h                   -                 -                   -                 -
+30 *Vapor Flow:                                         kg/h            920.1 x 1.1 (2)   505.1 x 1.1 (2)     498.2 x 1.1 (2)   531.1 x 1.1 (2)
+31 *Liquid density / Gravity (DEG API) (SP.GR@15C)      kg/m³                  -                 -                   -                 -
+32 *Vapor Molecular Weight:                             kg/kmol             17.86             17.92               17.93             17.87
+33 *Viscosity, (Liquid / Vapor):                        cP                  0.02               0.02               0.02               0.02
+34 *Specific Heat, (Liquid / Vapor):                    J/kg°C             2268.5            2170.9              2160.3            2255.1
+35 *Thermal Conductivity, (Liquid / Vapor):             W/m°C               0.05               0.04               0.04               0.05
+36                                                         OUTLET CONDITIONS
+37 *Temperature:                                        °C                  448.0             441.0               432.0             468.0
+38 *Pressure:                                           bar g               13.43             10.79               10.89             11.14
+39 *Liquid Flow:                                        kg/h                   -                 -                   -                 -
+40 *Vapor Flow:                                         kg/h            920.1 x 1.1 (2)   505.1 x 1.1 (2)     498.2 x 1.1 (2)   531.1 x 1.1 (2)
+41 *Liquid density / Gravity (DEG API) (SP.GR@15C)      kg/m³                  -                 -                   -                 -
+42 *Vapor Molecular Weight:                             kg/kmol             17.86             17.92               17.93             17.87
+43 *Viscosity, (Liquid / Vapor):                        cP                  0.03               0.03               0.03               0.03
+44 *Specific Heat, (Liquid / Vapor):                    J/kg°C             2479.9            2345.9              2319.5            2484.8
+45 *Thermal Conductivity, (Liquid / Vapor):             W/m°C               0.07               0.07               0.07               0.07
+46                                               REMARKS AND SPECIAL REQUIREMENTS
+47 Distillation Data or Feed Composition:
+48 Short Term Conditions:
+49
+50 Notes:
+51
+52
+53
+54
+55
+56
+57
+                                                                                             DATA SHEET FOR
+                                                                                          CONVECTIVE EXCHANGER
+                                                                   Job No.       Page            Document No.                    Item No.
+                                                                  1033002100    2 OF 7         A4-33208-PRO-007               20-E-1375 A/B
+1    PURCHASER/OWNER:                  POLYESTER SAN A.S                        SERVICE:  FEED SUPERHEATER
+2    MANUFACTURER:                     TR-TECNICAL                              LOCATION: ADANA - TURKEY
+3    Unit:     X-1370 (H2 Production Unit)
+4    N° Req.: ONE (1)
+5    Type:     HORIZONTAL
+6    Total Absorbed Duty:            120.72 x 1.1 (2)             kW      @    Design
+7                                           PROCESS DESIGN CONDITIONS - COIL 20-E-1375A (1)                                                      B
+ 8 *Operating Case:                                                     DESIGN CASE       NORMAL CASE TURNDOWN CASE MAX. H2 CASE
+ 9 Heater Section:                                                                                CONVECTION
+10 *Service:                                                                                    Feed Superheater
+11  Heat Absorption:                                    kW              120.7 x 1.1 (2)  66.5 x 1.1 (2)     63.1 x 1.1 (1)     75.7 x 1.1 (2)
+12 *Fluid:                                                                                       Combustion Gas
+13 *Flow Rate:                                          kg/h           3465.4 x 1.1 (1) 2122.2 x 1.1 (2) 2006.7 x 1.1 (2)     2466.3 x 1.1 (2)
+14 *Flow Rate (@ P, T):                                 m3/h                  -                -                    -                -
+15 *Pressure Drop, Allowable:                           bar                                               -
+16 Pressure Drop, (clean / fouled) Calculated:          bar                0.002            0.0005               0.0004           0.0007
+17 *Avg. Rad. Sect. Flux Density, Allowable:            W/m²                  -                -                    -                -
+18 Avg. Rad. Sect. Flux Density, Calculated:            W/m²                  -                -                    -                -
+19 Max Rad. Sect. Flux Density:                         W/m²                  -                -                    -                -
+20 Conv. Sect. Flux Density (Bare Tube):                W/m²                  -                -                    -                -
+21 *Velocity Limitation:                                m/s                   -                -                    -                -
+22 Process Fluid Mass Velocity:(max)                    kg/m²s                -                -                    -                -
+23 *Maximum Allow./Calc. Inside Film Temp:              °C                                                -
+24 *Fouling Factor:                                     °Cm²/W                                       0.00088 (3)
+25 *Coking Allowance:                                   mm                                                -
+26                                                           INLET CONDITIONS
+27 *Temperature:                                        °C                999.4 (4)        869.0 (4)          856.4 (4)          916.0 (4)
+28 *Pressure:                                           bar g               0.000           0.000              0.000              0.000
+29 *Liquid Flow:                                        kg/h                  -                -                  -                  -
+30 *Vapor Flow:                                         kg/h           3465.4 x 1.1 (1) 2122.2 x 1.1 (2)   2006.7 x 1.1 (2)   2466.3 x 1.1 (2)
+31 *Liquid density / Gravity (DEG API) (SP.GR@15C)      kg/m³                 -                -                  -                  -
+32 *Vapor Molecular Weight:                             kg/kmol             28.35           28.53              28.09              28.23
+33 *Viscosity, (Liquid / Vapor):                        cP                  0.05             0.05               0.05               0.05
+34 *Specific Heat, (Liquid / Vapor):                    J/kg°C             1399.4           1324.2            1328.73             1364.2
+35 *Thermal Conductivity, (Liquid / Vapor):             W/m°C               0.09             0.08               0.08               0.09
+36                                                         OUTLET CONDITIONS
+37 *Temperature:                                        °C                  909.1            783.2              770.5              834.4
+38 *Pressure:                                           bar g              -0.002           -0.001             -0.001             -0.001
+39 *Liquid Flow:                                        kg/h                  -                 -                 -                   -
+40 *Vapor Flow:                                         kg/h           3465.4 x 1.1 (1) 2122.2 x 1.1 (2)   2006.7 x 1.1 (2)   3465.4 x 1.1 (1)
+41 *Liquid density / Gravity (DEG API) (SP.GR@15C)      kg/m³                 -                 -                 -                   -
+42 *Vapor Molecular Weight:                             kg/kmol             28.35            28.53              28.09              28.23
+43 *Viscosity, (Liquid / Vapor):                        cP                  0.05              0.04              0.04                0.05
+44 *Specific Heat, (Liquid / Vapor):                    J/kg°C             1378.3           1303.3            1307.31             1344.2
+45 *Thermal Conductivity, (Liquid / Vapor):             W/m°C               0.09              0.08              0.08                0.08
+46                                               REMARKS AND SPECIAL REQUIREMENTS
+47 Distillation Data or Feed Composition:
+48 Short Term Conditions:
+49
+50 Notes:
+51
+52
+53
+54
+55
+56
+57
+                                                                                             DATA SHEET FOR
+                                                                                          CONVECTIVE EXCHANGER
+                                                                   Job No.        Page            Document No.                     Item No.
+                                                                  1033002100     3 OF 7         A4-33208-PRO-007                20-E-1375 A/B
+1    PURCHASER/OWNER:                  POLYESTER SAN A.S                         SERVICE:  FEED SUPERHEATER
+2    MANUFACTURER:                     TR-TECNICAL                               LOCATION: ADANA - TURKEY
+3    Unit:     X-1370 (H2 Production Unit)
+4    N° Req.: ONE (1)
+5    Type:     HORIZONTAL
+6    Total Absorbed Duty:            78.61 x 1.1 (2)              kW      @     Design
+7                                             PROCESS DESIGN CONDITIONS - 20-E-1375B (1)                                                          B
+ 8 *Operating Case:                                                     DESIGN CASE       NORMAL CASE TURNDOWN CASE MAX. H2 CASE
+ 9 Heater Section:                                                                                CONVECTION
+10 *Service:                                                                                     Feed Superheater
+11  Heat Absorption:                                    kW              78.61 x 1.1 (2)    37.4 x 1.1 (2)      35.9 x 1.1 (1)   50.0 x 1.1 (2)
+12 *Fluid:                                                                                       Natural Gas + Steam
+13 *Flow Rate:                                          kg/h            935.5 x 1.1 (2)   506.0 x 1.1 (2)     498.2 x 1.1 (2)   555.0 x 1.1 (2)
+14 *Flow Rate (@ P, T):                                 m3/h                   -                 -                   -                 -
+15 *Pressure Drop, Allowable:                           bar                                               0.125
+16 Pressure Drop, (clean / fouled) Calculated:          bar                    0.11            0.03                0.04              0.05
+17 *Avg. Rad. Sect. Flux Density, Allowable:            W/m²                     -               -                   -                 -
+18 Avg. Rad. Sect. Flux Density, Calculated:            W/m²                     -               -                   -                 -
+19 Max Rad. Sect. Flux Density:                         W/m²                     -               -                   -                 -
+20 Conv. Sect. Flux Density (Bare Tube):                W/m²                     -               -                   -                 -
+21 *Velocity Limitation:                                m/s                      -               -                   -                 -
+22 Process Fluid Mass Velocity:(max)                    kg/m²s                   -               -                   -                 -
+23 *Maximum Allow./Calc. Inside Film Temp:              °C                                                  -
+24 *Fouling Factor:                                     °Cm²/W                                         0.00018 (3)
+25 *Coking Allowance:                                   mm                                                  -
+26                                                           INLET CONDITIONS
+27 *Temperature:                                        °C                  430.1             439.0               432.0             420.2
+28 *Pressure:                                           bar g               13.12             10.73               10.82             11.06
+29 *Liquid Flow:                                        kg/h                   -                 -                   -                 -
+30 *Vapor Flow:                                         kg/h            935.5 x 1.1 (2)   506.0 x 1.1 (2)     498.2 x 1.1 (2)   555.0 x 1.1 (2)
+31 *Liquid density / Gravity (DEG API) (SP.GR@15C)      kg/m³                  -                 -                   -                 -
+32 *Vapor Molecular Weight:                             kg/kmol             17.87             17.92               17.93             17.87
+33 *Viscosity, (Liquid / Vapor):                        cP                  0.03               0.03               0.03               0.03
+34 *Specific Heat, (Liquid / Vapor):                    J/kg°C             2453.5            2343.4              2319.3            2425.7
+35 *Thermal Conductivity, (Liquid / Vapor):             W/m°C               0.07               0.07               0.07               0.07
+36                                                         OUTLET CONDITIONS
+37 *Temperature:                                        °C                  550.0             550.0               539.0             550.0
+38 *Pressure:                                           bar g               13.01             10.70               10.78             11.05
+39 *Liquid Flow:                                        kg/h                   -                 -                   -                 -
+40 *Vapor Flow:                                         kg/h            935.5 x 1.1 (2)   506.0 x 1.1 (2)     498.2 x 1.1 (2)   555.0 x 1.1 (2)
+41 *Liquid density / Gravity (DEG API) (SP.GR@15C)      kg/m³                  -                 -                   -                 -
+42 *Vapor Molecular Weight:                             kg/kmol             17.87             17.92               17.93             17.87
+43 *Viscosity, (Liquid / Vapor):                        cP                  0.03               0.03               0.03               0.03
+44 *Specific Heat, (Liquid / Vapor):                    J/kg°C             2589.7            2449.0              2417.2            2572.8
+45 *Thermal Conductivity, (Liquid / Vapor):             W/m°C               0.09               0.08               0.08               0.09
+46                                               REMARKS AND SPECIAL REQUIREMENTS
+47 Distillation Data or Feed Composition:
+48 Short Term Conditions:
+49
+50 Notes:
+51
+52
+53
+54
+55
+56
+57
+                                                                                            DATA SHEET FOR
+                                                                                         CONVECTIVE EXCHANGER
+                                                                   Job No.       Page            Document No.                    Item No.
+                                                                  1033002100    4 OF 7         A4-33208-PRO-007               20-E-1375 A/B
+1    PURCHASER/OWNER:                  POLYESTER SAN A.S                       SERVICE:  FEED SUPERHEATER
+2    MANUFACTURER:                     TR-TECNICAL                             LOCATION: ADANA - TURKEY
+3    Unit:     X-1370 (H2 Production Unit)
+4    N° Req.: ONE (1)
+5    Type:     HORIZONTAL
+6    Total Absorbed Duty:            78.61 x 1.1 (2)              kW      @    Design
+7                                             PROCESS DESIGN CONDITIONS - 20-E-1375B (1)                                                         B
+ 8 *Operating Case:                                                     DESIGN CASE      NORMAL CASE TURNDOWN CASE MAX. H2 CASE
+ 9 Heater Section:                                                                               CONVECTION
+10 *Service:                                                                                    Feed Superheater
+11  Heat Absorption:                                    kW              78.6 x 1.1 (2)   37.4 x 1.1 (2)     35.9 x 1.1 (1)     50.0 x 1.1 (2)
+12 *Fluid:                                                                                       Combustion Gas
+13 *Flow Rate:                                          kg/h           3465.4 x 1.1 (1) 2122.2 x 1.1 (2) 2006.7 x 1.1 (2)     2466.3 x 1.1 (2)
+14 *Flow Rate (@ P, T):                                 m3/h                  -                -                    -                -
+15 *Pressure Drop, Allowable:                           bar                                               -
+16 Pressure Drop, (clean / fouled) Calculated:          bar                0.002            0.0005               0.0004           0.0007
+17 *Avg. Rad. Sect. Flux Density, Allowable:            W/m²                  -                -                    -                -
+18 Avg. Rad. Sect. Flux Density, Calculated:            W/m²                  -                -                    -                -
+19 Max Rad. Sect. Flux Density:                         W/m²                  -                -                    -                -
+20 Conv. Sect. Flux Density (Bare Tube):                W/m²                  -                -                    -                -
+21 *Velocity Limitation:                                m/s                   -                -                    -                -
+22 Process Fluid Mass Velocity:(max)                    kg/m²s                -                -                    -                -
+23 *Maximum Allow./Calc. Inside Film Temp:              °C                                                -
+24 *Fouling Factor:                                     °Cm²/W                                       0.00088 (3)
+25 *Coking Allowance:                                   mm                                                -
+26                                                           INLET CONDITIONS
+27 *Temperature:                                        °C                  909.1            783.2              770.5             834.4
+28 *Pressure:                                           bar g              -0.002           -0.001             -0.001             -0.001
+29 *Liquid Flow:                                        kg/h                  -                 -                 -                   -
+30 *Vapor Flow:                                         kg/h           3465.4 x 1.1 (1) 2122.2 x 1.1 (2)   2006.7 x 1.1 (2)   3465.4 x 1.1 (1)
+31 *Liquid density / Gravity (DEG API) (SP.GR@15C)      kg/m³                 -                 -                 -                   -
+32 *Vapor Molecular Weight:                             kg/kmol             28.35            28.53              28.09              28.23
+33 *Viscosity, (Liquid / Vapor):                        cP                  0.05              0.04              0.04                0.05
+34 *Specific Heat, (Liquid / Vapor):                    J/kg°C             1378.3           1303.3             1307.3             1344.2
+35 *Thermal Conductivity, (Liquid / Vapor):             W/m°C               0.09              0.08              0.08                0.08
+36                                                         OUTLET CONDITIONS
+37 *Temperature:                                        °C                  849.6            734.2              721.0              779.8
+38 *Pressure:                                           bar g              -0.004           -0.002             -0.001             -0.002
+39 *Liquid Flow:                                        kg/h                  -                 -                 -                   -
+40 *Vapor Flow:                                         kg/h           3465.4 x 1.1 (1) 2122.2 x 1.1 (2)   2006.7 x 1.1 (2)   3465.4 x 1.1 (1)
+41 *Liquid density / Gravity (DEG API) (SP.GR@15C)      kg/m³                 -                 -                 -                   -
+42 *Vapor Molecular Weight:                             kg/kmol             28.35            28.53              28.09              28.23
+43 *Viscosity, (Liquid / Vapor):                        cP                  0.05              0.04              0.04                0.04
+44 *Specific Heat, (Liquid / Vapor):                    J/kg°C             1363.3           1290.5             1294.1             1329.9
+45 *Thermal Conductivity, (Liquid / Vapor):             W/m°C               0.08              0.07              0.07                0.08
+46                                               REMARKS AND SPECIAL REQUIREMENTS
+47 Distillation Data or Feed Composition:
+48 Short Term Conditions:
+49
+50 Notes:
+51
+52
+53
+54
+55
+56
+57
+                                                                                                      DATA SHEET FOR
+                                                                                                   CONVECTIVE EXCHANGER
+                                                                       Job No.            Page                     Document No.                   Item No.
+                                                                      1033002100         5 OF 7                  A4-33208-PRO-007               20-E-1375 A/B
+1                                                            MECHANICAL DESIGN CONDITIONS
+2 *Plot Limitation:        -                                                           *Stack Limitations:           -
+3 *Tube Limitation:        -                                                           *Noise Limitations:           -
+4 *Structural Design Data, Wind Velocity: Refer to 10330-00-120-GE-0001                *Wind Occurance:              Refer to 10330-00-120-GE-0001
+5                              Snow Load: Refer to 10330-00-120-GE-0001                *Seismic Zone:                Refer to 10330-00-120-GE-0001
+6 *Min/Norm/Max Ambient Air Temperature (ºC):                -8 / 44                   *Relative Humidity:           Refer to 10330-00-120-GE-0001
+7 Convective Section:                                                                 Coil 1             Coil 2
+8 Service:                                                                           PROCESS            PROCESS
+9                                                                          COIL DESIGN
+10 *Design Basis, Tube Wall Thickness (Code or Specification):                        ASME I           ASME I
+11 Ruptures strength (minimum or Average):                                           Minimum          Minimum
+12 *Stress-to-Rupture basis:                                     h
+13 *Design Pressure, Elastic/Rupture:                            bar (g)             15.3/FV           15.3/FV
+14 *Design Fluid Temperature:                                    °C                    480               550
+15 *Temperature Allowance:                                       °C                     55                55
+16 Corrosion Allowance, Tubes / Fittings:                        mm                      0                 0
+17 Hydrostatic Test Pressure:                                    bar (g)              69.1              69.1
+18 *Post Weld Heat Treatment (Yes or No):                                              NO                NO
+19 *Percent of weld fully radiographed:                                               100%              100%
+20 Maximum (Clean) Tube Metal Temperature:                       °C                    593               626
+21 Maximum (Fouled) Tube Metal Temperature:                      °C                    590               625
+22 Design Tube Metal Temperature:                                °C                    660               660
+23 Inside Film Coefficient:                                      W/m²°C                  -                 -
+24                                                                    COIL ARRANGEMENT
+25 Tube Orientation, Vertical or Horizontal:                                            Horiz.         Horiz.
+26 *Tube Material (ASTM Specification and Grade):                                   A312 TP304H     A312 TP304H
+27 Tube Outside Diameter:                                        mm                     48.26           48.26
+28 Tube Wall Thickness, (Minimum) (Average):                     mm                    SCH 40          SCH 40
+29 Number of Flow Passes:                                                                  4               4
+30 Number of Tubes:                                                                       32              32
+31 Number of Tubes Per Row:                                                                8               8
+32 Overall (Straight) Tube Length:                               mm                     1630            1630
+33 Effective (Heated) Tube Length:                               mm                      800             800
+34 Bare Tubes, Number:                                                                    32              32
+35               Total Exposed Surface:                          m²                       3.5             3.5
+36 Extended Surface Tubes, Number:                                                         -               -
+37            Total Exposed Surface:                             m²                        -               -
+38 Tube Layout (in Line or Staggered):                                               Staggered       Staggered
+39 Tube Spacing (Cent. To Cent.) (Hor. x Diag. or Vert.):        mm                      76.2            76.2
+40 Spacing Tube Cent. To Duct Wall (Min):                        mm                SEE DRAWINGS    SEE DRAWINGS
+41 Corbels (Yes or No):                                                                  YES             YES                                                    B
+42 Corbel Width:                                                 mm                SEE DRAWINGS    SEE DRAWINGS
+43                                                          DESCRIPTION OF EXTENDED SURFACE
+44 Type (Studs) (Serrated Fins) (Solid Fins):                                           -                 -
+45 Material:                                                                            -                 -
+46 Dimensions (Height x Diameter/ Thickness):                                           -                 -
+47 Spacing (Fins or Studs / in): (Nr/plane)                                             -                 -
+48 Maximum (Calculated) Tip Temperature:                         °C                     -                 -
+49 Extension Ratio (Total Area / Bare Area):                                            -                 -
+50                                                                    PLUG TYPE HEADERS
+51 *Type:
+52 Material (ASTM Specification and Grade):
+53 Nominal Rating:
+54 *Location (One or Both Ends):
+55 Welded or Rolled Joint:
+56 Notes:
+57
+                                                                                             DATA SHEET FOR
+                                                                                          CONVECTIVE EXCHANGER
+                                                                Job No.         Page                Document No.              Item No.
+                                                               1033002100      6 OF 7             A4-33208-PRO-007         20-E-1375 A/B
+1                                                    MECHANICAL DESIGN CONDITIONS (continued)
+2    Convective Section:                                                  20-E-1375A    20-E-1375B                                         B
+3    Service:                                                              PROCESS       PROCESS
+4                                                               RETURN BENDS
+5  Type:                                                                     SR         SR
+6 Material (ASTM Specification and Grade):                              A403WP304H A403WP304H
+7 Nominal Rating or Schedule:                                              SCH 40     SCH 40
+8 *Location (FB = Fire Box, HB= Header Box):                                 HB         HB
+9                                                       TERMINALS AND / OR MANIFOLDS
+10 *Type (BEV= Beveled, MANIF= Manifold, FLG= Flanged):                   MANIF       MANIF
+11 Inlet: Material (ASTM Specification and Grade):                     A312 TP304H A312 TP304H
+12      Fluid Design Temperature :                                  °C      306         494
+13     Size/ Schedule or Thickness:                                     4" / SCH 40 4" / SCH 40
+14     Number of Terminals:                                                   4           4
+15     Flange Material (ASTM Specification and Grade):                 A182 F304H   A182 F304H
+16     Flange Size and Rating:                                           3" / 300#   4" / 300#
+17 Outlet: Material (ASTM Specification and Grade):                    A312 TP304H A312 TP304H
+18     Fluid Design Temperature:                                    °C      505         585
+19     Size/ Schedule or Thickness:                                     4" / SCH 40 4" / SCH 40
+20     Number of Terminals:                                                   4           4
+21     Flange Material (ASTM Specification and Grade):                 A182 F304H    N/A (BW)                                              B
+22     Flange Size and Rating:                                           4" / 300#   N/A (BW)                                              B
+23 *Manifold to Tube Connection (Welded, Extruded, etc.):                 Welded      Welded
+24 Manifold Location (Inside or Outside Header Box):                       Inside      Inside
+25                                                                CROSSOVERS
+26 *Welded or Flanged:                                                        -              -
+27 *Pipe Material (ASTM Specification and Grade):                             -              -
+28 Pipe Size / Schedule or Thickness:                                         -              -
+29 *Flange Material:                                                          -              -
+30 Flange Size and Rating:                                                    -              -
+31 *Location (Internal / External):                                           -              -
+32 Fluid Temperature:                                                         -              -
+33                                                              TUBE SUPPORTS
+34 Location (Ends, Top, Bottom):                                          Ends         Ends
+35 Material (ASTM Specification and Grade):                           A-240 TP304L A-240 TP304L
+36 Design Metal Temperature:                                       °C       -            -
+37 Thickness:                                                     mm       15           15
+38 Type and Thickness of Insulation:                              mm       (5)          (5)
+39 Insulation Reinforcement (Material and Type):                         SS 310       SS 310
+40                                                       INTERMEDIATE TUBE SUPPORTS
+41 Material (ASTM Specification and Grade):                                   -              -
+42 Design Metal Temperature:                                       ºC         -              -
+43 Thickness:                                                     mm          -              -
+44 Spacing:                                                       mm          -              -
+45                                                                TUBE GUIDES
+46 Location:                                                                  -              -
+47 Material:                                                                  -              -
+48 Type / Spacing:                                                  m         -              -
+49                                                               HEADER BOXES
+50 Location:   Convection section ends                              Hinged Door / Bolted Panel:             Bolted Panel
+51 Casing Material:    Carbon Steel                                 Thickness:                     5               mm
+52 Lining Material:     Ceramic Fiber (128 kg/m3)                              Thickness:         150              mm
+53 Anchor (Material and Type):        STUDS AND WASHERS SS304
+54 Notes:
+55
+56
+57
+                                                                                               DATA SHEET FOR
+                                                                                            CONVECTIVE EXCHANGER
+                                                                       Job No.     Page             Document No.                    Item No.
+                                                                   1033002100     7 OF 7         A4-33208-PRO-007                20-E-1375 A/B
+1     NOTES:
+2    (1) Two coils connected in series. A desuperheater (E-1378) is installed for process fluid between coil 20-E-1375A and coil 20-E-1375B.     B
+3        Indicated inlet temperature and flow rate for coil 2 are based on desuperheater duty for each operating case.
+4    (2) Exchanger has been designed for 110% of flow and duty, as shown on the datasheet.
+5    (3) Most conservative value selected according to type of service (TEMA RGP-2,4, DESIGN FOULING RESISTANCE TABLES).
+6    (4) Considering heat losses on refomer to convective duct.
+7    (5) 250 mm Ceramic Fiber Blanket (128 kg/m3) on all convective sections and duct: 75 mm with wet pack (rigidizer) + 175 mm.
+8    (6) Painting as per Project specification 10330-00-237-ES-0003.
+9    (7) Welding as per Project specification 10330-00-237-ES-0002.
+10 (8) Possitive material identification as per Project specification 10330-00-237-ES-0005.
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+
