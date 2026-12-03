@@ -40,7 +40,7 @@ def role(t,desc):
     if 'C' in l[1:] and l[0] not in 'A': r+='_CTRL'
     return r
 DQ={'FLOW':'Q1,Q2,Q3,Q4,Q5,Q6','PRESS':'Q1,Q2,Q3,Q4,Q5','TEMP':'Q1,Q2,Q3,Q4,Q5','LEVEL':'Q1,Q2,Q3,Q4','DP':'Q1,Q2,Q3,Q4'}
-q7={'90027':'FZT-90098','90098':'FT-90027','90019':'FZT-90033','90033':'FT-90019','90022':'PZT-90040A/B/C','90040':'PT-90022','90041':'TZE-90042A/B/C','90042':'TE-90041 + 2oo3 kendi arası',
+q7={'90027':'FZT-90098; Σ FT-90027+FT-90028B ↔ FI-76569 (K51)','90180':'FQI-13313 Coriolis, HPU (K50)','90098':'FT-90027','90019':'FZT-90033','90033':'FT-90019','90022':'PZT-90040A/B/C','90040':'PT-90022','90041':'TZE-90042A/B/C','90042':'TE-90041 + 2oo3 kendi arası',
 '90067':'TZE-90086','90086':'TE-90067','90025':'PZT-90018','90018':'PT-90025','90024':'PZT-90059','90059':'PT-90024','90075':'LZT-90076','90076':'LT-90075','90011':'LZT-90013','90013':'LT-90011',
 '90002':'LZT-90001','90001':'LT-90002','90073':'TE-90170','90170':'TZE-90073','90084':'PT-90172 / PZT-90053','90172':'PT-90084','90053':'PT-90084','90071':'PZT-90087A/B/C','90087':'PT-90071 + 2oo3','90232':'FY-90232A ↔ FZY-90232B','90063':'PZT-90088','90088':'PT-90063','90014':'PZT-90038','90038':'PT-90014'}
 rows=[]
@@ -76,7 +76,7 @@ extra=[
 ]
 rows+=extra
 rows.append(['H2.REF.E-1371.S_C.RATIO','20-FY-90232A','','S/C oranı (DCS hesap bloğu)','RATIO_CALC','E-1371','S_C','mol/mol','0-10','','','2.7','','','','','OPC canlı + historian','1 dk ham / 1 sa kararlı rejim','Q1,Q2,Q3; Q7: hesap servisi yedek S/C ve FZY-90232B','FFZI-90232B','Kontrol narratifi §3.1.2; kullanıcı teyidi 02.12.2026 (OPC’de okunuyor)','doğrulanmış','Okunabilen tek FY hesap bloğu'])
-rows.append(['H2.FUR.BURNER.NG_FUEL.FLOW','20-FT-90028B','','Brülör NG yakıt debisi (ham)','FLOW','BURNER','NG_FUEL','kg/h','','','','','','','','','OPC canlı + historian','1 dk ham / 1 sa kararlı rejim','Q1,Q2,Q3,Q4,Q5','','P&ID sh.2 (FT/FI-90028B)','doğrulanmış','FY-90028B okunamadığı için ham sinyal'])
+rows.append(['H2.FUR.BURNER.NG_FUEL.FLOW','20-FT-90028B','','Brülör NG yakıt debisi (ham)','FLOW','BURNER','NG_FUEL','kg/h','','','','','','','','','OPC canlı + historian','1 dk ham / 1 sa kararlı rejim','Q1,Q2,Q3,Q4,Q5','Σ FT-90027+FT-90028B ↔ FI-76569 (K51)','P&ID sh.2 (FT/FI-90028B)','doğrulanmış','FY-90028B okunamadığı için ham sinyal'])
 for r in rows:
     t=r[1]
     if t=='20-FY-90232A':

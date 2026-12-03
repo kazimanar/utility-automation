@@ -34,7 +34,7 @@ _A_HL=('','',_VAR,_VAR,'','')
 HPU=[
 # --- Battery limit (unit 20 utility girişleri) ---
 _r('H2.UTIL.BL.NG_IMP.PRESS','20-PI-76568','20-PT-76568','NG ithal hattı basıncı (B.L.)','PRESS','BL','NG_IMP',_OPC20,'Q1,Q2,Q3,Q4,Q5','',_BL,'doğrulanmış',''),
-_r('H2.UTIL.BL.NG_IMP.FLOW','20-FI-76569','20-FT-76569','NG ithal debisi (B.L., ham)','FLOW','BL','NG_IMP',_OPC20,'Q1,Q2,Q3,Q4,Q5,Q6','FT-90027 + FT-90028B (+ pilot) — çıkarım',_BL,'doğrulanmış',
+_r('H2.UTIL.BL.NG_IMP.FLOW','20-FI-76569','20-FT-76569','NG ithal debisi (B.L., ham)','FLOW','BL','NG_IMP',_OPC20,'Q1,Q2,Q3,Q4,Q5,Q6','FT-90027 + FT-90028B (+ ölçülmeyen pilot) — K51',_BL,'doğrulanmış',
    'Ünitenin toplam NG ithalatı. Q7 eşi çıkarım: B.L. ile FT-90027/FT-90028B arasında başka tüketici olup olmadığı P&ID A3-33208-PRO-022 üzerinde teyit edilmeli'),
 _r('H2.UTIL.BL.NG_IMP.FLOW_COMP','20-FY-76569','—','NG ithal debisi P/T kompanzasyonu (PI-76568, TI-76570 girdili)','FLOW_CALC','BL','NG_IMP',
    'OKUNAMIYOR (çıkarım: FY bloğu kuralı) — hesap servisinde FT-76569 + PT-76568 + TT-76570 ile yeniden hesaplanır','girdilerinin en kötüsü','',_BL,'çıkarım',
@@ -55,7 +55,7 @@ _r('H2.HPU.F-1351.H2_BUF.PRESS_CTRL','20-PIC-76003','20-PT-76003','H2 buffer tan
    sp='8.8 barg işletme basıncı (P&ID ekipman tablosu; SP değil)'),
 # --- C-1350A/B H2 kompresör paketi (10- önek) ---
 _r('H2.HPU.C-1350.SUCT.PRESS_CTRL','10-PICA-13330','10-PT-13330 / PCV-13330','H2 kompresör emiş basınç kontrolü (ters etkili)','PRESS_CTRL','C-1350','SUCT',_OPC10,'Q1,Q2,Q3,Q4,Q5','PIC-76003 PV (aynı hat, PCV-13330 öncesi)',_CP,'doğrulanmış','Balon: REV, H ve L alarm işaretli',alm=_A_HL),
-_r('H2.HPU.C-1350.SUCT.FLOW','10-FQI-13313','10-FT-13313 (Coriolis)','Kompresörlere giden H2 kütle debisi (Coriolis) + toplayıcı','FLOW','C-1350','SUCT',_OPC10,'Q1,Q2,Q3,Q4,Q5,Q6','FT-90180k (kararlı rejimde; buffer envanter değişimi hariç)',_CP,'doğrulanmış',
+_r('H2.HPU.C-1350.SUCT.FLOW','10-FQI-13313','10-FT-13313 (Coriolis)','Kompresörlere giden H2 kütle debisi (Coriolis) + toplayıcı','FLOW','C-1350','SUCT',_OPC10,'Q1,Q2,Q3,Q4,Q5,Q6','FT-90180k — K50 (kararlı rejimde; buffer envanter değişimi hariç)',_CP,'doğrulanmış',
    'Coriolis kütlesel debi: P/T/MW kompanzasyonu gerektirmez. FE-90180 hesap sayfası bulunamadığı için FT-90180k’nın bağımsız referansı olabilir (K22, K27, K31–K33)'),
 _r('H2.HPU.C-1350.SUCT.TEMP','10-TI-13314','10-TT-13314','Kompresör emiş H2 sıcaklığı','TEMP','C-1350','SUCT',_OPC10,'Q1,Q2,Q3,Q4,Q5','TI-90179 (çıkarım)',_CP,'doğrulanmış',''),
 _r('H2.HPU.C-1350.DIS.PRESS','10-PIA-13304','10-PT-13304','HP H2 basma başlığı basıncı (D-1301’e)','PRESS','C-1350','DIS',_OPC10,'Q1,Q2,Q3,Q4,Q5','',_CP,'doğrulanmış','Balonda alarm işareti var; harfi sayfa görüntüsünde kesik → yönü teyit edilmeli',alm=_A_H),

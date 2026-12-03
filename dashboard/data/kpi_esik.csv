@@ -32,3 +32,5 @@ K41,%,60,,30,,,,,0,,,Alarm Rev02 LI-90340,O2 tutucu tank seviyesi LI-90340
 K42,mm/s,2.1,,,4.6,,5.1,,1,5,10,Alarm Rev02 VZA-90324 (Not 1),C-1371 kompresör titreşimi (maks.)
 K43,kWh/kg,0.32,,,,,,,1,2,4,—,
 K44,°C,360,SP (<%60 yük),330,430,200,430,5,0,,,Alarm Rev02 TZI-90036 Not 5,Quench pot çıkışı TZI-90036
+K50,%,,,,,,,,1,,,"Q7; mutlak eşik BİLİNMİYOR, yalnız EWMA",H2 ürün debisi Q7 (FT-90180k ↔ FT-13313)
+K51,%,,,,,,,,1,,,"Q7; mutlak eşik BİLİNMİYOR, yalnız EWMA",NG ithal dengesi Q7 (FT-76569k ↔ FT-90027 + FT-90028B)

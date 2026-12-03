@@ -20,18 +20,18 @@ K18,Metan kaçağı / methane slip (HTS giriş kuru CH4),SAHA HTS giriş CH4 (qu
 K19,Reformer metan ATE,"T_eq(Kp_SMR; SAHA HTS giriş, H2O dengeden, PT-90035) − K03","SAHA,K02,PT-90035,TZE-90042",🟡,H2O hesapla; çıkış basıncı PT-90035 − ΔP,°C,evet,Eğim,mühendislik kütüphanesi — OEM/kataliz teyidi,Reformer,L2
 K20,HTS CO dönüşümü,"X = (y_in − y_out)/(y_in·(1 + y_out)), kuru CO","SAHA HTS giriş, separatör çıkış",✅,span gazı kontrolü ve HTS karbon dengesi geçene kadar tahmini,%,evet,"Normal 90.0, tasarım 83.7",H&MB (hesaplanan),Shift,L2
 K21,HTS shift ATE,T_eq(K_WGS; SAHA separatör çıkışı) − TT-90047,"SAHA,TT-90047",🟡,H2O dengeden,°C,evet,Eğim,mühendislik kütüphanesi,Shift,L2
-K22,PSA H2 geri kazanımı,FT-90180k × safl. ÷ (FT-90171k/MW × y_H2),"FT-90171,PT-90172,TT-90170,FT-90180,AT-90178,SAHA PSA giriş",🟡,Orifis tasarım yoğunluğu H&MB tasarım vakasından,%,evet,"Tasarım/normal 75.0, turndown 65.0",H&MB (hesaplanan),PSA,L2
+K22,PSA H2 geri kazanımı,FT-90180k × safl. ÷ (FT-90171k/MW × y_H2); Q7: K50,"FT-90171,PT-90172,TT-90170,FT-90180,AT-90178,SAHA PSA giriş",🟡,Orifis tasarım yoğunluğu H&MB tasarım vakasından,%,evet,"Tasarım/normal 75.0, turndown 65.0",H&MB (hesaplanan),PSA,L2
 K23,H2 ürün saflığı,AT-90178; Q8: LIMS saflık,"AT-90178,LIMS",✅,,%,evet,L 99.8,Alarm Rev02; PSA manuel,PSA,L1
 K24,Ürün safsızlıkları,"LIMS O2, N2, CO, CO2",LIMS,✅,LIMS birimi % mi ppm mi teyit edilmeli,LIMS birimi,—,"LIMS spesifikasyonu: N2 0–0.1, CO 0–10, CO2 0–10, O2 0–400",LIMS numune 153832,PSA,L1
 K25,H2 talep takibi ve ürün vent,FIC-90180 PV − SP; PIC-90054B OP,"FT-90180,FIC-90180.SP,PIC-90054B.OP",✅,vent debisi ölçülmüyor; OP vekil (çıkarım),"kg/h, %",evet,FIC L 16 / H 82,Alarm Rev02,PSA,L1
 K26,Offgas vent,PIC-90062B OP,PIC-90062B.OP,✅,vent debisi ölçülmüyor,%,evet,Sürekli >0 = kayıp,Narratif §3.4.3,PSA,L1
-K27,PSA kütle dengesi (Q6),FT-90171k − (FT-90180k + FT-90064k),"FT-90171,FT-90180,FT-90064",✅,ventler sıfır kabul,% sapma,evet,|sapma| < 5 (öneri),—,L0,L0
+K27,PSA kütle dengesi (Q6),FT-90171k − (FT-90180k + FT-90064k); Q7: K50,"FT-90171,FT-90180,FT-90064",✅,ventler sıfır kabul,% sapma,evet,|sapma| < 5 (öneri),—,L0,L0
 K28,Adsorber basınç profili,PT-90177A–D; çevrim adımı basınç deseninden çıkarılır,PT-90177A–D,🟡,PSA adım durumu okunamıyor,barg,evet,Adsorberler arası fark,PSA manuel §2.4,PSA,L2
 K29,"PTA purge payı (PSA beslemesi, kuru molar)",1 − (CO2_PSA − CO2_pg)/(CO2_sep − CO2_pg); Q7: FI-13225/FT-90171,"SAHA,FI-13225,FT-90171",🟡,CO2_pg = %1.49 (H&MB akım 050),%,evet,Normal vakada yaklaşık %30 (molar),H&MB,PSA,L2
 K30,PSA giriş inert yükü,SAHA PSA giriş balansı (N2 + diğer),SAHA,✅,,% kuru,—,Separatör çıkış balansı ile fark = purge katkısı,SAHA kaydı,PSA,L2
-K31,Brüt özgül NG,(FT-90027 + FT-90028B)/FT-90180k,"FT-90027,FT-90028B,FT-90180",✅,,kg/kg H2,evet,"Tasarım 4.41, normal 2.58, turndown 5.56",H&MB,Yönetim,L3
+K31,Brüt özgül NG,"(FT-90027 + FT-90028B)/FT-90180k; Q7: K50, K51","FT-90027,FT-90028B,FT-90180",✅,,kg/kg H2,evet,"Tasarım 4.41, normal 2.58, turndown 5.56",H&MB,Yönetim,L3
 K32,Net özgül NG (purge hariç),NG ÷ (FT-90180k × reformer H2 payı),"K31 girdileri,K29,K22",🟡,reformer H2 payı K29’dan,kg/kg H2,evet,Tasarım 4.41,H&MB,Yönetim,L3
-K33,İhraç buharı / H2,FT-90020k / FT-90180k,"FT-90020,FT-90180",✅,,kg/kg,evet,"Normal 176/41.8, tasarım 546/68.5",O&M Tablo 3-2,Yönetim,L3
+K33,İhraç buharı / H2,FT-90020k / FT-90180k; Q7: K50,"FT-90020,FT-90180",✅,,kg/kg,evet,"Normal 176/41.8, tasarım 546/68.5",O&M Tablo 3-2,Yönetim,L3
 K34,Kullanılabilirlik ve trip sayısı,Z-9000…9006 tetik olayları; yük < %30 süreleri,"FT-90027, trip sinyalleri",🟡,Trip sinyallerinin okunabilirliği teyitsiz; yedek: yük sıfıra düşüşü,"adet, %",—,—,Safeguarding Narrative,Yönetim,L3
 K35,Buhar–BFW dengesi (Q6),FT-90092 − (FT-90019 + FT-90020 + FT-90021),"FT-90092,FT-90019,FT-90020,FT-90021",🟡,Blöf ölçülmüyor; ~%1.6,kg/h,evet,Sapma eğimi,H&MB normal,L0,L0
 K36,WHB blöf iletkenliği,AT-90009,AT-90009,✅,,µS/cm,evet,"SP 100, H 250",Alarm Rev02,Buhar,L1
@@ -48,3 +48,5 @@ K46,Reformer tüp cidar sıcaklığı,—,—,❌,,°C,—,—,O&M §10.5 (yıll
 K47,Sürekli sentez gazı CH4/CO analizi,—,—,❌,SAHA kaydı günde 1–2 nokta veriyor,%,—,—,—,L0,L0
 K49,CO kaçağı / CO slip (separatör çıkış kuru CO),SAHA separatör çıkışı CO (kuru); HTS çıkışı = separatör kuru bileşimi,SAHA,✅,HTS çıkışı ile separatör arasında yalnız su yoğuşur (çıkarım); span gazı doğrulanana kadar tahmini,% kuru,kayıt anı yük ≥35,"Normal 1.01, tasarım 2.11; tasarım üstü → izle","H&MB Rev C (akım 040, kuru)",Shift,L1
 K48,"Baca emisyonları (NOx, CO)",—,—,❌,,mg/Nm³,—,—,O&M Tablo 9-1,L0,L0
+K50,H2 ürün debisi çapraz kontrolü (Q7),|FT-90180k − FT-13313| ÷ FT-13313 × 100,"FT-90180,PT-90181,TI-90179,FT-13313,PT-76003,PIC-90054B.OP",🟡,"FT-13313 Coriolis (kompanzasyonsuz) referans kabul edilir. Arada yalnız F-1351 var (P&ID 07602; H2 recycle X-1370’te F-1378’e gider, araya girmez). Vendor paketi (10-) OPC erişimi BİLİNMİYOR. PIC-90054B OP > 0 iken ürün vent debisi ölçülmediği için hesaplanmaz",%,evet + son 30 dk PT-76003 değişim katsayısı < %5 (çıkarım: yük kuralının buffer basıncına uyarlanması) + C-1350A/B’den en az biri çalışıyor,Mutlak eşik BİLİNMİYOR (FT-90180 ve FT-13313 doğruluk sınıfı yok); yalnız EWMA 2σ → sarı,"P&ID 07602, 01303; kontrol narratifi FY-90239",L0,L0
+K51,NG ithal dengesi (Q7),|FT-76569k − (FT-90027 + FT-90028B)| ÷ FT-76569k × 100,"FT-76569,PT-76568,TT-76570,FT-90027,FT-90028B",🟡,"FY-76569 okunamaz kabul (çıkarım) → hesap servisi P/T ile kompanze eder; FE-76569 hesap sayfası yok, tasarım yoğunluğu BİLİNMİYOR. X-1370’e NG girişi tek (P&ID TP-1, NG-900101); HPU ara bağlantı P&ID 07601 projede yok, arada başka tüketici olmadığı teyitsiz. Pilot NG ölçülmüyor → fark pilotu içerir",%,evet,Mutlak eşik BİLİNMİYOR; yalnız EWMA 2σ → sarı,P&ID 07651; P&ID A3-33208-PRO-022 TP-1,L0,L0

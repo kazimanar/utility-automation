@@ -16,7 +16,7 @@ Bu dosya, claude.ai sohbetinde (Hydrogen Plant projesi, 02–04.12.2026) yapıla
 
 SASA PTA tesisindeki H2 ünitesi X-1370 (tek hatlı SMR + HTS + PSA; PSA, sentez gazı ile PTA hidrojenasyon purge'ünü birlikte işler) için:
 
-- belgeye dayalı bir sistem modeli, tag sözlüğü ve 49 KPI'lık yetenek matrisi,
+- belgeye dayalı bir sistem modeli, tag sözlüğü ve 51 KPI'lık yetenek matrisi,
 - DCS/OPC + historian + LIMS + saha portatif ölçümleriyle beslenen 4 katmanlı takip panosu (L0 veri sağlığı, L1 operatör, L2 mühendis, L3 yönetim),
 - panonun çıktısını yorumlayan kurum içi LLM promptu.
 
@@ -50,7 +50,7 @@ SAHA portatif kayıt ekranı (HTS giriş, separatör çıkış, PSA giriş; kuru
 **Kararlı rejim:** yük (FT-90027 / 221.5 kg/h) ≥ %35, son 30 dk FT-90027 değişim katsayısı < %5, son 2 saatte trip/devreye alma yok. E-1375A körleme dönemi ayrı mod.
 
 **DQ kodları Q1–Q9** (ayrıntı `data/tags.csv` → `DQ kuralları`):
-- Q7 çapraz kontrol eşleri (ör. FY-90232A ↔ FZY-90232B, TT-90170 ↔ TZE-90073).
+- Q7 çapraz kontrol eşleri (ör. FY-90232A ↔ FZY-90232B, TT-90170 ↔ TZE-90073). HPU'dan iki debi eşi L0 KPI'sı olarak izlenir: K50 (FT-90180k ↔ FT-13313 Coriolis) ve K51 (FT-76569k ↔ FT-90027 + FT-90028B). Mutlak eşikleri yok (enstrüman doğruluk sınıfı BİLİNMİYOR); yalnız EWMA 2σ → sarı.
 - Q8: LIMS saflığı ile AT-90178'in aynı saatteki kararlı değeri farkı > 0.05 puan → şüpheli.
 - Q9 (SAHA): bileşen toplamı 100 ± 1 dışında → kayıt reddedilir; sentez gazında O2 > 0.10 → hava almış, DQ ≤ 50; HTS karbon dengesi: `(CH4+CO+CO2)_giriş / (1 + X·CO_giriş)` ile separatör `(CH4+CO+CO2)` farkı > 1.5 puan → iki kayıt da şüpheli.
 - As-of yaşı: SAHA ≤ 48 sa, LIMS ≤ 24 sa; daha eskiyse KPI gri.
@@ -292,7 +292,7 @@ Neden önemli:
 | SAHA kayıt ekranı | H2.FIELD.LOG.İşletme Yükü |  | FIELD_LOG |
 | SAHA kayıt ekranı | H2.FIELD.LOG.S/C oranı |  | FIELD_LOG |
 
-## 4. KPI seti (49 KPI: 30 ✅ / 12 🟡 / 7 ❌)
+## 4. KPI seti (51 KPI: 30 ✅ / 14 🟡 / 7 ❌)
 
 Tam tanım (formül, girdiler, varsayım, eşik, eşik kaynağı): `data/kpi_yetenek.csv`. Pano eşikleri: `dashboard/data/kpi_esik.csv`.
 
@@ -316,6 +316,7 @@ K18/K49 kuralı (panoda): son geçerli SAHA kaydı tasarım vakası değerini a�
 | D9 | K18 metan kaçağı ve K49 CO kaçağı L1'e eklendi | Kullanıcı, 02.12.2026 |
 | D10 | İşletme baseline'ı kurulmaz; referans H&MB vakası + alarm limitleri + istatistiksel eğim | Spesifikasyon |
 | D11 | Çelişki kararları C1–C8 (O2 düşük sınırı %1.7 kuru; H2 ürün basıncı PT-90054 SP 9/10.5; SP'ler Rev02; tag adı farkları P&ID+alarm listesi esas; LIMS birimi teyide kadar `tahmini`) | Spesifikasyon §Çelişki kaydı |
+| D12 | HPU Q7 eşleri L0 KPI'sı olarak eklendi: K50 H2 ürün debisi (FT-90180k ↔ FT-13313), K51 NG ithal dengesi (FT-76569k ↔ FT-90027 + FT-90028B). Mutlak eşik yok, EWMA | Kullanıcı, 03.12.2026 |
 
 ## 6. Açık işler
 
@@ -350,6 +351,7 @@ K18/K49 kuralı (panoda): son geçerli SAHA kaydı tasarım vakası değerini a�
 - `dashboard/index.html` bu sürümün kopyasıdır. **Bağımsız çalışmaz**: Claude Data runtime'ına bağlı — `dash.calc(id,{inputs,fn})`, `dash.draw(id, el=>…)`, `dash.data(id)`, `data-source` / `data-field` / `data-where` öznitelikleri ve `--cds-*`, `--color-*` CSS token'ları runtime'dan gelir. Kurum içi sürüm için ya bu API'yi taklit eden küçük bir shim yazılmalı ya da hesaplar servise, çizim ayrı bir ön yüze taşınmalı.
 - Grafik kütüphanesi: d3 v7.
 - Veri setleri (`dashboard/data/`): `saha`, `lims`, `tasarim`, `kpi`, `kpi_esik`, `sim_kpi`, `sim_olay`. CSV'ler **LF** satır sonlu olmalı (CRLF, alan adlarını ve `dq` sayısını bozuyor — yaşandı).
+- K50 ve K51 `kpi.csv` / `kpi_esik.csv`'de tanımlı ama simülasyonda serileri yok; `sim_durum` yalnız serisi olan KPI'ları işlediği için panoda görünmezler. Hesap servisi yazılınca dolarlar.
 - Simülasyon senaryosu (`simulation/gen.py`, seed 20261202, 30 gün saatlik, bitiş 2026-12-02 14:00): K04 yavaş artış; K10 542 °C (SP 550); K41 tank seviyesi 33'e iniyor; K12 son 6 saat flatline (DQ 40 → gri); 20.11 H2 ürün vent olayı; 31.10'dan beri E-1375A körleme modu.
 
 ## 8. Kullanılan kütüphaneler ve araçlar
@@ -372,8 +374,8 @@ Hesap servisi ve OPC istemcisi için kütüphane **seçilmedi**. Öneri (karar d
 CLAUDE.md                     bu dosya
 docs/
   manifest.md                 işlenen dokümanlar, kullanıcı kararları, bekleyen girdiler
-  H2_takip_panosu_v1.xlsx     Tag_Sozlugu (196), KPI_Yetenek (49), Olcum_Boslugu (12)
-  H2_LLM_prompt_v1.txt        SYSTEM/USER şablonu, 10 teşhis kuralı, plant_config YAML, 3 görev
+  H2_takip_panosu_v1.xlsx     Tag_Sozlugu (196), KPI_Yetenek (51), Olcum_Boslugu (12)
+  H2_LLM_prompt_v1.txt        SYSTEM/USER şablonu, 11 teşhis kuralı, plant_config YAML, 3 görev
 data/
   tags.csv, kpi_yetenek.csv, olcum_boslugu.csv   xlsx sayfalarının CSV kopyası
 extraction/                   PDF metninden sözlük üreten scriptler

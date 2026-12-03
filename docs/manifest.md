@@ -41,7 +41,7 @@ Son üretim: 2026-12-02 · Sürüm v1.1
 - Methane slip (K18, HTS giriş kuru CH4) ve CO slip (K49, separatör çıkış kuru CO) L1'e eklendi.
 
 ## Yetenek matrisi özeti
-49 KPI: 30 ✅ / 12 🟡 / 7 ❌ (K14, K17, K40, K45, K46, K47, K48)
+51 KPI: 30 ✅ / 14 🟡 / 7 ❌ — K50 ve K51 (HPU Q7 debi eşleri) 03.12.2026'da eklendi; (K14, K17, K40, K45, K46, K47, K48)
 
 ## Fark tespiti için bekleyen girdiler
 Tag/I-O listesi; akış elemanı hesap sayfaları (FE-90171/90180/90064/90019/90027/90020); LIMS parametre listesi ve birim teyidi; SAHA veri erişim yolu; OPC SP/OP ve trip sinyali okunabilirliği.
